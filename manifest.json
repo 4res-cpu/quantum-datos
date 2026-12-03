@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.61",
+    "version": "network-0.3.62",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.61/Quantum_Network_0.3.61.mrpack",
-    "size": 127044193,
-    "sha1": "4aacfc2e491e8d5ba6eee3af951ee52143b7bb0b",
-    "sha512": "d7c9d67ffee8802e35a13fd5234446673bb04fcea3463d823b93691132b33ec44b38a6297ec8855211c0eee21da6ecf7c1f118745d0fcc125d57b975d918cfc1",
-    "publicado": "2026-12-03T01:08:52.000Z",
-    "nota": "Nuevos mods: Dochi's RPG Maker y Dochi's Cobblemon Editor."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.62/Quantum_Network_0.3.62.mrpack",
+    "size": 127042457,
+    "sha1": "35ad2251b87b6b974fc600fede33092989f18d0f",
+    "sha512": "0e2bd31b21e60aa538af8ae3e4727e8640875089dbeedc65a67971ea62ace06ddf4f221b74071d73bd986170508797782901f8eebf1cd55ad0a56a01dcbf3f0a",
+    "publicado": "2026-12-03T01:17:22.000Z",
+    "nota": "Nuevos mods: Dochi's RPG Maker y Dochi's Cobblemon Editor (arreglado el cierre al iniciar)."
   },
   "launcher": {
     "version": "2.5.3",
