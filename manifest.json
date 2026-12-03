@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.60",
+    "version": "network-0.3.61",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.60/Quantum_Network_0.3.60.mrpack",
-    "size": 98878350,
-    "sha1": "48ca9652e53a39ff4f161c0d6fa1e469d4b2e4d5",
-    "sha512": "896159fceba15fecbf0d0692d6dc7bdabd7777b291fec44c1993d75039922ad213b7f518f9810384ea7e6cff587674af403ec4c1eb0d2416d2eef128690a284d",
-    "publicado": "2026-11-27T21:50:40.091Z",
-    "nota": "Arreglo del arranque: trofeos, taxis y cámara de procesamiento."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.61/Quantum_Network_0.3.61.mrpack",
+    "size": 127044193,
+    "sha1": "4aacfc2e491e8d5ba6eee3af951ee52143b7bb0b",
+    "sha512": "d7c9d67ffee8802e35a13fd5234446673bb04fcea3463d823b93691132b33ec44b38a6297ec8855211c0eee21da6ecf7c1f118745d0fcc125d57b975d918cfc1",
+    "publicado": "2026-12-03T01:08:52.000Z",
+    "nota": "Nuevos mods: Dochi's RPG Maker y Dochi's Cobblemon Editor."
   },
   "launcher": {
     "version": "2.5.3",
