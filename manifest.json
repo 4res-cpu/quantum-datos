@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.64",
+    "version": "network-0.3.65",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.64/Quantum_Network_0.3.64.mrpack",
-    "size": 127041812,
-    "sha1": "cd3448cf73562922a1ede6645ecaa29e38818dc8",
-    "sha512": "8f586d0e227bb2df795b225510a9a6301676965963c268a7caf082992e943a13a102b51f403cb5bd2ae3e4f0f513bbdbdfe86a7349e32b6bfd942fa636dd5c4b",
-    "publicado": "2026-12-03T03:28:57.000Z",
-    "nota": "Añade CustomNPCs para el RPG Maker."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.65/Quantum_Network_0.3.65.mrpack",
+    "size": 126991604,
+    "sha1": "a0bed34320a66dd5012cc7b247601e30bb09bca9",
+    "sha512": "0f0b3ffb6f904b3da94cbcae9da690b7c6d22833a5d804764c21ac0f2faa26ec4e5782ff4dc8441e2709acbe6abfdd968b949e59cd1d01fb2e61a56bb23b4d05",
+    "publicado": "2026-12-03T10:13:13.000Z",
+    "nota": "Modpack más ligero y lobby centrado en Cobblemon."
   },
   "launcher": {
     "version": "2.5.3",
