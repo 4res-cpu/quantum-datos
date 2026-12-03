@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.63",
+    "version": "network-0.3.64",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.63/Quantum_Network_0.3.63.mrpack",
-    "size": 127041637,
-    "sha1": "77a22a30156f5aded062ff8d1b8e5fd05a1da888",
-    "sha512": "f13625881f8a92f53f9cba165d2e0f00eadc5e6e18ba251bb9f4c5a5e2ba54f5d267400885bff5ebef15a3eae8ac916e7f9669b0ae246af9384e464d569d7e77",
-    "publicado": "2026-12-03T02:04:10.000Z",
-    "nota": "Pantalla de combate más limpia y modpack más ligero."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.64/Quantum_Network_0.3.64.mrpack",
+    "size": 127041812,
+    "sha1": "cd3448cf73562922a1ede6645ecaa29e38818dc8",
+    "sha512": "8f586d0e227bb2df795b225510a9a6301676965963c268a7caf082992e943a13a102b51f403cb5bd2ae3e4f0f513bbdbdfe86a7349e32b6bfd942fa636dd5c4b",
+    "publicado": "2026-12-03T03:28:57.000Z",
+    "nota": "Añade CustomNPCs para el RPG Maker."
   },
   "launcher": {
     "version": "2.5.3",
