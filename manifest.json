@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.65",
+    "version": "network-0.3.66",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.65/Quantum_Network_0.3.65.mrpack",
-    "size": 126991604,
-    "sha1": "a0bed34320a66dd5012cc7b247601e30bb09bca9",
-    "sha512": "0f0b3ffb6f904b3da94cbcae9da690b7c6d22833a5d804764c21ac0f2faa26ec4e5782ff4dc8441e2709acbe6abfdd968b949e59cd1d01fb2e61a56bb23b4d05",
-    "publicado": "2026-12-03T10:13:13.000Z",
-    "nota": "Modpack más ligero y lobby centrado en Cobblemon."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.66/Quantum_Network_0.3.66.mrpack",
+    "size": 126537839,
+    "sha1": "534afe7511bc950530e8e886b218aa17b39dd265",
+    "sha512": "0004c49a85aff91bc0b2853f4f33269ad09ff3e5b996237fdca5ca9c11254c1f434914a9a57f2f90ae11ccb63caf754214e5dd38b89770b342db364124e9bb57",
+    "publicado": "2026-12-03T10:39:42.000Z",
+    "nota": "Versión final: modpack más limpio y entrada directa a Quanta."
   },
   "launcher": {
     "version": "2.5.3",
