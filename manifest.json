@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.66",
+    "version": "network-0.3.67",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.66/Quantum_Network_0.3.66.mrpack",
-    "size": 126537839,
-    "sha1": "534afe7511bc950530e8e886b218aa17b39dd265",
-    "sha512": "0004c49a85aff91bc0b2853f4f33269ad09ff3e5b996237fdca5ca9c11254c1f434914a9a57f2f90ae11ccb63caf754214e5dd38b89770b342db364124e9bb57",
-    "publicado": "2026-12-03T10:39:42.000Z",
-    "nota": "Versión final: modpack más limpio y entrada directa a Quanta."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.67/Quantum_Network_0.3.67.mrpack",
+    "size": 126535687,
+    "sha1": "3363a70b20ca2e5b86638d4c34a774c7f4a91cfb",
+    "sha512": "8230e30c728fa81d7fca09d3a53332539877ef27112f0eccb172601dcae167046e57ccc34bbec16e47516d7628b826639097e97981ef8744bfb52a57c18a1cdf",
+    "publicado": "2026-12-03T10:49:16.000Z",
+    "nota": "Modpack más ligero."
   },
   "launcher": {
     "version": "2.5.5",
