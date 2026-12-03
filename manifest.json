@@ -1,16 +1,16 @@
 {
  "_comentario": "Lo lee el launcher al abrirse.",
  "modpack": {
-  "version": "network-0.3.68",
+  "version": "network-0.3.69",
   "nombre": "Quantum Network",
   "minecraft": "1.21.1",
   "fabricLoader": "0.20.1",
-  "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.68/Quantum_Network_0.3.68.mrpack",
-  "size": 122673241,
-  "sha1": "e2cd12ac3852195e2ca6c9d5324399276303b002",
-  "sha512": "8172e76fa491b2074ff03fb479fa7e43569824339d5ef84d5d036b40d610d55466e5164816bef15bc97f6d7bfe5b2de63a271e00a5beba0df3d4a732f7e0e5ac",
-  "publicado": "2026-12-03T11:49:08.000Z",
-  "nota": "Pad limpio, menos mods y botón directo a Quanta."
+  "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.69/Quantum_Network_0.3.69.mrpack",
+  "size": 122731995,
+  "sha1": "dc63a3d39c0cc5dbec2e64d13731a22f63849b2e",
+  "sha512": "e06752b8057c502c9a99eeca11822c2bd70372694812dbe8f38aa02351fc95dc6de3206a524afaf82401c6a543dd70c82f9c65f2850663fb267ebd04743a88f7",
+  "publicado": "2026-12-03T18:53:06Z",
+  "nota": "Traducción de Retirada Hiedra (Ivy Shroud)."
  },
  "launcher": {
   "version": "2.5.7",
