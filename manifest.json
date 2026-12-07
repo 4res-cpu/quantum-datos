@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.70",
+    "version": "network-0.3.71",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.70/Quantum_Network_0.3.70.mrpack",
-    "size": 122732041,
-    "sha1": "e22cb225ed9f8a5c59af6e6c58ec66808d0b229b",
-    "sha512": "dd0a5f85acb0d859499d93c8d4ef91dc65ea16a719adcb44136033fbad5a7c28032c74b9bf12bbd3ebdf39a92c76a53a39ecb4d8e7645e9e07ab9fc7c9a08f87",
-    "publicado": "2026-12-07T02:49:17Z",
-    "nota": "Arreglo de las texturas de Deerling y Sawsbuck."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.71/Quantum_Network_0.3.71.mrpack",
+    "size": 122501008,
+    "sha1": "bf55bd0f81fdbae5404807a391f6c8d2ae1a4348",
+    "sha512": "d9f61cb4cc21ea8c5dd391a6e2d84b574fe4a4f9bab5924d687ab3e6adeb32fe6527d03ac3a3bb1b0d1a6bbc3b417563ffaa232cf0272df302cafec5a16119b3",
+    "publicado": "2026-12-07T18:55:06Z",
+    "nota": "Pokédex limpia, Celebi/Jirachi/Victini con modelo, arreglos de Deerling y flores, modos nuevos de Arena."
   },
   "launcher": {
     "version": "2.5.7",
