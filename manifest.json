@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.73",
+    "version": "network-0.3.74",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.73/Quantum_Network_0.3.73.mrpack",
-    "size": 121816746,
-    "sha1": "5477e6a906fffff7071d79a749537601f32a5cb0",
-    "sha512": "7a68e84bea247c0fefaad3439defdde719bb80a6c1e11be872eb4b76a9f86ab670d66cffda987adce2bd4f7fbebb1fb4faa0308d7f64b16f3848b24bc11be1a5",
-    "publicado": "2026-12-10T15:40:39Z",
-    "nota": "Quantum Pad propio, un solo mod de Quantum, marcador y TAB nuevos, texturas de cartas en dos paquetes."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.74/Quantum_Network_0.3.74.mrpack",
+    "size": 121806865,
+    "sha1": "c3ba622ffcffbec5c44313d08d5a357f1ed3d3cd",
+    "sha512": "2b6507d225eeb7fa942fad155a04778773ec3076e3f0ad2ee1885897ec91a09e0c1d35d5749769cbe75168015a7e71ce5ffd403bc91ed26bf4639f40ae85d57a",
+    "publicado": "2026-12-10T22:35:22Z",
+    "nota": "Arreglado el cierre del juego al entrar al servidor."
   },
   "launcher": {
     "version": "2.5.7",
