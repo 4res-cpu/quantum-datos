@@ -1,0 +1,21 @@
+name: texturas
+on:
+  push:
+    branches: [util-texturas]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Juntar
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          set -e
+          df -h . | tail -1
+          mkdir -p tcg
+          while read -r u; do [ -n "$u" ] && curl -fsSL --retry 4 -A "4res-cpu/quantum-network" -o "tcg/$(basename "$u")" "$u"; done < urls.txt
+          ls -la tcg
+          python3 juntar.py tcg/*.zip
+          rm -rf tcg
+          gh release create texturas-cartas-1 Quantum_Cartas_1.zip Quantum_Cartas_2.zip texturas.json -R 4res-cpu/quantum-datos --target main --title "Texturas de cartas" --notes "CobbleTCG ResourcePacks de SorEscopeta (CC BY-NC 3.0), juntados en dos packs."
