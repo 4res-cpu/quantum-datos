@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.71",
+    "version": "network-0.3.73",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.71/Quantum_Network_0.3.71.mrpack",
-    "size": 122501008,
-    "sha1": "bf55bd0f81fdbae5404807a391f6c8d2ae1a4348",
-    "sha512": "d9f61cb4cc21ea8c5dd391a6e2d84b574fe4a4f9bab5924d687ab3e6adeb32fe6527d03ac3a3bb1b0d1a6bbc3b417563ffaa232cf0272df302cafec5a16119b3",
-    "publicado": "2026-12-07T18:55:06Z",
-    "nota": "Pokédex limpia, Celebi/Jirachi/Victini con modelo, arreglos de Deerling y flores, modos nuevos de Arena."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.73/Quantum_Network_0.3.73.mrpack",
+    "size": 121816746,
+    "sha1": "5477e6a906fffff7071d79a749537601f32a5cb0",
+    "sha512": "7a68e84bea247c0fefaad3439defdde719bb80a6c1e11be872eb4b76a9f86ab670d66cffda987adce2bd4f7fbebb1fb4faa0308d7f64b16f3848b24bc11be1a5",
+    "publicado": "2026-12-10T15:40:39Z",
+    "nota": "Quantum Pad propio, un solo mod de Quantum, marcador y TAB nuevos, texturas de cartas en dos paquetes."
   },
   "launcher": {
     "version": "2.5.7",
