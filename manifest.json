@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.78",
+    "version": "network-0.3.79",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.78/Quantum_Network_0.3.78.mrpack",
-    "size": 95768431,
-    "sha1": "ee271e79450f0a8cfb84a9c0a23ba63a6a51fc2e",
-    "sha512": "827a4b2e65de8b19051718bb1b1b8e7a5d7f66e8cfa7c58950bf1ce9bb6117bb00dd4b771a4601763a07540e0e2f400ead8682edc52ffc14d05dd197222df0b2",
-    "publicado": "2026-12-14T06:51:51Z",
-    "nota": "Raids actualizadas, intro de combates, nuevo logo y pantallas."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.79/Quantum_Network_0.3.79.mrpack",
+    "size": 126286665,
+    "sha1": "025708f4796f8e922c4e6349f2ac457b3f9c6456",
+    "sha512": "0f98d236762db9d6646eb1ef6f9da7c3620471db01bfc49b7f7bead60f5d3e3a8fe97fe61bf8b06004d586226f760e9c3bf68685a29486024b50b2a3d34998ce",
+    "publicado": "2026-12-14T08:06:08+00:00",
+    "nota": "Modelos decorativos nuevos, iconos de ratón y Enhanced Raid Dens."
   },
   "launcher": {
     "version": "2.5.7",
