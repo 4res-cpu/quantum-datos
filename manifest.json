@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.84",
+    "version": "network-0.3.85",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.84/Quantum_Network_0.3.84.mrpack",
-    "size": 98274634,
-    "sha1": "f85dda1a7fef2c9018f1a45f9072fa6fc581dd7a",
-    "sha512": "3418656f5f54af3449b622afcd966b7fb43fd2d00b7061d571e4c1d3e66b125baf3279e4e400e2ffca2242476401f40ae29731a008a15a05b0978a6f7ae3d0e2",
-    "publicado": "2026-12-14T10:36:59+00:00",
-    "nota": "Crates solo con el cofre y robots corregidos."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.85/Quantum_Network_0.3.85.mrpack",
+    "size": 98624236,
+    "sha1": "1676177568828736a71180bade4dcf0213d2877a",
+    "sha512": "3c912d4216fb7319bb889aa39ea6edae6d96eb15e5e047b375cf49a0b9de1cfe3d90691c71150c7b72c774445853445106e99841bdafdccd0c9498a3edce36a0",
+    "publicado": "2026-12-14T10:46:18+00:00",
+    "nota": "Insignias de rango nuevas y modelos corregidos."
   },
   "launcher": {
     "version": "2.5.8",
