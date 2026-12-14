@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.88",
+    "version": "network-0.3.89",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.88/Quantum_Network_0.3.88.mrpack",
-    "size": 98460041,
-    "sha1": "36896b2ad48c4146fc4b6ea6556b23aa2dd8c290",
-    "sha512": "cc312324547eb8814fceb799779651e5ba0085f42084ffe9c1f092f62843d0cf84ebb891713d9f012ddc849f464ea86e4fcb9668f47afa95ff298961de8d391a",
-    "publicado": "2026-12-14T11:14:06+00:00",
-    "nota": "Insignias de rango nuevas y ajustes."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.89/Quantum_Network_0.3.89.mrpack",
+    "size": 98461614,
+    "sha1": "f325008ee0e3bcf8b66e34da026a02c351bf535d",
+    "sha512": "1d2d7ff7ea97c52238342523101ea43309373584ba6392658ac3564cfb64a83f8647e94e2ee0194daffcf1c16981d0d703d5a1e0355e34a80dc38a97ef71fd4c",
+    "publicado": "2026-12-14T17:54:21+00:00",
+    "nota": "Insignias centradas y mensajes nuevos."
   },
   "launcher": {
     "version": "2.5.8",
