@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.80",
+    "version": "network-0.3.81",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.80/Quantum_Network_0.3.80.mrpack",
-    "size": 106336533,
-    "sha1": "4d41ad205d5ed2546dca766360e6be035fe93672",
-    "sha512": "29bc41b1aa0f2100aa38aa26d79841b05becb1bb4d3078e13538bce3fa5795da95ab60f1b546ffac0bdf48c49fc3a878ff5bccff16da895dd465ad7a5b944d79",
-    "publicado": "2026-12-14T08:18:52+00:00",
-    "nota": "Modelos decorativos nuevos e iconos de ratón; arreglado el cierre al abrir."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.81/Quantum_Network_0.3.81.mrpack",
+    "size": 98271926,
+    "sha1": "dff4b4727da20a28ce9f07a94c597ebe2930c1d6",
+    "sha512": "8b82f1c86e5a6bd86b7450e32d46547e030c4abd6cf2d6fd03a2247707626d4ac97478fb6d74e7435b0f3ed98b070962753d532da0656ec5e5e8c807a40b1d91",
+    "publicado": "2026-12-14T09:33:00+00:00",
+    "nota": "Modelos con animaciones, robots, menú de pausa limpio y mensajes en español."
   },
   "launcher": {
     "version": "2.5.8",
