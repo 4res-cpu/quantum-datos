@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.81",
+    "version": "network-0.3.82",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.81/Quantum_Network_0.3.81.mrpack",
-    "size": 98271926,
-    "sha1": "dff4b4727da20a28ce9f07a94c597ebe2930c1d6",
-    "sha512": "8b82f1c86e5a6bd86b7450e32d46547e030c4abd6cf2d6fd03a2247707626d4ac97478fb6d74e7435b0f3ed98b070962753d532da0656ec5e5e8c807a40b1d91",
-    "publicado": "2026-12-14T09:33:00+00:00",
-    "nota": "Modelos con animaciones, robots, menú de pausa limpio y mensajes en español."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.82/Quantum_Network_0.3.82.mrpack",
+    "size": 98278709,
+    "sha1": "dba004d0ffdd6ac1bab1d428cc45cb4dbbfda065",
+    "sha512": "c9c5de2ffee70cb83c98bc9dcd8813065f583be7ac5c1799a2809a4a4f3995ea05bc81d03009d6ccf988a709aa2737984d13dbc1a48316cb8fab6a85c5779c68",
+    "publicado": "2026-12-14T09:58:17+00:00",
+    "nota": "Todos los modelos decorativos funcionando, con animaciones."
   },
   "launcher": {
     "version": "2.5.8",
