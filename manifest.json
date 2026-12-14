@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.83",
+    "version": "network-0.3.84",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.83/Quantum_Network_0.3.83.mrpack",
-    "size": 98280740,
-    "sha1": "1ef76c1223e58a0187e7d93e7bab0862d1530a39",
-    "sha512": "08961aca89db219e6f1d03f80ebc6260643d8fb63f2dab6cb6020b7659b7861cbf4ef834dd5d45e6b545b1b3935a887fbd75b0b789e1ff566413d3cdd28247e5",
-    "publicado": "2026-12-14T10:04:04+00:00",
-    "nota": "Modelos corregidos y llaves animadas en las crates."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.84/Quantum_Network_0.3.84.mrpack",
+    "size": 98274634,
+    "sha1": "f85dda1a7fef2c9018f1a45f9072fa6fc581dd7a",
+    "sha512": "3418656f5f54af3449b622afcd966b7fb43fd2d00b7061d571e4c1d3e66b125baf3279e4e400e2ffca2242476401f40ae29731a008a15a05b0978a6f7ae3d0e2",
+    "publicado": "2026-12-14T10:36:59+00:00",
+    "nota": "Crates solo con el cofre y robots corregidos."
   },
   "launcher": {
     "version": "2.5.8",
