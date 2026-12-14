@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.90",
+    "version": "network-0.3.91",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.90/Quantum_Network_0.3.90.mrpack",
-    "size": 98462285,
-    "sha1": "4726a94cbcb99dc306055af824545705d63a0390",
-    "sha512": "7b96674dde8dda6f64785566ccdc487f3b4afed8fbe99c14f8607540c3c4656474cc2feee10ba8c9d8c04b42899f06f4a9951b4ea9e1bf92db18445231f3c62c",
-    "publicado": "2026-12-14T19:28:52Z",
-    "nota": "Intro VS de PvP desactivada (choque con la Arena)."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.91/Quantum_Network_0.3.91.mrpack",
+    "size": 98470899,
+    "sha1": "d83be88d96d93f52b2d731d20a47325303ce6ff8",
+    "sha512": "6a8a3693e08497516fdcabf5dc4c1b26b514dbef46bb24383efeac4e8dcd8f1bff8a1bf73addbc573b9566ec50a096fc4c44323d71b2268f68f0d13ad1a7b9b9",
+    "publicado": "2026-12-14T20:00:19Z",
+    "nota": "Gimnasios con iconos y sin contador de CobbleDollars."
   },
   "launcher": {
     "version": "2.5.8",
