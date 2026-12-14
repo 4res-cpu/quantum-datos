@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.89",
+    "version": "network-0.3.90",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.89/Quantum_Network_0.3.89.mrpack",
-    "size": 98461614,
-    "sha1": "f325008ee0e3bcf8b66e34da026a02c351bf535d",
-    "sha512": "1d2d7ff7ea97c52238342523101ea43309373584ba6392658ac3564cfb64a83f8647e94e2ee0194daffcf1c16981d0d703d5a1e0355e34a80dc38a97ef71fd4c",
-    "publicado": "2026-12-14T17:54:21+00:00",
-    "nota": "Insignias centradas y mensajes nuevos."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.90/Quantum_Network_0.3.90.mrpack",
+    "size": 98462285,
+    "sha1": "4726a94cbcb99dc306055af824545705d63a0390",
+    "sha512": "7b96674dde8dda6f64785566ccdc487f3b4afed8fbe99c14f8607540c3c4656474cc2feee10ba8c9d8c04b42899f06f4a9951b4ea9e1bf92db18445231f3c62c",
+    "publicado": "2026-12-14T19:28:52Z",
+    "nota": "Intro VS de PvP desactivada (choque con la Arena)."
   },
   "launcher": {
     "version": "2.5.8",
