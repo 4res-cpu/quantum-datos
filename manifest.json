@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.82",
+    "version": "network-0.3.83",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.82/Quantum_Network_0.3.82.mrpack",
-    "size": 98278709,
-    "sha1": "dba004d0ffdd6ac1bab1d428cc45cb4dbbfda065",
-    "sha512": "c9c5de2ffee70cb83c98bc9dcd8813065f583be7ac5c1799a2809a4a4f3995ea05bc81d03009d6ccf988a709aa2737984d13dbc1a48316cb8fab6a85c5779c68",
-    "publicado": "2026-12-14T09:58:17+00:00",
-    "nota": "Todos los modelos decorativos funcionando, con animaciones."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.83/Quantum_Network_0.3.83.mrpack",
+    "size": 98280740,
+    "sha1": "1ef76c1223e58a0187e7d93e7bab0862d1530a39",
+    "sha512": "08961aca89db219e6f1d03f80ebc6260643d8fb63f2dab6cb6020b7659b7861cbf4ef834dd5d45e6b545b1b3935a887fbd75b0b789e1ff566413d3cdd28247e5",
+    "publicado": "2026-12-14T10:04:04+00:00",
+    "nota": "Modelos corregidos y llaves animadas en las crates."
   },
   "launcher": {
     "version": "2.5.8",
