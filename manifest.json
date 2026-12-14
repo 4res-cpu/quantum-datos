@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.74",
+    "version": "network-0.3.75",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.74/Quantum_Network_0.3.74.mrpack",
-    "size": 121806865,
-    "sha1": "c3ba622ffcffbec5c44313d08d5a357f1ed3d3cd",
-    "sha512": "2b6507d225eeb7fa942fad155a04778773ec3076e3f0ad2ee1885897ec91a09e0c1d35d5749769cbe75168015a7e71ce5ffd403bc91ed26bf4639f40ae85d57a",
-    "publicado": "2026-12-10T22:35:22Z",
-    "nota": "Arreglado el cierre del juego al entrar al servidor."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.75/Quantum_Network_0.3.75.mrpack",
+    "size": 121946457,
+    "sha1": "4c2540cd4700ecf506ee692a3865ceda81d8f61f",
+    "sha512": "c76a09ee5562f8b3cd4148fa67f26640d2aed579bb54ffc72f5c2b222a688b91a98bf67cd9164b99934298617791e0ae49d85d433de7e6e4ca4f9ee5bd4900eb",
+    "publicado": "2026-12-14T04:16:21Z",
+    "nota": "Nuevos iconos para chat, TAB y menús."
   },
   "launcher": {
     "version": "2.5.7",
