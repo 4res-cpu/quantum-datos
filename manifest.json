@@ -1,15 +1,15 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.86",
+    "version": "network-0.3.87",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.86/Quantum_Network_0.3.86.mrpack",
-    "size": 98614444,
-    "sha1": "26f97676296aa1568532f5f693e5a728bdf965e9",
-    "sha512": "c823cf6d08962441525d55d893eb7928efa7e5036bd32b643510f7d0a60d0149d59a527332cadd1a551c234a74d0f8f7ae4f723875406f44e3fddd642d94addf",
-    "publicado": "2026-12-14T10:48:16+00:00",
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.87/Quantum_Network_0.3.87.mrpack",
+    "size": 98458954,
+    "sha1": "283119dda7e52e29cc1a1e9dfd16d29f1a6fc810",
+    "sha512": "40d8bef8a056ab8ffb4254d535fd166a7dad165a85e480252e7ea8da80f7d15d41e1f57b98b4e9a7cce910283e8051da6a14a08e4ec6904a72f59b2e62666bcc",
+    "publicado": "2026-12-14T11:11:28+00:00",
     "nota": "Insignias de rango nuevas."
   },
   "launcher": {
