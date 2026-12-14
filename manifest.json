@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.76",
+    "version": "network-0.3.77",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.76/Quantum_Network_0.3.76.mrpack",
-    "size": 95768116,
-    "sha1": "72d50bfcc2d2e24b52861f74749277984cee7939",
-    "sha512": "9686a28784316ebdd2d61957f9364103659011536a013bc4c103150642339671cbae08717c71f90392bcfccdb5555a036c7a37f16a69511ae3a9a51205d54a0a",
-    "publicado": "2026-12-14T06:21:22Z",
-    "nota": "Nuevo logo y pantallas. Cliente más ligero."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.77/Quantum_Network_0.3.77.mrpack",
+    "size": 95768599,
+    "sha1": "a84cde17f293680110867b6052d408873e250539",
+    "sha512": "e7fedae899add8fe2c8bcdde6f7fbd6f09395e5eac47fd9ec3a87f2d32b3b09f9e389e74f5eb877ea7dc069946937f4e59dbb1e0891c99681cbf0e0072ba3835",
+    "publicado": "2026-12-14T06:49:44Z",
+    "nota": "Raids actualizadas, casa de subastas, intro de combates, nuevo logo."
   },
   "launcher": {
     "version": "2.5.7",
