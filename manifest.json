@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.4.8",
+    "version": "network-0.4.9",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.4.8/Quantum_Network_0.4.8.mrpack",
-    "size": 99320846,
-    "sha1": "de29f8bd1b5e6a6da1faef424d3f4b7d50f6b25d",
-    "sha512": "6f0e6db8a229e92ca76a8c5a93bfe25776284ab9413b35b983ec91eef90fd8e3e42ab7f452bdfb9a38806233d71c9d19184a92272da90314b125cc7ca7e4066a",
-    "publicado": "2026-12-15T15:12:01Z",
-    "nota": "CobbleSafari en español y Quantum Core con marco pixel art."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.4.9/Quantum_Network_0.4.9.mrpack",
+    "size": 99379913,
+    "sha1": "725c2cc12ab0cf005af3fad4ca6b8e6c2ef6bdcb",
+    "sha512": "b6aef2b0ac26cc98fc058cb9ccf87f13146084598c1a218e42a9b60591f7656d794b2e1043936d527c1e55a02fb1c9b05041d9fe49a80f36b2f6a4d1dead967e",
+    "publicado": "2026-12-15T15:29:30Z",
+    "nota": "Quantum Core con interfaz RotomPhone por rango."
   },
   "launcher": {
     "version": "2.5.8",
