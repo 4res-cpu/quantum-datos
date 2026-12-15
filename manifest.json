@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.92",
+    "version": "network-0.3.93",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.92/Quantum_Network_0.3.92.mrpack",
-    "size": 98481421,
-    "sha1": "05f9425cf19e1d19be375f7f8ba7b4f1af6c53cd",
-    "sha512": "dd2de7d834b1ce8ffd6f30438656fd451d9a71e66e2a97f4b5e582329b1ece7300f2aeaffe157d21529cf718cff88de1a45bc3db511614203ba58d0b52331dcd",
-    "publicado": "2026-12-15T00:14:17Z",
-    "nota": "Armas de clase para las mazmorras."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.93/Quantum_Network_0.3.93.mrpack",
+    "size": 98512866,
+    "sha1": "b95af6a4bdfa40c9b7fb26fb6f662656f881326d",
+    "sha512": "756f362c65e06dad79b9a7cfe1db790026604cf1a86156be0b90fdd5fb098a74579b7a9f8a68cb30ed948c5d4c09a5048520a384dbcf27f1cde2557487c39223",
+    "publicado": "2026-12-15T00:59:33Z",
+    "nota": "Armas 3D de clase para las mazmorras."
   },
   "launcher": {
     "version": "2.5.8",
