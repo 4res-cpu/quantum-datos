@@ -5,11 +5,11 @@
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/releases/releases#get-a-release-by-tag-name\",\"status\":\"404\"}",
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.98/Quantum_Network_0.3.98.mrpack",
     "size": 98612162,
     "sha1": "2ac6d9d55329af8ed06bdb3f735ecb2477f1bebe",
     "sha512": "7255c9d0e6a674ce09e5982378a7b2af3b37009aace3be6ea9c11e0ae28476243854da6d05b8e4a6b65d5de85bc9b1a65e68d6acbcb19762bcd4d30a83238517",
-    "publicado": "2026-12-15T07:15:28.526193+00:00",
+    "publicado": "2026-12-15T07:15:43.574591+00:00",
     "nota": "Mazmorras: interfaz propia (HUD, minimapa y menús)."
   },
   "launcher": {
