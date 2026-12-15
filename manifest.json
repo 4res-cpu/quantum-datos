@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.5.0",
+    "version": "network-0.5.1",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.0/Quantum_Network_0.5.0.mrpack",
-    "size": 99379921,
-    "sha1": "68baf81862662e6560370fd837919de8a5100d51",
-    "sha512": "1e12795a5c36d3697752f83bb4319cf75435092ea9b2be68cb43e7c427a7ee99105e8514e18d0fd95a3db710aa93f3c9d7bc406257302cb4170ed8d236d49bcb",
-    "publicado": "2026-12-15T15:39:33Z",
-    "nota": "Quantum Core: RotomPhone ajustado."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.1/Quantum_Network_0.5.1.mrpack",
+    "size": 99380811,
+    "sha1": "b8eb0b8aad9ac5ba8d5dcc92c09744a9f9f2566d",
+    "sha512": "85fb878b684ab3454abd851f671d156219d674f5a809ee53e7a9237d12baf53e4dd7db384aaf4b2dd8dbc0e97a082539190161124af775375ed7e6e2769734c8",
+    "publicado": "2026-12-15T15:51:12Z",
+    "nota": "Quantum Core: apps conectadas y categorías con iconos."
   },
   "launcher": {
     "version": "2.5.8",
