@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.4.7",
+    "version": "network-0.4.8",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.4.7/Quantum_Network_0.4.7.mrpack",
-    "size": 98999578,
-    "sha1": "fd4ae812b0996afb7cbab2f63ade9946d6c871ed",
-    "sha512": "29cf2643a9966fac6df18fb6ba3e08ab9a57dc54555f3638ed39969d478415753bdb3c170284c17c33632e495db927aa379defb205c98de7f6480c1b4ea5985f",
-    "publicado": "2026-12-15T15:04:47Z",
-    "nota": "Quantum Core: interfaz pixel art con iconos y núcleo mejorado."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.4.8/Quantum_Network_0.4.8.mrpack",
+    "size": 99320846,
+    "sha1": "de29f8bd1b5e6a6da1faef424d3f4b7d50f6b25d",
+    "sha512": "6f0e6db8a229e92ca76a8c5a93bfe25776284ab9413b35b983ec91eef90fd8e3e42ab7f452bdfb9a38806233d71c9d19184a92272da90314b125cc7ca7e4066a",
+    "publicado": "2026-12-15T15:12:01Z",
+    "nota": "CobbleSafari en español y Quantum Core con marco pixel art."
   },
   "launcher": {
     "version": "2.5.8",
