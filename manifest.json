@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.4.2",
+    "version": "network-0.4.3",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.4.2/Quantum_Network_0.4.2.mrpack",
-    "size": 98841623,
-    "sha1": "58e73e6a587d6d1a14395ea037a836de4010cf3b",
-    "sha512": "7f93f34e2338b2dec549806950acf6a32209df251d513dbe42478b29b8eaef5b54a545e05650dfddc71c08ba282d14d8e3d65e6d342f3442ddc860003354eed0",
-    "publicado": "2026-12-15T09:01:50Z",
-    "nota": "Quantum Core con modelo 3D animado y mejoras en monturas."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.4.3/Quantum_Network_0.4.3.mrpack",
+    "size": 98842041,
+    "sha1": "25ae2c84f679a53b260238b115d50b04a58063d1",
+    "sha512": "568c5c28e067376923fc6707afc4839dc35fe52629563b82ebebe7341447a96301905d55d84059dfe2f4e6daf268979bc6b72b0bcaf6d991ccbdb8954e8038e1",
+    "publicado": "2026-12-15T09:13:53Z",
+    "nota": "Quantum Core con el modelo Spilit original."
   },
   "launcher": {
     "version": "2.5.8",
