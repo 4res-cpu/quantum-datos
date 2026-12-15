@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.99",
+    "version": "network-0.4.0",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.99/Quantum_Network_0.3.99.mrpack",
-    "size": 98612526,
-    "sha1": "8f12fbf6ff7b14254f0d064653c177c158823704",
-    "sha512": "16e51268c0897b98ee3fe6fc9fa139aa6cc13e33e98fc2b665ae124cfdbfcfa049a9e2a199334215607041994d23e45a9f82093a7a46855aa44cfebe77dbc7bf",
-    "publicado": "2026-12-15T07:32:12.409774+00:00",
-    "nota": "Mazmorras: interfaz propia (HUD, minimapa y menús)."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.4.0/Quantum_Network_0.4.0.mrpack",
+    "size": 98612956,
+    "sha1": "9d09ecf0a4493bf3f76d26ec711cc3fae4062bb3",
+    "sha512": "c9cbd59c4bf75e4a5797cf7e7f9cb80360032dec35e8ded50c27d6e82ea415455f6dd22e157bc66357baa07dc3170433466c10ebceb1b27a56089a10a93c0c89",
+    "publicado": "2026-12-15T08:00:10.302079+00:00",
+    "nota": "Mazmorras: menús pixel art, HUD y minimapa mejorados."
   },
   "launcher": {
     "version": "2.5.8",
