@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.95",
+    "version": "network-0.3.96",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.95/Quantum_Network_0.3.95.mrpack",
-    "size": 98497244,
-    "sha1": "9eda0b54ee52383b14a18dbff1ce5a1733b80957",
-    "sha512": "21187aabc8f37babbbe61455b3f72dbcbf9f96dd2285e8db9158c8e07b23d84de168ea45b94e15ae45371db7dabf2395f40d9143e73c4e2828caeb00a763c118",
-    "publicado": "2026-12-15T02:10:08.121471+00:00",
-    "nota": "Cofres de mazmorra ajustados."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.96/Quantum_Network_0.3.96.mrpack",
+    "size": 98497427,
+    "sha1": "d4d09416379f5e09516657dff03a938dba0f89b7",
+    "sha512": "eeb05c455604abfb3533af4f4e7f6050c305ab186d09ed092508f1ff2a9b5316bc5e0be5caf34c7da7eb69e1445936f56e9596ff2a475534008d6028738f3bc8",
+    "publicado": "2026-12-15T03:45:58.368814+00:00",
+    "nota": "Animaciones nuevas para Pokémon."
   },
   "launcher": {
     "version": "2.5.8",
