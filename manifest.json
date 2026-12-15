@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.3.96",
+    "version": "network-0.3.97",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.96/Quantum_Network_0.3.96.mrpack",
-    "size": 98497427,
-    "sha1": "d4d09416379f5e09516657dff03a938dba0f89b7",
-    "sha512": "eeb05c455604abfb3533af4f4e7f6050c305ab186d09ed092508f1ff2a9b5316bc5e0be5caf34c7da7eb69e1445936f56e9596ff2a475534008d6028738f3bc8",
-    "publicado": "2026-12-15T03:45:58.368814+00:00",
-    "nota": "Animaciones nuevas para Pokémon."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.3.97/Quantum_Network_0.3.97.mrpack",
+    "size": 98585966,
+    "sha1": "4aacbeee393c36eb18232e63ad25ec059914a473",
+    "sha512": "f7ce098c1a6cf99f75c11ea0eec5ccefb91911df8c5bd940607f3fd344935d2b7b2c0170a4309de0924f54b3f93e33aac38b70ffa48941e3b3f0227db2d7fcda",
+    "publicado": "2026-12-15T06:02:59.897351+00:00",
+    "nota": "Mazmorras: iconos nuevos y arco 3D."
   },
   "launcher": {
     "version": "2.5.8",
