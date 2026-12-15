@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.4.9",
+    "version": "network-0.5.0",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.4.9/Quantum_Network_0.4.9.mrpack",
-    "size": 99379913,
-    "sha1": "725c2cc12ab0cf005af3fad4ca6b8e6c2ef6bdcb",
-    "sha512": "b6aef2b0ac26cc98fc058cb9ccf87f13146084598c1a218e42a9b60591f7656d794b2e1043936d527c1e55a02fb1c9b05041d9fe49a80f36b2f6a4d1dead967e",
-    "publicado": "2026-12-15T15:29:30Z",
-    "nota": "Quantum Core con interfaz RotomPhone por rango."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.0/Quantum_Network_0.5.0.mrpack",
+    "size": 99379921,
+    "sha1": "68baf81862662e6560370fd837919de8a5100d51",
+    "sha512": "1e12795a5c36d3697752f83bb4319cf75435092ea9b2be68cb43e7c427a7ee99105e8514e18d0fd95a3db710aa93f3c9d7bc406257302cb4170ed8d236d49bcb",
+    "publicado": "2026-12-15T15:39:33Z",
+    "nota": "Quantum Core: RotomPhone ajustado."
   },
   "launcher": {
     "version": "2.5.8",
