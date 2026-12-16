@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.5.2",
+    "version": "network-0.5.3",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.2/Quantum_Network_0.5.2.mrpack",
-    "size": 99381103,
-    "sha1": "bef78a0b5f949ec447a19fc9e55fe467ae967e10",
-    "sha512": "145d8f15b09dbba06f946bb11142fc44339138c9469d5a4c06fd1874ff7f9cdeeec265c6f428a610f7374eb2824edf3b4a68c80b4915c532274be1ec8820399f",
-    "publicado": "2026-12-16T03:13:17Z",
-    "nota": "Incursiones Tera y Dinamax y gimnasios de jugadores."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.3/Quantum_Network_0.5.3.mrpack",
+    "size": 99673789,
+    "sha1": "055ece7f946a05c5e136002236d02d7754830a01",
+    "sha512": "d0f82c28384e8e1e64b868b52dee5cde40064278dc90450a8fb95f1dc2eac0f75a0c5390cf98623a0f73fb221f76f842f7f1545fc9d960d57aa6313df2c86a6d",
+    "publicado": "2026-12-16T03:34:31Z",
+    "nota": "Traducción de incursiones y gimnasios, texturas de NPC y arreglo de Urshifu."
   },
   "launcher": {
     "version": "2.5.8",
