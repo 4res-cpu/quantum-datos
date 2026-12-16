@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.5.6",
+    "version": "network-0.5.7",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.6/Quantum_Network_0.5.6.mrpack",
-    "size": 99680102,
-    "sha1": "07bb6e1ca65f64cd89ef06d163b191ca12b1d87f",
-    "sha512": "4b437749cb17aebe3f4f121fd1059e0df02b854b3c2abef2ab23eb3646a37ba6c255aef6524088f1cda54c5c48dae8756e23e7fc8a3fab051ae37709e658e7a7",
-    "publicado": "2026-12-16T05:00:46Z",
-    "nota": "Se quitó el nuevo menú de Multi Battle que cerraba el juego. Vuelve el menú original; todo lo demás se conserva."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.7/Quantum_Network_0.5.7.mrpack",
+    "size": 99718341,
+    "sha1": "6ad0b9dc49d7ac26c2c944e3219943d3dfcb591b",
+    "sha512": "dac9eaf95450564fce75554f8eb9305be6b04a815d93286eb1db471f9ec5c27ccc84a5abf6dc60f8ce46597f7e0250c15231a5ead1a4068131231fc7a34c38a1",
+    "publicado": "2026-12-16T05:04:48Z",
+    "nota": "Vuelve el menú de Multi Battle con Gimnasios y Team Builder, ya corregido para que no cierre el juego."
   },
   "launcher": {
     "version": "2.5.8",
