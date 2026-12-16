@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.5.8",
+    "version": "network-0.5.9",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.8/Quantum_Network_0.5.8.mrpack",
-    "size": 99699339,
-    "sha1": "e08ab84746b7f5f4db4af7f975386daf12a3b737",
-    "sha512": "e1e1332f5a8b0a1a5c2e0259a7a98c6bc5d25b00447700775377ff8ffe804ae0a22b5eca06fb154721764dcc8debf2e00e0b9a6e401b9688729de0dca75002bd",
-    "publicado": "2026-12-16T05:27:17.350Z",
-    "nota": "Rotom con flechas que vuelven a las apps, logos arriba a la derecha, Intercambio y Crianza dentro del Rotom, y QuantumFly con música."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.9/Quantum_Network_0.5.9.mrpack",
+    "size": 99732402,
+    "sha1": "9df6a899e969f5c906af2dc181909dbc994b2d93",
+    "sha512": "f0390149c8ff8785983bebdb3a96e180f5b4803d21927aeb5d80fbebfa5e7212f63ce7c16194db12f0b69d1b0f0633bd3c230eadf47185952aeb898f39801224",
+    "publicado": "2026-12-16T16:50:47.834Z",
+    "nota": "Quantum Dungeons Alpha: progresión de equipo y botín, jefes, cofres de recompensa, orbes curativos y minimapa."
   },
   "launcher": {
     "version": "2.5.8",
