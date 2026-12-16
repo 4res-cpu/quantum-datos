@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.5.3",
+    "version": "network-0.5.4",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.3/Quantum_Network_0.5.3.mrpack",
-    "size": 99673789,
-    "sha1": "055ece7f946a05c5e136002236d02d7754830a01",
-    "sha512": "d0f82c28384e8e1e64b868b52dee5cde40064278dc90450a8fb95f1dc2eac0f75a0c5390cf98623a0f73fb221f76f842f7f1545fc9d960d57aa6313df2c86a6d",
-    "publicado": "2026-12-16T03:34:31Z",
-    "nota": "Traducción de incursiones y gimnasios, texturas de NPC y arreglo de Urshifu."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.4/Quantum_Network_0.5.4.mrpack",
+    "size": 99680304,
+    "sha1": "6e03054364cd7d041897342e025dcf7d3d58b56a",
+    "sha512": "b0d5e7890291111a257eb9cad3a3b9c485fffbc613d2ab27e0fe39cc814d0979fc9bae1a59bd196d19141e95fe4fcb353ef0ff2aaee957c56de7ea993d7a2f00",
+    "publicado": "2026-12-16T03:48:52Z",
+    "nota": "Menú de Multi Battle sin Ranked: solo Gimnasios y Equipos Pokémon."
   },
   "launcher": {
     "version": "2.5.8",
