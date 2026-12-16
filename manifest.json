@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.5.4",
+    "version": "network-0.5.5",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.4/Quantum_Network_0.5.4.mrpack",
-    "size": 99680304,
-    "sha1": "6e03054364cd7d041897342e025dcf7d3d58b56a",
-    "sha512": "b0d5e7890291111a257eb9cad3a3b9c485fffbc613d2ab27e0fe39cc814d0979fc9bae1a59bd196d19141e95fe4fcb353ef0ff2aaee957c56de7ea993d7a2f00",
-    "publicado": "2026-12-16T03:48:52Z",
-    "nota": "Menú de Multi Battle sin Ranked: solo Gimnasios y Equipos Pokémon."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.5/Quantum_Network_0.5.5.mrpack",
+    "size": 99686388,
+    "sha1": "ef6c1a9edf502213197e80c595b0e8198dff679a",
+    "sha512": "5ed3f4c097c2019f01fa7c8bdaa55864be2d34e73f00f8a3998defe0c076b3a23b35c6148b059a8e1a664574ce35ba0b5b48048a734fa1e5d5f1bafd63108c11",
+    "publicado": "2026-12-16T04:45:18Z",
+    "nota": "Lista de comandos del chat más limpia: solo los comandos útiles para jugar."
   },
   "launcher": {
     "version": "2.5.8",
