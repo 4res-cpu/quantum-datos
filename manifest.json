@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.5.5",
+    "version": "network-0.5.6",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.5/Quantum_Network_0.5.5.mrpack",
-    "size": 99686388,
-    "sha1": "ef6c1a9edf502213197e80c595b0e8198dff679a",
-    "sha512": "5ed3f4c097c2019f01fa7c8bdaa55864be2d34e73f00f8a3998defe0c076b3a23b35c6148b059a8e1a664574ce35ba0b5b48048a734fa1e5d5f1bafd63108c11",
-    "publicado": "2026-12-16T04:45:18Z",
-    "nota": "Lista de comandos del chat más limpia: solo los comandos útiles para jugar."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.6/Quantum_Network_0.5.6.mrpack",
+    "size": 99680102,
+    "sha1": "07bb6e1ca65f64cd89ef06d163b191ca12b1d87f",
+    "sha512": "4b437749cb17aebe3f4f121fd1059e0df02b854b3c2abef2ab23eb3646a37ba6c255aef6524088f1cda54c5c48dae8756e23e7fc8a3fab051ae37709e658e7a7",
+    "publicado": "2026-12-16T05:00:46Z",
+    "nota": "Se quitó el nuevo menú de Multi Battle que cerraba el juego. Vuelve el menú original; todo lo demás se conserva."
   },
   "launcher": {
     "version": "2.5.8",
