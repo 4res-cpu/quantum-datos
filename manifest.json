@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.5.9",
+    "version": "network-0.5.10",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.9/Quantum_Network_0.5.9.mrpack",
-    "size": 99732402,
-    "sha1": "9df6a899e969f5c906af2dc181909dbc994b2d93",
-    "sha512": "f0390149c8ff8785983bebdb3a96e180f5b4803d21927aeb5d80fbebfa5e7212f63ce7c16194db12f0b69d1b0f0633bd3c230eadf47185952aeb898f39801224",
-    "publicado": "2026-12-16T16:50:47.834Z",
-    "nota": "Quantum Dungeons Alpha: progresión de equipo y botín, jefes, cofres de recompensa, orbes curativos y minimapa."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.10/Quantum_Network_0.5.10.mrpack",
+    "size": 99737905,
+    "sha1": "2f8ad996f324ca08f1980937c46496698fa3c558",
+    "sha512": "a24301a2c995428117c3a4b730543a1303c234ea5b02757c5dd5cd1cce269500506fa7391d85eea1a3138a05e41370e66d78d9d3d5d434aad28c274d781c3433",
+    "publicado": "2026-12-16T19:06:59Z",
+    "nota": "Quantum Dungeons 0.5.10: vuelve Gengar al Carnaval de las Sombras, con cuatro fases clásicas, portales, ilusiones y efectos de combate mejorados."
   },
   "launcher": {
     "version": "2.5.8",
