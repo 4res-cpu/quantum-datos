@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.5.7",
+    "version": "network-0.5.8",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.7/Quantum_Network_0.5.7.mrpack",
-    "size": 99718341,
-    "sha1": "6ad0b9dc49d7ac26c2c944e3219943d3dfcb591b",
-    "sha512": "dac9eaf95450564fce75554f8eb9305be6b04a815d93286eb1db471f9ec5c27ccc84a5abf6dc60f8ce46597f7e0250c15231a5ead1a4068131231fc7a34c38a1",
-    "publicado": "2026-12-16T05:04:48Z",
-    "nota": "Vuelve el menú de Multi Battle con Gimnasios y Team Builder, ya corregido para que no cierre el juego."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.8/Quantum_Network_0.5.8.mrpack",
+    "size": 99699339,
+    "sha1": "e08ab84746b7f5f4db4af7f975386daf12a3b737",
+    "sha512": "e1e1332f5a8b0a1a5c2e0259a7a98c6bc5d25b00447700775377ff8ffe804ae0a22b5eca06fb154721764dcc8debf2e00e0b9a6e401b9688729de0dca75002bd",
+    "publicado": "2026-12-16T05:27:17.350Z",
+    "nota": "Rotom con flechas que vuelven a las apps, logos arriba a la derecha, Intercambio y Crianza dentro del Rotom, y QuantumFly con música."
   },
   "launcher": {
     "version": "2.5.8",
