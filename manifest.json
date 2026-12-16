@@ -1,16 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.5.1",
+    "version": "network-0.5.2",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.1/Quantum_Network_0.5.1.mrpack",
-    "size": 99380811,
-    "sha1": "b8eb0b8aad9ac5ba8d5dcc92c09744a9f9f2566d",
-    "sha512": "85fb878b684ab3454abd851f671d156219d674f5a809ee53e7a9237d12baf53e4dd7db384aaf4b2dd8dbc0e97a082539190161124af775375ed7e6e2769734c8",
-    "publicado": "2026-12-15T15:51:12Z",
-    "nota": "Quantum Core: apps conectadas y categorías con iconos."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.2/Quantum_Network_0.5.2.mrpack",
+    "size": 99381103,
+    "sha1": "bef78a0b5f949ec447a19fc9e55fe467ae967e10",
+    "sha512": "145d8f15b09dbba06f946bb11142fc44339138c9469d5a4c06fd1874ff7f9cdeeec265c6f428a610f7374eb2824edf3b4a68c80b4915c532274be1ec8820399f",
+    "publicado": "2026-12-16T03:13:17Z",
+    "nota": "Incursiones Tera y Dinamax y gimnasios de jugadores."
   },
   "launcher": {
     "version": "2.5.8",
