@@ -1,0 +1,36 @@
+name: Quantum Network 0.5.9 - Dungeons Alpha
+on:
+  push:
+    branches: ['release/dungeons-0.5.9']
+    paths:
+      - 'modpacks/dungeons-alpha/quantum-dungeons-cliente-1.0.0.jar'
+      - 'modpacks/dungeons-alpha/build.py'
+      - '.github/workflows/dungeons-alpha-059.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: quantum-dungeons-release-059
+  cancel-in-progress: false
+jobs:
+  pack:
+    if: github.repository == '4res-cpu/quantum-datos' && github.ref == 'refs/heads/release/dungeons-0.5.9'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download verified public base and patch only client
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 -o base.mrpack 'https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.8/Quantum_Network_0.5.8.mrpack'
+          python3 modpacks/dungeons-alpha/build.py base.mrpack modpacks/dungeons-alpha/quantum-dungeons-cliente-1.0.0.jar Quantum_Network_0.5.9.mrpack | tee pack-hashes.json
+      - name: Publish versioned candidate release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view modpack-network-0.5.9 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release already exists; leaving it unchanged."
+            exit 1
+          fi
+          gh release create modpack-network-0.5.9 Quantum_Network_0.5.9.mrpack pack-hashes.json --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Quantum Network 0.5.9 - Dungeons Alpha" --notes "Quantum Dungeons Alpha: progresión RPG, tres nuevos jefes, cofres, orbes y HUD. Modpack candidato; manifest se activa tras verificar Network." --prerelease
