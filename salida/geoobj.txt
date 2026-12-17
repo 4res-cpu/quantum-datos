@@ -1,0 +1,331 @@
+Compiled from "GeoObjectRenderer.java"
+public class software.bernie.geckolib.renderer.GeoObjectRenderer<T extends software.bernie.geckolib.animatable.GeoAnimatable> implements software.bernie.geckolib.renderer.GeoRenderer<T> {
+  protected final software.bernie.geckolib.renderer.layer.GeoRenderLayersContainer<T> renderLayers;
+
+  protected final software.bernie.geckolib.model.GeoModel<T> model;
+
+  protected T animatable;
+
+  protected float scaleWidth;
+
+  protected float scaleHeight;
+
+  protected org.joml.Matrix4f objectRenderTranslations;
+
+  protected org.joml.Matrix4f modelRenderTranslations;
+
+  public software.bernie.geckolib.renderer.GeoObjectRenderer(software.bernie.geckolib.model.GeoModel<T>);
+    Code:
+       0: aload_0
+       1: invokespecial #54                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: new           #56                 // class software/bernie/geckolib/renderer/layer/GeoRenderLayersContainer
+       8: dup
+       9: aload_0
+      10: invokespecial #59                 // Method software/bernie/geckolib/renderer/layer/GeoRenderLayersContainer."<init>":(Lsoftware/bernie/geckolib/renderer/GeoRenderer;)V
+      13: putfield      #61                 // Field renderLayers:Lsoftware/bernie/geckolib/renderer/layer/GeoRenderLayersContainer;
+      16: aload_0
+      17: fconst_1
+      18: putfield      #63                 // Field scaleWidth:F
+      21: aload_0
+      22: fconst_1
+      23: putfield      #65                 // Field scaleHeight:F
+      26: aload_0
+      27: new           #67                 // class org/joml/Matrix4f
+      30: dup
+      31: invokespecial #68                 // Method org/joml/Matrix4f."<init>":()V
+      34: putfield      #70                 // Field objectRenderTranslations:Lorg/joml/Matrix4f;
+      37: aload_0
+      38: new           #67                 // class org/joml/Matrix4f
+      41: dup
+      42: invokespecial #68                 // Method org/joml/Matrix4f."<init>":()V
+      45: putfield      #72                 // Field modelRenderTranslations:Lorg/joml/Matrix4f;
+      48: aload_0
+      49: aload_1
+      50: putfield      #74                 // Field model:Lsoftware/bernie/geckolib/model/GeoModel;
+      53: return
+
+  public software.bernie.geckolib.model.GeoModel<T> getGeoModel();
+    Code:
+       0: aload_0
+       1: getfield      #74                 // Field model:Lsoftware/bernie/geckolib/model/GeoModel;
+       4: areturn
+
+  public T getAnimatable();
+    Code:
+       0: aload_0
+       1: getfield      #85                 // Field animatable:Lsoftware/bernie/geckolib/animatable/GeoAnimatable;
+       4: areturn
+
+  public net.minecraft.class_2960 getTextureLocation(T);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #90                 // InterfaceMethod software/bernie/geckolib/renderer/GeoRenderer.getTextureLocation:(Lsoftware/bernie/geckolib/animatable/GeoAnimatable;)Lnet/minecraft/class_2960;
+       5: areturn
+
+  public java.util.List<software.bernie.geckolib.renderer.layer.GeoRenderLayer<T>> getRenderLayers();
+    Code:
+       0: aload_0
+       1: getfield      #61                 // Field renderLayers:Lsoftware/bernie/geckolib/renderer/layer/GeoRenderLayersContainer;
+       4: invokevirtual #95                 // Method software/bernie/geckolib/renderer/layer/GeoRenderLayersContainer.getRenderLayers:()Ljava/util/List;
+       7: areturn
+
+  public software.bernie.geckolib.renderer.GeoObjectRenderer<T> addRenderLayer(software.bernie.geckolib.renderer.layer.GeoRenderLayer<T>);
+    Code:
+       0: aload_0
+       1: getfield      #61                 // Field renderLayers:Lsoftware/bernie/geckolib/renderer/layer/GeoRenderLayersContainer;
+       4: aload_1
+       5: invokevirtual #103                // Method software/bernie/geckolib/renderer/layer/GeoRenderLayersContainer.addLayer:(Lsoftware/bernie/geckolib/renderer/layer/GeoRenderLayer;)V
+       8: aload_0
+       9: areturn
+
+  public software.bernie.geckolib.renderer.GeoObjectRenderer<T> withScale(float);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: fload_1
+       3: invokevirtual #112                // Method withScale:(FF)Lsoftware/bernie/geckolib/renderer/GeoObjectRenderer;
+       6: areturn
+
+  public software.bernie.geckolib.renderer.GeoObjectRenderer<T> withScale(float, float);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: putfield      #63                 // Field scaleWidth:F
+       5: aload_0
+       6: fload_2
+       7: putfield      #65                 // Field scaleHeight:F
+      10: aload_0
+      11: areturn
+
+  public void render(net.minecraft.class_4587, T, net.minecraft.class_4597, net.minecraft.class_1921, net.minecraft.class_4588, int, float);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: putfield      #85                 // Field animatable:Lsoftware/bernie/geckolib/animatable/GeoAnimatable;
+       5: aload         5
+       7: ifnonnull     23
+      10: invokestatic  #130                // Method net/minecraft/class_310.method_1551:()Lnet/minecraft/class_310;
+      13: getfield      #134                // Field net/minecraft/class_310.field_1769:Lnet/minecraft/class_761;
+      16: getfield      #140                // Field net/minecraft/class_761.field_20951:Lnet/minecraft/class_4599;
+      19: invokevirtual #146                // Method net/minecraft/class_4599.method_23000:()Lnet/minecraft/class_4597$class_4598;
+      22: astore_3
+      23: aload_0
+      24: aload_1
+      25: aload_2
+      26: aload_3
+      27: aload         4
+      29: aload         5
+      31: fconst_0
+      32: fload         7
+      34: iload         6
+      36: invokevirtual #150                // Method defaultRender:(Lnet/minecraft/class_4587;Lsoftware/bernie/geckolib/animatable/GeoAnimatable;Lnet/minecraft/class_4597;Lnet/minecraft/class_1921;Lnet/minecraft/class_4588;FFI)V
+      39: return
+
+  public void preRender(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_4597, net.minecraft.class_4588, boolean, float, int, int, int);
+    Code:
+       0: aload_0
+       1: new           #67                 // class org/joml/Matrix4f
+       4: dup
+       5: aload_1
+       6: invokevirtual #165                // Method net/minecraft/class_4587.method_23760:()Lnet/minecraft/class_4587$class_4665;
+       9: invokevirtual #169                // Method net/minecraft/class_4587$class_4665.method_23761:()Lorg/joml/Matrix4f;
+      12: invokespecial #172                // Method org/joml/Matrix4f."<init>":(Lorg/joml/Matrix4fc;)V
+      15: putfield      #70                 // Field objectRenderTranslations:Lorg/joml/Matrix4f;
+      18: aload_0
+      19: aload_0
+      20: getfield      #63                 // Field scaleWidth:F
+      23: aload_0
+      24: getfield      #65                 // Field scaleHeight:F
+      27: aload_1
+      28: aload_2
+      29: aload_3
+      30: iload         6
+      32: fload         7
+      34: iload         8
+      36: iload         9
+      38: invokevirtual #176                // Method scaleModelForRender:(FFLnet/minecraft/class_4587;Lsoftware/bernie/geckolib/animatable/GeoAnimatable;Lsoftware/bernie/geckolib/cache/object/BakedGeoModel;ZFII)V
+      41: aload_1
+      42: ldc           #177                // float 0.5f
+      44: ldc           #178                // float 0.51f
+      46: ldc           #177                // float 0.5f
+      48: invokevirtual #182                // Method net/minecraft/class_4587.method_46416:(FFF)V
+      51: return
+
+  public void actuallyRender(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_1921, net.minecraft.class_4597, net.minecraft.class_4588, boolean, float, int, int, int);
+    Code:
+       0: aload_1
+       1: invokevirtual #190                // Method net/minecraft/class_4587.method_22903:()V
+       4: iload         7
+       6: ifne          69
+       9: new           #192                // class software/bernie/geckolib/animation/AnimationState
+      12: dup
+      13: aload_2
+      14: fconst_0
+      15: fconst_0
+      16: fload         8
+      18: iconst_0
+      19: invokespecial #195                // Method software/bernie/geckolib/animation/AnimationState."<init>":(Lsoftware/bernie/geckolib/animatable/GeoAnimatable;FFFZ)V
+      22: astore        12
+      24: aload_0
+      25: aload_2
+      26: invokevirtual #199                // Method getInstanceId:(Lsoftware/bernie/geckolib/animatable/GeoAnimatable;)J
+      29: lstore        13
+      31: aload_0
+      32: invokevirtual #201                // Method getGeoModel:()Lsoftware/bernie/geckolib/model/GeoModel;
+      35: astore        15
+      37: aload         15
+      39: aload_2
+      40: lload         13
+      42: aload         12
+      44: dup
+      45: invokestatic  #207                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      48: pop
+      49: invokedynamic #227,  0            // InvokeDynamic #0:accept:(Lsoftware/bernie/geckolib/animation/AnimationState;)Ljava/util/function/BiConsumer;
+      54: invokevirtual #233                // Method software/bernie/geckolib/model/GeoModel.addAdditionalStateData:(Lsoftware/bernie/geckolib/animatable/GeoAnimatable;JLjava/util/function/BiConsumer;)V
+      57: aload         15
+      59: aload_2
+      60: lload         13
+      62: aload         12
+      64: fload         8
+      66: invokevirtual #237                // Method software/bernie/geckolib/model/GeoModel.handleAnimations:(Lsoftware/bernie/geckolib/animatable/GeoAnimatable;JLsoftware/bernie/geckolib/animation/AnimationState;F)V
+      69: aload_0
+      70: new           #67                 // class org/joml/Matrix4f
+      73: dup
+      74: aload_1
+      75: invokevirtual #165                // Method net/minecraft/class_4587.method_23760:()Lnet/minecraft/class_4587$class_4665;
+      78: invokevirtual #169                // Method net/minecraft/class_4587$class_4665.method_23761:()Lorg/joml/Matrix4f;
+      81: invokespecial #172                // Method org/joml/Matrix4f."<init>":(Lorg/joml/Matrix4fc;)V
+      84: putfield      #72                 // Field modelRenderTranslations:Lorg/joml/Matrix4f;
+      87: aload         6
+      89: ifnull        115
+      92: aload_0
+      93: aload_1
+      94: aload_2
+      95: aload_3
+      96: aload         4
+      98: aload         5
+     100: aload         6
+     102: iload         7
+     104: fload         8
+     106: iload         9
+     108: iload         10
+     110: iload         11
+     112: invokespecial #239                // InterfaceMethod software/bernie/geckolib/renderer/GeoRenderer.actuallyRender:(Lnet/minecraft/class_4587;Lsoftware/bernie/geckolib/animatable/GeoAnimatable;Lsoftware/bernie/geckolib/cache/object/BakedGeoModel;Lnet/minecraft/class_1921;Lnet/minecraft/class_4597;Lnet/minecraft/class_4588;ZFIII)V
+     115: aload_1
+     116: invokevirtual #242                // Method net/minecraft/class_4587.method_22909:()V
+     119: return
+
+  public void doPostRenderCleanup();
+    Code:
+       0: aload_0
+       1: aconst_null
+       2: putfield      #85                 // Field animatable:Lsoftware/bernie/geckolib/animatable/GeoAnimatable;
+       5: return
+
+  public void renderRecursively(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.GeoBone, net.minecraft.class_1921, net.minecraft.class_4597, net.minecraft.class_4588, boolean, float, int, int, int);
+    Code:
+       0: aload_3
+       1: invokevirtual #259                // Method software/bernie/geckolib/cache/object/GeoBone.isTrackingMatrices:()Z
+       4: ifeq          49
+       7: new           #67                 // class org/joml/Matrix4f
+      10: dup
+      11: aload_1
+      12: invokevirtual #165                // Method net/minecraft/class_4587.method_23760:()Lnet/minecraft/class_4587$class_4665;
+      15: invokevirtual #169                // Method net/minecraft/class_4587$class_4665.method_23761:()Lorg/joml/Matrix4f;
+      18: invokespecial #172                // Method org/joml/Matrix4f."<init>":(Lorg/joml/Matrix4fc;)V
+      21: astore        12
+      23: aload_3
+      24: aload         12
+      26: aload_0
+      27: getfield      #72                 // Field modelRenderTranslations:Lorg/joml/Matrix4f;
+      30: invokestatic  #265                // Method software/bernie/geckolib/util/RenderUtil.invertAndMultiplyMatrices:(Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;)Lorg/joml/Matrix4f;
+      33: invokevirtual #269                // Method software/bernie/geckolib/cache/object/GeoBone.setModelSpaceMatrix:(Lorg/joml/Matrix4f;)V
+      36: aload_3
+      37: aload         12
+      39: aload_0
+      40: getfield      #70                 // Field objectRenderTranslations:Lorg/joml/Matrix4f;
+      43: invokestatic  #265                // Method software/bernie/geckolib/util/RenderUtil.invertAndMultiplyMatrices:(Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;)Lorg/joml/Matrix4f;
+      46: invokevirtual #272                // Method software/bernie/geckolib/cache/object/GeoBone.setLocalSpaceMatrix:(Lorg/joml/Matrix4f;)V
+      49: aload_0
+      50: aload_1
+      51: aload_2
+      52: aload_3
+      53: aload         4
+      55: aload         5
+      57: aload         6
+      59: iload         7
+      61: fload         8
+      63: iload         9
+      65: iload         10
+      67: iload         11
+      69: invokespecial #274                // InterfaceMethod software/bernie/geckolib/renderer/GeoRenderer.renderRecursively:(Lnet/minecraft/class_4587;Lsoftware/bernie/geckolib/animatable/GeoAnimatable;Lsoftware/bernie/geckolib/cache/object/GeoBone;Lnet/minecraft/class_1921;Lnet/minecraft/class_4597;Lnet/minecraft/class_4588;ZFIII)V
+      72: return
+
+  public void updateAnimatedTextureFrame(T);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #280                // Method getTextureLocation:(Lsoftware/bernie/geckolib/animatable/GeoAnimatable;)Lnet/minecraft/class_2960;
+       5: invokestatic  #286                // Method software/bernie/geckolib/cache/texture/AnimatableTexture.setAndUpdate:(Lnet/minecraft/class_2960;)V
+       8: return
+
+  public void fireCompileRenderLayersEvent();
+    Code:
+       0: getstatic     #291                // Field software/bernie/geckolib/GeckoLibServices$Client.EVENTS:Lsoftware/bernie/geckolib/service/GeckoLibEvents;
+       3: aload_0
+       4: invokeinterface #297,  2          // InterfaceMethod software/bernie/geckolib/service/GeckoLibEvents.fireCompileObjectRenderLayers:(Lsoftware/bernie/geckolib/renderer/GeoObjectRenderer;)V
+       9: return
+
+  public boolean firePreRenderEvent(net.minecraft.class_4587, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_4597, float, int);
+    Code:
+       0: getstatic     #291                // Field software/bernie/geckolib/GeckoLibServices$Client.EVENTS:Lsoftware/bernie/geckolib/service/GeckoLibEvents;
+       3: aload_0
+       4: aload_1
+       5: aload_2
+       6: aload_3
+       7: fload         4
+       9: iload         5
+      11: invokeinterface #303,  7          // InterfaceMethod software/bernie/geckolib/service/GeckoLibEvents.fireObjectPreRender:(Lsoftware/bernie/geckolib/renderer/GeoObjectRenderer;Lnet/minecraft/class_4587;Lsoftware/bernie/geckolib/cache/object/BakedGeoModel;Lnet/minecraft/class_4597;FI)Z
+      16: ireturn
+
+  public void firePostRenderEvent(net.minecraft.class_4587, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_4597, float, int);
+    Code:
+       0: getstatic     #291                // Field software/bernie/geckolib/GeckoLibServices$Client.EVENTS:Lsoftware/bernie/geckolib/service/GeckoLibEvents;
+       3: aload_0
+       4: aload_1
+       5: aload_2
+       6: aload_3
+       7: fload         4
+       9: iload         5
+      11: invokeinterface #309,  7          // InterfaceMethod software/bernie/geckolib/service/GeckoLibEvents.fireObjectPostRender:(Lsoftware/bernie/geckolib/renderer/GeoObjectRenderer;Lnet/minecraft/class_4587;Lsoftware/bernie/geckolib/cache/object/BakedGeoModel;Lnet/minecraft/class_4597;FI)V
+      16: return
+}
+Compiled from "InstancedAnimatableInstanceCache.java"
+public class software.bernie.geckolib.animatable.instance.InstancedAnimatableInstanceCache extends software.bernie.geckolib.animatable.instance.AnimatableInstanceCache {
+  protected software.bernie.geckolib.animation.AnimatableManager<?> manager;
+
+  public software.bernie.geckolib.animatable.instance.InstancedAnimatableInstanceCache(software.bernie.geckolib.animatable.GeoAnimatable);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #13                 // Method software/bernie/geckolib/animatable/instance/AnimatableInstanceCache."<init>":(Lsoftware/bernie/geckolib/animatable/GeoAnimatable;)V
+       5: return
+
+  public software.bernie.geckolib.animation.AnimatableManager<?> getManagerForId(long);
+    Code:
+       0: aload_0
+       1: getfield      #22                 // Field manager:Lsoftware/bernie/geckolib/animation/AnimatableManager;
+       4: ifnonnull     22
+       7: aload_0
+       8: new           #24                 // class software/bernie/geckolib/animation/AnimatableManager
+      11: dup
+      12: aload_0
+      13: getfield      #26                 // Field animatable:Lsoftware/bernie/geckolib/animatable/GeoAnimatable;
+      16: invokespecial #27                 // Method software/bernie/geckolib/animation/AnimatableManager."<init>":(Lsoftware/bernie/geckolib/animatable/GeoAnimatable;)V
+      19: putfield      #22                 // Field manager:Lsoftware/bernie/geckolib/animation/AnimatableManager;
+      22: aload_0
+      23: getfield      #22                 // Field manager:Lsoftware/bernie/geckolib/animation/AnimatableManager;
+      26: areturn
+}

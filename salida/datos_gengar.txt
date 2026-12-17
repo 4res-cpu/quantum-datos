@@ -1,0 +1,69 @@
+        0  1980-01-01 00:00   assets/cobblemon/bedrock/pokemon/animations/0094_gengar/
+     1677  1980-01-01 00:00   assets/cobblemon/bedrock/pokemon/animations/0094_gengar/gengar.animation.json
+        0  1980-01-01 00:00   assets/cobblemon/bedrock/pokemon/models/0094_gengar/
+    10243  1980-01-01 00:00   assets/cobblemon/bedrock/pokemon/models/0094_gengar/gengar.geo.json
+    18983  1980-01-01 00:00   assets/cobblemon/bedrock/pokemon/models/0094_gengar/license
+        0  1980-01-01 00:00   assets/cobblemon/bedrock/pokemon/resolvers/0094_gengar/
+      842  1980-01-01 00:00   assets/cobblemon/bedrock/pokemon/resolvers/0094_gengar/0_gengar_base.json
+        0  1980-01-01 00:00   assets/cobblemon/sounds/pokemon/gengar/
+     3574  1980-01-01 00:00   assets/cobblemon/sounds/pokemon/gengar/gengar_ambient.ogg
+    17361  1980-01-01 00:00   assets/cobblemon/sounds/pokemon/gengar/gengar_cry.ogg
+        0  1980-01-01 00:00   assets/cobblemon/textures/pokemon/0094_gengar/
+     3113  1980-01-01 00:00   assets/cobblemon/textures/pokemon/0094_gengar/gengar.png
+      204  1980-01-01 00:00   assets/cobblemon/textures/pokemon/0094_gengar/gengar_alpha.png
+      214  1980-01-01 00:00   assets/cobblemon/textures/pokemon/0094_gengar/gengar_emissives.png
+      392  1980-01-01 00:00   assets/cobblemon/textures/pokemon/0094_gengar/gengar_pokemopolis.png
+     3074  1980-01-01 00:00   assets/cobblemon/textures/pokemon/0094_gengar/gengar_shiny.png
+      210  1980-01-01 00:00   assets/cobblemon/textures/pokemon/0094_gengar/gengar_shiny_emissives.png
+     8885  1980-01-01 00:00   com/cobblemon/mod/common/client/render/models/blockbench/pokemon/gen1/GengarModel.class
+      266  1980-01-01 00:00   data/cobblemon/dex_entries/pokemon/kanto/gengar.json
+     2083  1980-01-01 00:00   data/cobblemon/spawn_pool_world/0094_gengar.json
+     4923  1980-01-01 00:00   data/cobblemon/spawn_pool_world/herds/0094_gengar_alpha.json
+     4969  1980-01-01 00:00   data/cobblemon/species/generation1/gengar.json
+       1: ldc           #74                 // String root
+       3: invokestatic  #80                 // Method kotlin/jvm/internal/Intrinsics.checkNotNullParameter:(Ljava/lang/Object;Ljava/lang/String;)V
+      17: ldc           #87                 // String gengar
+      19: invokevirtual #91                 // Method registerChildWithAllChildren:(Lnet/minecraft/class_630;Ljava/lang/String;)Lnet/minecraft/class_630;
+      27: ldc           #95                 // String leg_left
+      29: invokevirtual #99                 // Method getPart:(Ljava/lang/String;)Lnet/minecraft/class_630;
+      37: ldc           #103                // String leg_right
+      39: invokevirtual #99                 // Method getPart:(Ljava/lang/String;)Lnet/minecraft/class_630;
+      46: ldc           #106                // float 1.1f
+      56: ldc2_w        #111                // double -0.3d
+      59: ldc2_w        #113                // double 0.55d
+      70: ldc           #120                // float 0.6f
+      81: ldc2_w        #123                // double 0.77d
+       1: ldc           #149                // String <set-?>
+       3: invokestatic  #80                 // Method kotlin/jvm/internal/Intrinsics.checkNotNullParameter:(Ljava/lang/Object;Ljava/lang/String;)V
+       1: ldc           #149                // String <set-?>
+       3: invokestatic  #80                 // Method kotlin/jvm/internal/Intrinsics.checkNotNullParameter:(Ljava/lang/Object;Ljava/lang/String;)V
+      10: ldc           #154                // String standing
+      12: invokestatic  #158                // Method kotlin/jvm/internal/Intrinsics.throwUninitializedPropertyAccessException:(Ljava/lang/String;)V
+       1: ldc           #149                // String <set-?>
+       3: invokestatic  #80                 // Method kotlin/jvm/internal/Intrinsics.checkNotNullParameter:(Ljava/lang/Object;Ljava/lang/String;)V
+      10: ldc           #161                // String walk
+      12: invokestatic  #158                // Method kotlin/jvm/internal/Intrinsics.throwUninitializedPropertyAccessException:(Ljava/lang/String;)V
+       1: ldc           #149                // String <set-?>
+       3: invokestatic  #80                 // Method kotlin/jvm/internal/Intrinsics.checkNotNullParameter:(Ljava/lang/Object;Ljava/lang/String;)V
+       5: ldc           #154                // String standing
+      14: ldc           #172                // String <get-STATIONARY_POSES>(...)
+      16: invokestatic  #175                // Method kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue:(Ljava/lang/Object;Ljava/lang/String;)V
+      29: ldc           #182                // String <get-UI_POSES>(...)
+      31: invokestatic  #175                // Method kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue:(Ljava/lang/Object;Ljava/lang/String;)V
+      56: ldc           #87                 // String gengar
+      58: ldc           #194                // String ground_idle
+      63: invokestatic  #198                // Method com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.bedrock$default:(Lcom/cobblemon/mod/common/client/render/models/blockbench/PosableModel;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lcom/cobblemon/mod/common/client/render/models/blockbench/bedrock/animation/BedrockPoseAnimation;
+      74: invokestatic  #202                // Method com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.registerPose$default:(Lcom/cobblemon/mod/common/client/render/models/blockbench/PosableModel;Ljava/lang/String;Ljava/util/Set;Lkotlin/jvm/functions/Function1;IILjava/util/Map;Lkotlin/jvm/functions/Function1;[Lcom/cobblemon/mod/common/client/render/models/blockbench/animation/PoseAnimation;[Lcom/cobblemon/mod/common/client/render/models/blockbench/pose/ModelPartTransformation;[Lcom/cobblemon/mod/common/client/render/models/blockbench/quirk/ModelQuirk;ILjava/lang/Object;)Lcom/cobblemon/mod/common/client/render/models/blockbench/pose/Pose;
+      85: ldc           #161                // String walk
+      94: ldc           #209                // String <get-MOVING_POSES>(...)
+      96: invokestatic  #175                // Method kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue:(Ljava/lang/Object;Ljava/lang/String;)V
+     123: ldc           #212                // float 0.9f
+     135: ldc           #87                 // String gengar
+     137: ldc           #194                // String ground_idle
+     142: invokestatic  #198                // Method com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.bedrock$default:(Lcom/cobblemon/mod/common/client/render/models/blockbench/PosableModel;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lcom/cobblemon/mod/common/client/render/models/blockbench/bedrock/animation/BedrockPoseAnimation;
+     153: invokestatic  #202                // Method com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.registerPose$default:(Lcom/cobblemon/mod/common/client/render/models/blockbench/PosableModel;Ljava/lang/String;Ljava/util/Set;Lkotlin/jvm/functions/Function1;IILjava/util/Map;Lkotlin/jvm/functions/Function1;[Lcom/cobblemon/mod/common/client/render/models/blockbench/animation/PoseAnimation;[Lcom/cobblemon/mod/common/client/render/models/blockbench/pose/ModelPartTransformation;[Lcom/cobblemon/mod/common/client/render/models/blockbench/quirk/ModelQuirk;ILjava/lang/Object;)Lcom/cobblemon/mod/common/client/render/models/blockbench/pose/Pose;
+       1: ldc           #220                // String it
+       3: invokestatic  #80                 // Method kotlin/jvm/internal/Intrinsics.checkNotNullParameter:(Ljava/lang/Object;Ljava/lang/String;)V
+      10: ldc           #87                 // String gengar
+      12: ldc           #222                // String cry
+      17: invokestatic  #226                // Method com/cobblemon/mod/common/client/render/models/blockbench/PosableModel.bedrockStateful$default:(Lcom/cobblemon/mod/common/client/render/models/blockbench/PosableModel;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lcom/cobblemon/mod/common/client/render/models/blockbench/bedrock/animation/BedrockActiveAnimation;

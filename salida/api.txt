@@ -1,0 +1,441 @@
+Compiled from "GeckoLib.java"
+public final class software.bernie.geckolib.GeckoLib implements net.fabricmc.api.ModInitializer {
+  public software.bernie.geckolib.GeckoLib();
+  public void onInitialize();
+}
+Compiled from "GeckoLibClient.java"
+public class software.bernie.geckolib.GeckoLibClient implements net.fabricmc.api.ClientModInitializer {
+  public software.bernie.geckolib.GeckoLibClient();
+  public void onInitializeClient();
+  public static <P extends software.bernie.geckolib.network.packet.MultiloaderPacket> void registerPacket(net.minecraft.class_8710$class_9154<P>);
+}
+Compiled from "GeoAnimatable.java"
+public interface software.bernie.geckolib.animatable.GeoAnimatable {
+  public abstract void registerControllers(software.bernie.geckolib.animation.AnimatableManager$ControllerRegistrar);
+  public abstract software.bernie.geckolib.animatable.instance.AnimatableInstanceCache getAnimatableInstanceCache();
+  public default double getBoneResetTime();
+  public default boolean shouldPlayAnimsWhileGamePaused();
+  public abstract double getTick(java.lang.Object);
+  public default software.bernie.geckolib.animatable.instance.AnimatableInstanceCache animatableCacheOverride();
+}
+Compiled from "GeoItem.java"
+public interface software.bernie.geckolib.animatable.GeoItem extends software.bernie.geckolib.animatable.SingletonGeoAnimatable {
+  public static void registerSyncedAnimatable(software.bernie.geckolib.animatable.GeoAnimatable);
+  public static long getId(net.minecraft.class_1799);
+  public static long getOrAssignId(net.minecraft.class_1799, net.minecraft.class_3218);
+  public default double getTick(java.lang.Object);
+  public default boolean isPerspectiveAware();
+  public default software.bernie.geckolib.animatable.instance.AnimatableInstanceCache animatableCacheOverride();
+}
+Compiled from "SingletonGeoAnimatable.java"
+public interface software.bernie.geckolib.animatable.SingletonGeoAnimatable extends software.bernie.geckolib.animatable.GeoAnimatable {
+  public static void registerSyncedAnimatable(software.bernie.geckolib.animatable.GeoAnimatable);
+  public default <D> D getAnimData(long, software.bernie.geckolib.constant.dataticket.SerializableDataTicket<D>);
+  public default <D> void setAnimData(net.minecraft.class_1297, long, software.bernie.geckolib.constant.dataticket.SerializableDataTicket<D>, D);
+  public default <D> void syncAnimData(long, software.bernie.geckolib.constant.dataticket.SerializableDataTicket<D>, D, net.minecraft.class_1297);
+  public default <D> void triggerAnim(net.minecraft.class_1297, long, java.lang.String, java.lang.String);
+  public default void stopTriggeredAnim(net.minecraft.class_1297, long, java.lang.String, java.lang.String);
+  public default void triggerArmorAnim(net.minecraft.class_1297, long, java.lang.String, java.lang.String);
+  public default void stopTriggeredArmorAnim(net.minecraft.class_1297, long, java.lang.String, java.lang.String);
+  public default software.bernie.geckolib.animatable.instance.AnimatableInstanceCache animatableCacheOverride();
+  public default void createGeoRenderer(java.util.function.Consumer<software.bernie.geckolib.animatable.client.GeoRenderProvider>);
+  public default java.lang.Object getRenderProvider();
+}
+Compiled from "AnimatableInstanceCache.java"
+public abstract class software.bernie.geckolib.animatable.instance.AnimatableInstanceCache {
+  public software.bernie.geckolib.animatable.instance.AnimatableInstanceCache(software.bernie.geckolib.animatable.GeoAnimatable);
+  public abstract <T extends software.bernie.geckolib.animatable.GeoAnimatable> software.bernie.geckolib.animation.AnimatableManager<T> getManagerForId(long);
+  public <D> void addDataPoint(long, software.bernie.geckolib.constant.dataticket.DataTicket<D>, D);
+  public <D> D getDataPoint(long, software.bernie.geckolib.constant.dataticket.DataTicket<D>);
+  public java.lang.Object getRenderProvider();
+}
+Compiled from "AnimatableManager.java"
+public class software.bernie.geckolib.animation.AnimatableManager<T extends software.bernie.geckolib.animatable.GeoAnimatable> {
+  public software.bernie.geckolib.animation.AnimatableManager(software.bernie.geckolib.animatable.GeoAnimatable);
+  public void addController(software.bernie.geckolib.animation.AnimationController);
+  public void removeController(java.lang.String);
+  public java.util.Map<java.lang.String, software.bernie.geckolib.animation.AnimationController<T>> getAnimationControllers();
+  public java.util.Map<java.lang.String, software.bernie.geckolib.animation.state.BoneSnapshot> getBoneSnapshotCollection();
+  public void clearSnapshotCache();
+  public double getLastUpdateTime();
+  public void updatedAt(double);
+  public double getFirstTickTime();
+  public void startedAt(double);
+  public boolean isFirstTick();
+  public <D> void setData(software.bernie.geckolib.constant.dataticket.DataTicket<D>, D);
+  public <D> D getData(software.bernie.geckolib.constant.dataticket.DataTicket<D>);
+  public void tryTriggerAnimation(java.lang.String);
+  public void tryTriggerAnimation(java.lang.String, java.lang.String);
+  public void stopTriggeredAnimation(java.lang.String);
+  public void stopTriggeredAnimation(java.lang.String, java.lang.String);
+}
+Compiled from "AnimationController.java"
+public class software.bernie.geckolib.animation.AnimationController<T extends software.bernie.geckolib.animatable.GeoAnimatable> {
+  public software.bernie.geckolib.animation.AnimationController(T, software.bernie.geckolib.animation.AnimationController$AnimationStateHandler<T>);
+  public software.bernie.geckolib.animation.AnimationController(T, java.lang.String, software.bernie.geckolib.animation.AnimationController$AnimationStateHandler<T>);
+  public software.bernie.geckolib.animation.AnimationController(T, int, software.bernie.geckolib.animation.AnimationController$AnimationStateHandler<T>);
+  public software.bernie.geckolib.animation.AnimationController(T, java.lang.String, int, software.bernie.geckolib.animation.AnimationController$AnimationStateHandler<T>);
+  public software.bernie.geckolib.animation.AnimationController<T> setSoundKeyframeHandler(software.bernie.geckolib.animation.AnimationController$SoundKeyframeHandler<T>);
+  public software.bernie.geckolib.animation.AnimationController<T> setParticleKeyframeHandler(software.bernie.geckolib.animation.AnimationController$ParticleKeyframeHandler<T>);
+  public software.bernie.geckolib.animation.AnimationController<T> setCustomInstructionKeyframeHandler(software.bernie.geckolib.animation.AnimationController$CustomKeyframeHandler<T>);
+  public software.bernie.geckolib.animation.AnimationController<T> setAnimationSpeedHandler(java.util.function.Function<T, java.lang.Double>);
+  public software.bernie.geckolib.animation.AnimationController<T> setAnimationSpeed(double);
+  public software.bernie.geckolib.animation.AnimationController<T> setOverrideEasingType(software.bernie.geckolib.animation.EasingType);
+  public software.bernie.geckolib.animation.AnimationController<T> setOverrideEasingTypeFunction(java.util.function.Function<T, software.bernie.geckolib.animation.EasingType>);
+  public software.bernie.geckolib.animation.AnimationController<T> triggerableAnim(java.lang.String, software.bernie.geckolib.animation.RawAnimation);
+  public software.bernie.geckolib.animation.AnimationController<T> receiveTriggeredAnimations();
+  public java.lang.String getName();
+  public software.bernie.geckolib.animation.AnimationProcessor$QueuedAnimation getCurrentAnimation();
+  public software.bernie.geckolib.animation.RawAnimation getTriggeredAnimation();
+  public software.bernie.geckolib.animation.AnimationController$State getAnimationState();
+  public software.bernie.geckolib.animation.AnimationController$AnimationStateHandler<T> getStateHandler();
+  public java.util.Map<java.lang.String, software.bernie.geckolib.animation.keyframe.BoneAnimationQueue> getBoneAnimationQueues();
+  public double getAnimationSpeed();
+  public void forceAnimationReset();
+  public void stop();
+  public software.bernie.geckolib.animation.AnimationController<T> transitionLength(int);
+  public boolean hasAnimationFinished();
+  public software.bernie.geckolib.animation.RawAnimation getCurrentRawAnimation();
+  public boolean isPlayingTriggeredAnimation();
+  public void setAnimation(software.bernie.geckolib.animation.RawAnimation);
+  public boolean tryTriggerAnimation(java.lang.String);
+  public void process(software.bernie.geckolib.model.GeoModel<T>, software.bernie.geckolib.animation.AnimationState<T>, java.util.Map<java.lang.String, software.bernie.geckolib.cache.object.GeoBone>, java.util.Map<java.lang.String, software.bernie.geckolib.animation.state.BoneSnapshot>, double, boolean);
+}
+Compiled from "AnimationState.java"
+public class software.bernie.geckolib.animation.AnimationState<T extends software.bernie.geckolib.animatable.GeoAnimatable> {
+  public double animationTick;
+  public software.bernie.geckolib.animation.AnimationState(T, float, float, float, boolean);
+  public double getAnimationTick();
+  public T getAnimatable();
+  public float getLimbSwing();
+  public float getLimbSwingAmount();
+  public float getPartialTick();
+  public boolean isMoving();
+  public software.bernie.geckolib.animation.AnimationController<T> getController();
+  public software.bernie.geckolib.animation.AnimationState<T> withController(software.bernie.geckolib.animation.AnimationController<T>);
+  public java.util.Map<software.bernie.geckolib.constant.dataticket.DataTicket<?>, ?> getExtraData();
+  public <D> D getData(software.bernie.geckolib.constant.dataticket.DataTicket<D>);
+  public <D> void setData(software.bernie.geckolib.constant.dataticket.DataTicket<D>, D);
+  public void setAnimation(software.bernie.geckolib.animation.RawAnimation);
+  public software.bernie.geckolib.animation.PlayState setAndContinue(software.bernie.geckolib.animation.RawAnimation);
+  public boolean isCurrentAnimation(software.bernie.geckolib.animation.RawAnimation);
+  public boolean isCurrentAnimationStage(java.lang.String);
+  public void resetCurrentAnimation();
+  public void setControllerSpeed(float);
+}
+Compiled from "PlayState.java"
+public final class software.bernie.geckolib.animation.PlayState extends java.lang.Enum<software.bernie.geckolib.animation.PlayState> {
+  public static final software.bernie.geckolib.animation.PlayState CONTINUE;
+  public static final software.bernie.geckolib.animation.PlayState STOP;
+  public static software.bernie.geckolib.animation.PlayState[] values();
+  public static software.bernie.geckolib.animation.PlayState valueOf(java.lang.String);
+}
+Compiled from "RawAnimation.java"
+public final class software.bernie.geckolib.animation.RawAnimation {
+  public static final net.minecraft.class_9139<io.netty.buffer.ByteBuf, software.bernie.geckolib.animation.RawAnimation> STREAM_CODEC;
+  public static software.bernie.geckolib.animation.RawAnimation begin();
+  public software.bernie.geckolib.animation.RawAnimation thenPlay(java.lang.String);
+  public software.bernie.geckolib.animation.RawAnimation thenLoop(java.lang.String);
+  public software.bernie.geckolib.animation.RawAnimation thenWait(int);
+  public software.bernie.geckolib.animation.RawAnimation thenPlayAndHold(java.lang.String);
+  public software.bernie.geckolib.animation.RawAnimation thenPlayXTimes(java.lang.String, int);
+  public software.bernie.geckolib.animation.RawAnimation then(java.lang.String, software.bernie.geckolib.animation.Animation$LoopType);
+  public java.util.List<software.bernie.geckolib.animation.RawAnimation$Stage> getAnimationStages();
+  public static software.bernie.geckolib.animation.RawAnimation copyOf(software.bernie.geckolib.animation.RawAnimation);
+  public int getStageCount();
+  public boolean equals(java.lang.Object);
+  public int hashCode();
+}
+Compiled from "BakedGeoModel.java"
+public final class software.bernie.geckolib.cache.object.BakedGeoModel extends java.lang.Record {
+  public software.bernie.geckolib.cache.object.BakedGeoModel(java.util.List<software.bernie.geckolib.cache.object.GeoBone>, software.bernie.geckolib.loading.json.raw.ModelProperties);
+  public java.util.Optional<software.bernie.geckolib.cache.object.GeoBone> getBone(java.lang.String);
+  public software.bernie.geckolib.cache.object.GeoBone searchForChildBone(software.bernie.geckolib.cache.object.GeoBone, java.lang.String);
+  public final java.lang.String toString();
+  public final int hashCode();
+  public final boolean equals(java.lang.Object);
+  public java.util.List<software.bernie.geckolib.cache.object.GeoBone> topLevelBones();
+  public software.bernie.geckolib.loading.json.raw.ModelProperties properties();
+}
+Compiled from "GeoBone.java"
+public class software.bernie.geckolib.cache.object.GeoBone {
+  public software.bernie.geckolib.cache.object.GeoBone(software.bernie.geckolib.cache.object.GeoBone, java.lang.String, java.lang.Boolean, java.lang.Double, java.lang.Boolean, java.lang.Boolean);
+  public java.lang.String getName();
+  public software.bernie.geckolib.cache.object.GeoBone getParent();
+  public float getRotX();
+  public float getRotY();
+  public float getRotZ();
+  public float getPosX();
+  public float getPosY();
+  public float getPosZ();
+  public float getScaleX();
+  public float getScaleY();
+  public float getScaleZ();
+  public void setRotX(float);
+  public void setRotY(float);
+  public void setRotZ(float);
+  public void updateRotation(float, float, float);
+  public void setPosX(float);
+  public void setPosY(float);
+  public void setPosZ(float);
+  public void updatePosition(float, float, float);
+  public void setScaleX(float);
+  public void setScaleY(float);
+  public void setScaleZ(float);
+  public void updateScale(float, float, float);
+  public boolean isHidden();
+  public void setHidden(boolean);
+  public void setChildrenHidden(boolean);
+  public void setPivotX(float);
+  public void setPivotY(float);
+  public void setPivotZ(float);
+  public void updatePivot(float, float, float);
+  public float getPivotX();
+  public float getPivotY();
+  public float getPivotZ();
+  public boolean isHidingChildren();
+  public void markScaleAsChanged();
+  public void markRotationAsChanged();
+  public void markPositionAsChanged();
+  public boolean hasScaleChanged();
+  public boolean hasRotationChanged();
+  public boolean hasPositionChanged();
+  public void resetStateChanges();
+  public software.bernie.geckolib.animation.state.BoneSnapshot getInitialSnapshot();
+  public java.util.List<software.bernie.geckolib.cache.object.GeoBone> getChildBones();
+  public void saveInitialSnapshot();
+  public java.lang.Boolean getMirror();
+  public java.lang.Double getInflate();
+  public java.lang.Boolean shouldNeverRender();
+  public java.lang.Boolean getReset();
+  public java.util.List<software.bernie.geckolib.cache.object.GeoCube> getCubes();
+  public boolean isTrackingMatrices();
+  public void setTrackingMatrices(boolean);
+  public org.joml.Matrix4f getModelSpaceMatrix();
+  public void setModelSpaceMatrix(org.joml.Matrix4f);
+  public org.joml.Matrix4f getLocalSpaceMatrix();
+  public void setLocalSpaceMatrix(org.joml.Matrix4f);
+  public org.joml.Matrix4f getWorldSpaceMatrix();
+  public void setWorldSpaceMatrix(org.joml.Matrix4f);
+  public void setWorldSpaceNormal(org.joml.Matrix3f);
+  public org.joml.Matrix3f getWorldSpaceNormal();
+  public org.joml.Vector3d getLocalPosition();
+  public org.joml.Vector3d getModelPosition();
+  public org.joml.Vector3d getWorldPosition();
+  public void setModelPosition(org.joml.Vector3d);
+  public org.joml.Matrix4f getModelRotationMatrix();
+  public org.joml.Vector3d getPositionVector();
+  public org.joml.Vector3d getRotationVector();
+  public org.joml.Vector3d getScaleVector();
+  public void addRotationOffsetFromBone(software.bernie.geckolib.cache.object.GeoBone);
+  public software.bernie.geckolib.animation.state.BoneSnapshot saveSnapshot();
+  public boolean equals(java.lang.Object);
+  public int hashCode();
+}
+Compiled from "AnimatableTexture.java"
+public class software.bernie.geckolib.cache.texture.AnimatableTexture extends net.minecraft.class_1049 {
+  public software.bernie.geckolib.cache.texture.AnimatableTexture(net.minecraft.class_2960);
+  public void method_4625(net.minecraft.class_3300) throws java.io.IOException;
+  public boolean isAnimated();
+  public static void setAndUpdate(net.minecraft.class_2960);
+  public static void setAndUpdate(net.minecraft.class_2960, int);
+  public void setAnimationFrame(int);
+}
+Compiled from "DefaultedGeoModel.java"
+public abstract class software.bernie.geckolib.model.DefaultedGeoModel<T extends software.bernie.geckolib.animatable.GeoAnimatable> extends software.bernie.geckolib.model.GeoModel<T> {
+  public software.bernie.geckolib.model.DefaultedGeoModel(net.minecraft.class_2960);
+  public software.bernie.geckolib.model.DefaultedGeoModel<T> withAltModel(net.minecraft.class_2960);
+  public software.bernie.geckolib.model.DefaultedGeoModel<T> withAltAnimations(net.minecraft.class_2960);
+  public software.bernie.geckolib.model.DefaultedGeoModel<T> withAltTexture(net.minecraft.class_2960);
+  public net.minecraft.class_2960 buildFormattedModelPath(net.minecraft.class_2960);
+  public net.minecraft.class_2960 buildFormattedAnimationPath(net.minecraft.class_2960);
+  public net.minecraft.class_2960 buildFormattedTexturePath(net.minecraft.class_2960);
+  public net.minecraft.class_2960 getModelResource(T);
+  public net.minecraft.class_2960 getTextureResource(T);
+  public net.minecraft.class_2960 getAnimationResource(T);
+}
+Compiled from "GeoModel.java"
+public abstract class software.bernie.geckolib.model.GeoModel<T extends software.bernie.geckolib.animatable.GeoAnimatable> {
+  public software.bernie.geckolib.model.GeoModel();
+  public net.minecraft.class_2960 getModelResource(T, software.bernie.geckolib.renderer.GeoRenderer<T>);
+  public abstract net.minecraft.class_2960 getModelResource(T);
+  public net.minecraft.class_2960 getTextureResource(T, software.bernie.geckolib.renderer.GeoRenderer<T>);
+  public abstract net.minecraft.class_2960 getTextureResource(T);
+  public abstract net.minecraft.class_2960 getAnimationResource(T);
+  public net.minecraft.class_2960[] getAnimationResourceFallbacks(T);
+  public boolean crashIfBoneMissing();
+  public net.minecraft.class_1921 getRenderType(T, net.minecraft.class_2960);
+  public software.bernie.geckolib.cache.object.BakedGeoModel getBakedModel(net.minecraft.class_2960);
+  public java.util.Optional<software.bernie.geckolib.cache.object.GeoBone> getBone(java.lang.String);
+  public software.bernie.geckolib.animation.Animation getAnimation(T, java.lang.String);
+  public software.bernie.geckolib.animation.AnimationProcessor<T> getAnimationProcessor();
+  public void addAdditionalStateData(T, long, java.util.function.BiConsumer<software.bernie.geckolib.constant.dataticket.DataTicket<T>, T>);
+  public void handleAnimations(T, long, software.bernie.geckolib.animation.AnimationState<T>, float);
+  public void setCustomAnimations(T, long, software.bernie.geckolib.animation.AnimationState<T>);
+  public void applyMolangQueries(software.bernie.geckolib.animation.AnimationState<T>, double);
+}
+Compiled from "GeoItemRenderer.java"
+public class software.bernie.geckolib.renderer.GeoItemRenderer<T extends net.minecraft.class_1792 & software.bernie.geckolib.animatable.GeoAnimatable> extends net.minecraft.class_756 implements software.bernie.geckolib.renderer.GeoRenderer<T> {
+  public <I extends T> software.bernie.geckolib.renderer.GeoItemRenderer(I);
+  public software.bernie.geckolib.renderer.GeoItemRenderer(software.bernie.geckolib.model.GeoModel<T>);
+  public software.bernie.geckolib.renderer.GeoItemRenderer(net.minecraft.class_824, net.minecraft.class_5599, software.bernie.geckolib.model.GeoModel<T>);
+  public software.bernie.geckolib.model.GeoModel<T> getGeoModel();
+  public T getAnimatable();
+  public net.minecraft.class_1799 getCurrentItemStack();
+  public software.bernie.geckolib.renderer.GeoItemRenderer<T> useAlternateGuiLighting();
+  public long getInstanceId(T);
+  public net.minecraft.class_2960 getTextureLocation(T);
+  public java.util.List<software.bernie.geckolib.renderer.layer.GeoRenderLayer<T>> getRenderLayers();
+  public software.bernie.geckolib.renderer.GeoItemRenderer<T> addRenderLayer(software.bernie.geckolib.renderer.layer.GeoRenderLayer<T>);
+  public software.bernie.geckolib.renderer.GeoItemRenderer<T> withScale(float);
+  public software.bernie.geckolib.renderer.GeoItemRenderer<T> withScale(float, float);
+  public void preRender(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_4597, net.minecraft.class_4588, boolean, float, int, int, int);
+  public void method_3166(net.minecraft.class_1799, net.minecraft.class_811, net.minecraft.class_4587, net.minecraft.class_4597, int, int);
+  public void actuallyRender(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_1921, net.minecraft.class_4597, net.minecraft.class_4588, boolean, float, int, int, int);
+  public void doPostRenderCleanup();
+  public void renderRecursively(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.GeoBone, net.minecraft.class_1921, net.minecraft.class_4597, net.minecraft.class_4588, boolean, float, int, int, int);
+  public void setupLightingForGuiRender();
+  public void updateAnimatedTextureFrame(T);
+  public void fireCompileRenderLayersEvent();
+  public boolean firePreRenderEvent(net.minecraft.class_4587, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_4597, float, int);
+  public void firePostRenderEvent(net.minecraft.class_4587, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_4597, float, int);
+  public void updateAnimatedTextureFrame(software.bernie.geckolib.animatable.GeoAnimatable);
+  public void renderRecursively(net.minecraft.class_4587, software.bernie.geckolib.animatable.GeoAnimatable, software.bernie.geckolib.cache.object.GeoBone, net.minecraft.class_1921, net.minecraft.class_4597, net.minecraft.class_4588, boolean, float, int, int, int);
+  public void preRender(net.minecraft.class_4587, software.bernie.geckolib.animatable.GeoAnimatable, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_4597, net.minecraft.class_4588, boolean, float, int, int, int);
+  public void actuallyRender(net.minecraft.class_4587, software.bernie.geckolib.animatable.GeoAnimatable, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_1921, net.minecraft.class_4597, net.minecraft.class_4588, boolean, float, int, int, int);
+  public long getInstanceId(software.bernie.geckolib.animatable.GeoAnimatable);
+  public net.minecraft.class_2960 getTextureLocation(software.bernie.geckolib.animatable.GeoAnimatable);
+  public software.bernie.geckolib.animatable.GeoAnimatable getAnimatable();
+}
+Compiled from "GeoObjectRenderer.java"
+public class software.bernie.geckolib.renderer.GeoObjectRenderer<T extends software.bernie.geckolib.animatable.GeoAnimatable> implements software.bernie.geckolib.renderer.GeoRenderer<T> {
+  public software.bernie.geckolib.renderer.GeoObjectRenderer(software.bernie.geckolib.model.GeoModel<T>);
+  public software.bernie.geckolib.model.GeoModel<T> getGeoModel();
+  public T getAnimatable();
+  public net.minecraft.class_2960 getTextureLocation(T);
+  public java.util.List<software.bernie.geckolib.renderer.layer.GeoRenderLayer<T>> getRenderLayers();
+  public software.bernie.geckolib.renderer.GeoObjectRenderer<T> addRenderLayer(software.bernie.geckolib.renderer.layer.GeoRenderLayer<T>);
+  public software.bernie.geckolib.renderer.GeoObjectRenderer<T> withScale(float);
+  public software.bernie.geckolib.renderer.GeoObjectRenderer<T> withScale(float, float);
+  public void render(net.minecraft.class_4587, T, net.minecraft.class_4597, net.minecraft.class_1921, net.minecraft.class_4588, int, float);
+  public void preRender(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_4597, net.minecraft.class_4588, boolean, float, int, int, int);
+  public void actuallyRender(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_1921, net.minecraft.class_4597, net.minecraft.class_4588, boolean, float, int, int, int);
+  public void doPostRenderCleanup();
+  public void renderRecursively(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.GeoBone, net.minecraft.class_1921, net.minecraft.class_4597, net.minecraft.class_4588, boolean, float, int, int, int);
+  public void updateAnimatedTextureFrame(T);
+  public void fireCompileRenderLayersEvent();
+  public boolean firePreRenderEvent(net.minecraft.class_4587, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_4597, float, int);
+  public void firePostRenderEvent(net.minecraft.class_4587, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_4597, float, int);
+}
+Compiled from "GeoRenderer.java"
+public interface software.bernie.geckolib.renderer.GeoRenderer<T extends software.bernie.geckolib.animatable.GeoAnimatable> {
+  public abstract software.bernie.geckolib.model.GeoModel<T> getGeoModel();
+  public abstract T getAnimatable();
+  public default net.minecraft.class_2960 getTextureLocation(T);
+  public default java.util.List<software.bernie.geckolib.renderer.layer.GeoRenderLayer<T>> getRenderLayers();
+  public default net.minecraft.class_1921 getRenderType(T, net.minecraft.class_2960, net.minecraft.class_4597, float);
+  public default software.bernie.geckolib.util.Color getRenderColor(T, float, int);
+  public default int getPackedOverlay(T, float, float);
+  public default long getInstanceId(T);
+  public default float getMotionAnimThreshold(T);
+  public default void defaultRender(net.minecraft.class_4587, T, net.minecraft.class_4597, net.minecraft.class_1921, net.minecraft.class_4588, float, float, int);
+  public default void reRender(software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_4587, net.minecraft.class_4597, T, net.minecraft.class_1921, net.minecraft.class_4588, float, int, int, int);
+  public default void actuallyRender(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_1921, net.minecraft.class_4597, net.minecraft.class_4588, boolean, float, int, int, int);
+  public default void preApplyRenderLayers(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_1921, net.minecraft.class_4597, net.minecraft.class_4588, float, int, int);
+  public default void applyRenderLayersForBone(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.GeoBone, net.minecraft.class_1921, net.minecraft.class_4597, net.minecraft.class_4588, float, int, int);
+  public default void applyRenderLayers(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_1921, net.minecraft.class_4597, net.minecraft.class_4588, float, int, int);
+  public default void preRender(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_4597, net.minecraft.class_4588, boolean, float, int, int, int);
+  public default void postRender(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_4597, net.minecraft.class_4588, boolean, float, int, int, int);
+  public default void renderFinal(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_4597, net.minecraft.class_4588, float, int, int, int);
+  public default void doPostRenderCleanup();
+  public default void renderRecursively(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.GeoBone, net.minecraft.class_1921, net.minecraft.class_4597, net.minecraft.class_4588, boolean, float, int, int, int);
+  public default void renderCubesOfBone(net.minecraft.class_4587, software.bernie.geckolib.cache.object.GeoBone, net.minecraft.class_4588, int, int, int);
+  public default void renderChildBones(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.GeoBone, net.minecraft.class_1921, net.minecraft.class_4597, net.minecraft.class_4588, boolean, float, int, int, int);
+  public default void renderCube(net.minecraft.class_4587, software.bernie.geckolib.cache.object.GeoCube, net.minecraft.class_4588, int, int, int);
+  public default void createVerticesOfQuad(software.bernie.geckolib.cache.object.GeoQuad, org.joml.Matrix4f, org.joml.Vector3f, net.minecraft.class_4588, int, int, int);
+  public abstract void fireCompileRenderLayersEvent();
+  public abstract boolean firePreRenderEvent(net.minecraft.class_4587, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_4597, float, int);
+  public abstract void firePostRenderEvent(net.minecraft.class_4587, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_4597, float, int);
+  public default void scaleModelForRender(float, float, net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.BakedGeoModel, boolean, float, int, int);
+  public abstract void updateAnimatedTextureFrame(T);
+  public default net.minecraft.class_4588 checkAndRefreshBuffer(boolean, net.minecraft.class_4588, net.minecraft.class_4597, net.minecraft.class_1921);
+}
+Compiled from "AutoGlowingGeoLayer.java"
+public class software.bernie.geckolib.renderer.layer.AutoGlowingGeoLayer<T extends software.bernie.geckolib.animatable.GeoAnimatable> extends software.bernie.geckolib.renderer.layer.GeoRenderLayer<T> {
+  public software.bernie.geckolib.renderer.layer.AutoGlowingGeoLayer(software.bernie.geckolib.renderer.GeoRenderer<T>);
+  public void render(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_1921, net.minecraft.class_4597, net.minecraft.class_4588, float, int, int);
+}
+Compiled from "GeoRenderLayer.java"
+public abstract class software.bernie.geckolib.renderer.layer.GeoRenderLayer<T extends software.bernie.geckolib.animatable.GeoAnimatable> {
+  public software.bernie.geckolib.renderer.layer.GeoRenderLayer(software.bernie.geckolib.renderer.GeoRenderer<T>);
+  public software.bernie.geckolib.model.GeoModel<T> getGeoModel();
+  public software.bernie.geckolib.cache.object.BakedGeoModel getDefaultBakedModel(T);
+  public software.bernie.geckolib.renderer.GeoRenderer<T> getRenderer();
+  public void preRender(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_1921, net.minecraft.class_4597, net.minecraft.class_4588, float, int, int);
+  public void render(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.BakedGeoModel, net.minecraft.class_1921, net.minecraft.class_4597, net.minecraft.class_4588, float, int, int);
+  public void renderForBone(net.minecraft.class_4587, T, software.bernie.geckolib.cache.object.GeoBone, net.minecraft.class_1921, net.minecraft.class_4597, net.minecraft.class_4588, float, int, int);
+}
+Compiled from "GeckoLibClient.java"
+public interface software.bernie.geckolib.service.GeckoLibClient {
+  public abstract <T extends net.minecraft.class_1309 & software.bernie.geckolib.animatable.GeoAnimatable> net.minecraft.class_572<?> getArmorModelForItem(T, net.minecraft.class_1799, net.minecraft.class_1304, net.minecraft.class_572<net.minecraft.class_1309>);
+  public abstract software.bernie.geckolib.model.GeoModel<?> getGeoModelForItem(net.minecraft.class_1799);
+  public abstract software.bernie.geckolib.model.GeoModel<?> getGeoModelForArmor(net.minecraft.class_1799);
+}
+Compiled from "GeckoLibUtil.java"
+public final class software.bernie.geckolib.util.GeckoLibUtil {
+  public static final java.util.Map<java.lang.String, software.bernie.geckolib.animatable.GeoAnimatable> SYNCED_ANIMATABLES;
+  public software.bernie.geckolib.util.GeckoLibUtil();
+  public static software.bernie.geckolib.animatable.instance.AnimatableInstanceCache createInstanceCache(software.bernie.geckolib.animatable.GeoAnimatable);
+  public static software.bernie.geckolib.animatable.instance.AnimatableInstanceCache createInstanceCache(software.bernie.geckolib.animatable.GeoAnimatable, boolean);
+  public static synchronized software.bernie.geckolib.animation.Animation$LoopType addCustomLoopType(java.lang.String, software.bernie.geckolib.animation.Animation$LoopType);
+  public static synchronized software.bernie.geckolib.animation.EasingType addCustomEasingType(java.lang.String, software.bernie.geckolib.animation.EasingType);
+  public static synchronized void addCustomBakedModelFactory(java.lang.String, software.bernie.geckolib.loading.object.BakedModelFactory);
+  public static synchronized <D> software.bernie.geckolib.constant.dataticket.SerializableDataTicket<D> addDataTicket(software.bernie.geckolib.constant.dataticket.SerializableDataTicket<D>);
+  public static synchronized void registerSyncedAnimatable(software.bernie.geckolib.animatable.GeoAnimatable);
+  public static software.bernie.geckolib.animatable.GeoAnimatable getSyncedAnimatable(java.lang.String);
+  public static java.lang.String getSyncedSingletonAnimatableId(software.bernie.geckolib.animatable.GeoAnimatable);
+}
+{
+	"schemaVersion": 1,
+	"id": "geckolib",
+	"version": "4.9.3",
+	"name": "GeckoLib 4",
+	"description": "GeckoLib is an animation engine for Minecraft Mods, with support for complex 3D keyframe-based animations, 30+ easings, concurrent animation support, sound and particle keyframes, event keyframes, and more.",
+	"authors": [
+		"Gecko, Eliot, AzureDoom, DerToaster, Tslat, Witixin"
+	],
+	"contact": {
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/geckolib",
+		"issues": "https://github.com/bernie-g/geckolib/issues",
+		"sources": "https://github.com/bernie-g/geckolib"
+	},
+	"license": "MIT",
+	"icon": "geckolib.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"software.bernie.geckolib.GeckoLib"
+		],
+		"client": [
+			"software.bernie.geckolib.GeckoLibClient"
+		]
+	},
+	"mixins": [
+		"geckolib.mixins.json"
+	],
+	"accessWidener": "geckolib.accesswidener",
+	"depends": {
+   		"fabricloader": ">=0.17",
+		"fabric-api": ">=0.100.0+1.21",
+		"java": ">=17",
+		"minecraft": ">=1.21.1"
+	},
+	"breaks": {
+		"geckoanimfix": "*"
+	},
+	"custom": {
+		"modmenu": {
+			"badges": [ "library" ]
+		}
+	}
+}
