@@ -7,9 +7,11 @@
     "fabricLoader": "0.20.1",
     "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.11/Quantum_Network_0.5.11.mrpack",
     "size": 100964527,
-    "publicado": "2026-12-17T07:08:54Z",
+    "publicado": "2026-12-17T10:02:10Z",
     "nota": "Quantum Dungeons 0.5.11: armaduras 3D, 30 talismanes, barras de jefe nuevas, iconos de habilidades y menú de pausa de Quantum.",
-    "sha256": "8a3c4ce2b93ecb6a826526150e8925e8aba470b76444f8384f45b7dac4b0f525"
+    "sha256": "8a3c4ce2b93ecb6a826526150e8925e8aba470b76444f8384f45b7dac4b0f525",
+    "sha1": "78b864de04329cd7763736983c86c60bb3ec984f",
+    "sha512": "37d46a046ba02f200b585ffb673612c1ae86b402c0da468198a035ae017a55359a1eaf0765cffbf5afd82d28ef80c7382e5b522002bcb1323af4b0c8f4d153d8"
   },
   "launcher": {
     "version": "2.5.8",
