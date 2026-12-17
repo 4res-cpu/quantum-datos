@@ -1,24 +1,24 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.5.13",
+    "version": "network-0.5.15",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.13/Quantum_Network_0.5.13.mrpack",
-    "size": 92532321,
-    "publicado": "2026-12-17T17:11:23Z",
-    "nota": "Quantum Dungeons 0.5.12: mazmorras generadas con conectores, nuevos jefes y ciclón, cofre final rediseñado, armas y armaduras del GTS protegidas, minimapa verde/naranja y teclas sin conflictos.",
-    "sha256": "0f2480f59e849cddf8f331da4fd02aa6409a08bce1038b685d5d8e3a4b163132",
-    "sha1": "1489c8b7b18589273f1bebd9cb1d2f2f58b04846",
-    "sha512": "794f5f99ef8efe9712bb21b3cfad36994782ce94bbbeae53e1f50e69692499429afa7576661716981c6444bcd677e31f54a0534da79eccb3978c75361743670a"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.15/Quantum_Network_0.5.15.mrpack",
+    "size": 92652509,
+    "publicado": "2026-12-17T23:02:12Z",
+    "nota": "Quantum Dungeons 0.5.15: antiduplicación sin pérdidas, NPC animados con nuevas interfaces, orbes con clic derecho, armas 3D y talismanes ajustados, HUD rediseñado y los modelos de la ampliación de mazmorras (pack Dungeon Starter, CC0).",
+    "sha256": "1dd459bc8afa53378eb3e7b12e189cc99a1a3e62a5082c1681e0f8ffd43fab8d",
+    "sha1": "291fab4051759277d7e37ac4a526f04a3ee46826",
+    "sha512": "d89881908b85ba9cc0f8082d63e456d0ac390bc7d6f63d1bed14f90e5048696c18b195be86589d9e93d49fe0d781f6b05e055d6f5685971768541e146919c215"
   },
   "launcher": {
     "version": "2.5.8",
     "descarga": "https://github.com/4res-cpu/quantum-launcher/releases/latest"
   },
   "teclas": {
-    "version": 3,
+    "version": 4,
     "mapa": {
       "key.attack": "key.mouse.left",
       "key.use": "key.mouse.right",
@@ -226,7 +226,6 @@
       "key.quantumdungeons.habilidad": "key.keyboard.z",
       "key.quantumdungeons.definitiva": "key.keyboard.x",
       "key.quantumdungeons.orden": "key.keyboard.c",
-      "key.quantumdungeons.orbe": "key.keyboard.g",
       "key.quantumdungeons.expedicion": "key.keyboard.h",
       "key.quantumdungeons.inspeccionar": "key.keyboard.n"
     }
