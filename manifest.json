@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.5.11",
+    "version": "network-0.5.12",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.11/Quantum_Network_0.5.11.mrpack",
-    "size": 100964527,
-    "publicado": "2026-12-17T10:02:10Z",
-    "nota": "Quantum Dungeons 0.5.11: armaduras 3D, 30 talismanes, barras de jefe nuevas, iconos de habilidades y menú de pausa de Quantum.",
-    "sha256": "8a3c4ce2b93ecb6a826526150e8925e8aba470b76444f8384f45b7dac4b0f525",
-    "sha1": "78b864de04329cd7763736983c86c60bb3ec984f",
-    "sha512": "37d46a046ba02f200b585ffb673612c1ae86b402c0da468198a035ae017a55359a1eaf0765cffbf5afd82d28ef80c7382e5b522002bcb1323af4b0c8f4d153d8"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.12/Quantum_Network_0.5.12.mrpack",
+    "size": 101665029,
+    "publicado": "2026-12-17T16:30:40Z",
+    "nota": "Quantum Dungeons 0.5.12: NPC de mazmorras, orbes, nuevas armas y armaduras 3D, estatua y menús estilo mazmorra.",
+    "sha256": "8f15cff4b663226d3f696322f7d8462c2fd80c57bd63633de5c64e635ed41f88",
+    "sha1": "891840da3fda41b2e0ca85f3e81e690a909b4445",
+    "sha512": "113a726d93d9ab031bf7294beaa5de8e3efcb40ce0237790f3199c8424cbb7b466ecbb093c0ee823fcf7f59997a751607b42f6bcc2e11e2d78a3f08d8b030649"
   },
   "launcher": {
     "version": "2.5.8",
