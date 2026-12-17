@@ -1,6 +1,0 @@
-{
- "parent": "minecraft:item/generated",
- "textures": {
-  "layer0": "quantumdungeons:item/talisman_25"
- }
-}
