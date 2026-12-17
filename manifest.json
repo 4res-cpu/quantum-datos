@@ -1,16 +1,15 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.5.10",
+    "version": "network-0.5.11",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.10/Quantum_Network_0.5.10.mrpack",
-    "size": 99737905,
-    "sha1": "2f8ad996f324ca08f1980937c46496698fa3c558",
-    "sha512": "a24301a2c995428117c3a4b730543a1303c234ea5b02757c5dd5cd1cce269500506fa7391d85eea1a3138a05e41370e66d78d9d3d5d434aad28c274d781c3433",
-    "publicado": "2026-12-16T19:06:59Z",
-    "nota": "Quantum Dungeons 0.5.10: vuelve Gengar al Carnaval de las Sombras, con cuatro fases clásicas, portales, ilusiones y efectos de combate mejorados."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.11/Quantum_Network_0.5.11.mrpack",
+    "size": 100964527,
+    "publicado": "2026-12-17T07:08:54Z",
+    "nota": "Quantum Dungeons 0.5.11: armaduras 3D, 30 talismanes, barras de jefe nuevas, iconos de habilidades y menú de pausa de Quantum.",
+    "sha256": "8a3c4ce2b93ecb6a826526150e8925e8aba470b76444f8384f45b7dac4b0f525"
   },
   "launcher": {
     "version": "2.5.8",
