@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "quantumdungeons",
+  "version": "0.1.0",
+  "name": "Quantum Dungeons",
+  "description": "Mazmorras cooperativas con combate híbrido en tiempo real para Quantum Network.",
+  "authors": [
+    "Quantum"
+  ],
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "net.quantum.dungeons.QuantumDungeons"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "fabric-api": "*",
+    "cobblemon": ">=1.8.0"
+  },
+  "mixins": [
+    "quantumdungeons.mixins.json"
+  ]
+}

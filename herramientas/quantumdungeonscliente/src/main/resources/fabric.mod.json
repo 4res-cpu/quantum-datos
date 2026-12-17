@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "quantumdungeonscliente",
+  "version": "1.0.0",
+  "name": "Quantum Dungeons (cliente)",
+  "description": "Interfaz de las mazmorras de Quantum Network: HUD, minimapa, menús propios y armas 3D animadas.",
+  "authors": [
+    "Quantum"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.quantum.dungeons.cliente.ClienteMazmorras",
+      "net.quantum.core.CoreCliente"
+    ]
+  },
+  "mixins": [
+    "quantumdungeonscliente.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "fabric-api": "*",
+    "geckolib": ">=4.7"
+  }
+}

@@ -1,0 +1,612 @@
+{
+ "anvilfall_warhammer": {
+  "formato": "geo",
+  "clips": [
+   "draw",
+   "put_away",
+   "idle",
+   "attack_1",
+   "attack_2",
+   "heavy_attack",
+   "block",
+   "inspect"
+  ],
+  "efectos_omitidos": [],
+  "caja": [
+   [
+    -1.6,
+    -32.6,
+    -26.2
+   ],
+   [
+    17.6,
+    22.3,
+    -17.8
+   ]
+  ],
+  "agarre": [
+   8,
+   -16,
+   -22
+  ],
+  "brillo": false,
+  "huesos": [
+   "root",
+   "rig",
+   "weapon",
+   "pommel_ring",
+   "ring_charm"
+  ]
+ },
+ "big_dark_chest": {
+  "formato": "geo",
+  "clips": [
+   "chest",
+   "idle"
+  ],
+  "efectos_omitidos": [],
+  "caja": [
+   [
+    -14.5,
+    0,
+    -15
+   ],
+   [
+    14.5,
+    31.572,
+    15
+   ]
+  ],
+  "agarre": [
+   0.0,
+   0,
+   0.0
+  ],
+  "brillo": true,
+  "huesos": [
+   "darkchest",
+   "top4",
+   "shine",
+   "backshine"
+  ]
+ },
+ "boltfeeder_crossbow": {
+  "formato": "geo",
+  "clips": [
+   "cocked_idle",
+   "work_lever",
+   "shoot",
+   "rapid_fire",
+   "unstrung"
+  ],
+  "efectos_omitidos": [],
+  "caja": [
+   [
+    -12.5,
+    -0.069,
+    -15.52
+   ],
+   [
+    12.5,
+    21.4,
+    16.8
+   ]
+  ],
+  "agarre": [
+   0.0,
+   -0.069,
+   0.64
+  ],
+  "brillo": false,
+  "huesos": [
+   "root",
+   "stock",
+   "trigger",
+   "sightLeaf",
+   "sightBead",
+   "limbR",
+   "stringR",
+   "limbL",
+   "stringL",
+   "magazine",
+   "magLid",
+   "lever",
+   "bolt"
+  ]
+ },
+ "death_crossbow": {
+  "formato": "geo",
+  "clips": [],
+  "efectos_omitidos": [],
+  "caja": [
+   [
+    -24,
+    0,
+    -5
+   ],
+   [
+    24,
+    68,
+    5
+   ]
+  ],
+  "agarre": [
+   0.0,
+   0,
+   0.0
+  ],
+  "brillo": false,
+  "huesos": [
+   "death_crossbow",
+   "stock",
+   "skull",
+   "limbs",
+   "string",
+   "bolt"
+  ]
+ },
+ "death_sword": {
+  "formato": "geo",
+  "clips": [],
+  "efectos_omitidos": [],
+  "caja": [
+   [
+    -17,
+    -5,
+    -5
+   ],
+   [
+    17,
+    64,
+    5
+   ]
+  ],
+  "agarre": [
+   0,
+   9,
+   0
+  ],
+  "brillo": false,
+  "huesos": [
+   "death_sword",
+   "handle",
+   "skull",
+   "guard",
+   "blade"
+  ]
+ },
+ "emberheart_fire_staff": {
+  "formato": "geo",
+  "clips": [
+   "draw",
+   "put_away",
+   "idle",
+   "attack_1",
+   "attack_2",
+   "charge_attack",
+   "cast",
+   "channel",
+   "inspect"
+  ],
+  "efectos_omitidos": [],
+  "caja": [
+   [
+    7.221,
+    -44,
+    -26.779
+   ],
+   [
+    13.9,
+    23.71,
+    -21.221
+   ]
+  ],
+  "agarre": [
+   10,
+   -18,
+   -24
+  ],
+  "brillo": false,
+  "huesos": [
+   "root",
+   "rig",
+   "weapon",
+   "core",
+   "talisman0",
+   "talisman1",
+   "flame",
+   "sparks"
+  ]
+ },
+ "frostfang_greatsword": {
+  "formato": "geo",
+  "clips": [
+   "idle",
+   "spin",
+   "swing",
+   "shimmer",
+   "plant"
+  ],
+  "efectos_omitidos": [],
+  "caja": [
+   [
+    -18.1,
+    2.5,
+    -3.3
+   ],
+   [
+    17.6,
+    60.5,
+    2.8
+   ]
+  ],
+  "agarre": [
+   -0.25,
+   2.5,
+   -0.25
+  ],
+  "brillo": false,
+  "huesos": [
+   "root",
+   "sword",
+   "gem",
+   "coregem",
+   "orbit",
+   "shard0",
+   "shard1",
+   "shard2",
+   "shard3"
+  ]
+ },
+ "gravewake_blade": {
+  "formato": "geo",
+  "clips": [],
+  "efectos_omitidos": [],
+  "caja": [
+   [
+    -20.167,
+    -5,
+    -3.5
+   ],
+   [
+    20.167,
+    120.225,
+    3
+   ]
+  ],
+  "agarre": [
+   0,
+   12,
+   0
+  ],
+  "brillo": false,
+  "huesos": [
+   "root",
+   "handle",
+   "guard",
+   "blade"
+  ]
+ },
+ "grimhew_axe": {
+  "formato": "java",
+  "clips": [],
+  "textura_animada": true
+ },
+ "nightfall_bow": {
+  "formato": "java",
+  "clips": [],
+  "textura_animada": true
+ },
+ "rimefrost_wand": {
+  "formato": "geo",
+  "clips": [
+   "draw",
+   "put_away",
+   "idle",
+   "attack_1",
+   "attack_2",
+   "charge_attack",
+   "cast",
+   "channel",
+   "inspect"
+  ],
+  "efectos_omitidos": [],
+  "caja": [
+   [
+    4.65,
+    -19.7,
+    -17.95
+   ],
+   [
+    11.35,
+    17.4,
+    -12.05
+   ]
+  ],
+  "agarre": [
+   8,
+   -11,
+   -15
+  ],
+  "brillo": false,
+  "huesos": [
+   "root",
+   "rig",
+   "weapon",
+   "pommel_gem",
+   "core",
+   "cage",
+   "frostburst",
+   "snowring"
+  ]
+ },
+ "stormcall_rune_orb": {
+  "formato": "geo",
+  "clips": [
+   "draw",
+   "put_away",
+   "idle",
+   "attack_1",
+   "attack_2",
+   "charge_attack",
+   "cast",
+   "channel",
+   "inspect"
+  ],
+  "efectos_omitidos": [],
+  "caja": [
+   [
+    -4.902,
+    -13.641,
+    -43.15
+   ],
+   [
+    18.902,
+    -0.415,
+    -16.85
+   ]
+  ],
+  "agarre": [
+   7,
+   -7,
+   -30
+  ],
+  "brillo": false,
+  "huesos": [
+   "root",
+   "rig",
+   "weapon",
+   "core",
+   "ring1_tilt",
+   "ring1",
+   "ring2_tilt",
+   "ring2",
+   "stones",
+   "arcs",
+   "halo"
+  ]
+ },
+ "stormfold_katana": {
+  "formato": "geo",
+  "clips": [
+   "draw",
+   "put_away",
+   "idle",
+   "attack_1",
+   "attack_2",
+   "heavy_attack",
+   "block",
+   "inspect"
+  ],
+  "efectos_omitidos": [],
+  "caja": [
+   [
+    4.4,
+    -29.7,
+    -24
+   ],
+   [
+    13.175,
+    39.61,
+    -19.2
+   ]
+  ],
+  "agarre": [
+   8,
+   -16,
+   -22
+  ],
+  "brillo": false,
+  "huesos": [
+   "root",
+   "rig",
+   "weapon",
+   "charm0",
+   "charm1",
+   "bead"
+  ]
+ },
+ "tidebreaker_trident": {
+  "formato": "geo",
+  "clips": [
+   "idle"
+  ],
+  "efectos_omitidos": [],
+  "caja": [
+   [
+    -6.25,
+    -0.75,
+    -3.5
+   ],
+   [
+    6.25,
+    35.5,
+    3.5
+   ]
+  ],
+  "agarre": [
+   0.0,
+   -0.75,
+   0.0
+  ],
+  "brillo": true,
+  "huesos": [
+   "trident",
+   "shaft",
+   "head",
+   "star",
+   "halo"
+  ]
+ },
+ "trollhunters_sword_of_daylight": {
+  "formato": "geo",
+  "clips": [],
+  "efectos_omitidos": [],
+  "caja": [
+   [
+    -5.732,
+    -7.062,
+    -6.5
+   ],
+   [
+    5.732,
+    28.062,
+    3.5
+   ]
+  ],
+  "agarre": [
+   0.0,
+   -7.062,
+   -1.5
+  ],
+  "brillo": false,
+  "huesos": [
+   "root"
+  ]
+ },
+ "weapon_dreaded_blade_animated": {
+  "formato": "java",
+  "clips": [],
+  "textura_animada": true
+ },
+ "talisman_01": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_02": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_03": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_04": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_05": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_06": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_07": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_08": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_09": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_10": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_11": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_12": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_13": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_14": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_15": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_16": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_17": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_18": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_19": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_20": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_21": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_22": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_23": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_24": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_25": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_26": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_27": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_28": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_29": {
+  "formato": "java",
+  "clips": []
+ },
+ "talisman_30": {
+  "formato": "java",
+  "clips": []
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "net.quantum.dungeons.cliente.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "FondoCofreMixin",
+    "TituloMenuMixin",
+    "ModeloArmaMixin",
+    "DibujoArmaMixin",
+    "ArmaduraPuestaMixin",
+    "BrazoArmaduraMixin", "BarraJefeMixin", "MenuPausaMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

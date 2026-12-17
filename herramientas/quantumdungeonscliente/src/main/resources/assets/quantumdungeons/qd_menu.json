@@ -1,0 +1,211 @@
+{
+ "progresos": {
+  "texto": [
+   30,
+   11,
+   191,
+   32
+  ],
+  "x": 29,
+  "y": 92,
+  "w": 224,
+  "h": 52,
+  "err": 0
+ },
+ "estadisticas": {
+  "texto": [
+   55,
+   11,
+   162,
+   32
+  ],
+  "x": 268,
+  "y": 92,
+  "w": 227,
+  "h": 52,
+  "err": 0
+ },
+ "sugerencias": {
+  "texto": [
+   28,
+   11,
+   191,
+   32
+  ],
+  "x": 29,
+  "y": 150,
+  "w": 224,
+  "h": 51,
+  "err": 0
+ },
+ "reportes": {
+  "texto": [
+   39,
+   11,
+   181,
+   35
+  ],
+  "x": 268,
+  "y": 150,
+  "w": 227,
+  "h": 51,
+  "err": 0
+ },
+ "opciones": {
+  "texto": [
+   67,
+   11,
+   155,
+   36
+  ],
+  "x": 24,
+  "y": 209,
+  "w": 229,
+  "h": 53,
+  "err": 0
+ },
+ "web": {
+  "texto": [
+   39,
+   11,
+   187,
+   36
+  ],
+  "x": 268,
+  "y": 209,
+  "w": 231,
+  "h": 53,
+  "err": 0
+ },
+ "salir": {
+  "texto": [
+   146,
+   13,
+   339,
+   36
+  ],
+  "x": 17,
+  "y": 270,
+  "w": 487,
+  "h": 57,
+  "err": 0
+ },
+ "volver": {
+  "texto": [
+   122,
+   12,
+   349,
+   32
+  ],
+  "x": 28,
+  "y": 36,
+  "w": 457,
+  "h": 50,
+  "err": 0
+ },
+ "panel": {
+  "texto": [
+   [
+    60,
+    22,
+    303,
+    40
+   ],
+   [
+    47,
+    44,
+    317,
+    63
+   ],
+   [
+    51,
+    72,
+    314,
+    91
+   ],
+   [
+    59,
+    95,
+    307,
+    114
+   ]
+  ],
+  "x": 143,
+  "y": 334,
+  "w": 367,
+  "h": 146,
+  "err": 0
+ },
+ "jaula": {
+  "x": 4,
+  "y": 334,
+  "w": 139,
+  "h": 146,
+  "err": 0
+ },
+ "_lienzo": {
+  "w": 540,
+  "h": 485
+ },
+ "_textos": {
+  "volver": [
+   "Volver a Quantum",
+   "FFC24A"
+  ],
+  "progresos": [
+   "Progresos",
+   "FFFFFF"
+  ],
+  "estadisticas": [
+   "Estadísticas",
+   "FFFFFF"
+  ],
+  "sugerencias": [
+   "Enviar sugerencias",
+   "FFFFFF"
+  ],
+  "reportes": [
+   "Reportar errores",
+   "FFFFFF"
+  ],
+  "opciones": [
+   "Opciones",
+   "FFFFFF"
+  ],
+  "web": [
+   "Quantum",
+   "FFFFFF"
+  ],
+  "salir": [
+   "¡Hasta pronto!",
+   "FFFFFF"
+  ],
+  "panel": [
+   [
+    "¡Únete a nuestra comunidad!",
+    "FFFFFF"
+   ],
+   [
+    "Discord oficial de Quantum",
+    "A06BFF"
+   ],
+   [
+    "¡Visita nuestra tienda!",
+    "FFFFFF"
+   ],
+   [
+    "Tienda oficial de Quantum",
+    "FF8A2A"
+   ]
+  ]
+ },
+ "_enlaces": {
+  "discord": "https://discord.gg/srGGsHJug8",
+  "tienda": "https://quantum-web-kohl.vercel.app/tienda",
+  "web": "https://quantum-web-kohl.vercel.app",
+  "soporte": "https://quantum-web-kohl.vercel.app/soporte"
+ },
+ "_servidores": [
+  "78.154.103.3"
+ ]
+}

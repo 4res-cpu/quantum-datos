@@ -1,0 +1,54 @@
+{
+ "barras": {
+  "large_knight": {
+   "ancho": 547,
+   "alto": 81,
+   "x0": 58,
+   "x1": 470,
+   "y0": 32,
+   "y1": 44,
+   "e0": 245,
+   "e1": 287
+  },
+  "vampire_count": {
+   "ancho": 547,
+   "alto": 79,
+   "x0": 67,
+   "x1": 468,
+   "y0": 32,
+   "y1": 44,
+   "e0": 229,
+   "e1": 308
+  },
+  "sea_serpent": {
+   "ancho": 547,
+   "alto": 81,
+   "x0": 71,
+   "x1": 461,
+   "y0": 41,
+   "y1": 50,
+   "e0": 246,
+   "e1": 290
+  },
+  "lich_lord": {
+   "ancho": 547,
+   "alto": 75,
+   "x0": 80,
+   "x1": 453,
+   "y0": 39,
+   "y1": 49,
+   "e0": 251,
+   "e1": 280
+  }
+ },
+ "jefes": {
+  "Golem Guardián": "large_knight",
+  "Gengar": "vampire_count",
+  "Rillaboom": "sea_serpent",
+  "Zygarde": "lich_lord"
+ },
+ "reservadas": [
+  "magma_titan",
+  "frost_giant"
+ ]
+}

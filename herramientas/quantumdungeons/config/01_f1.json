@@ -1,0 +1,76 @@
+{
+  "id": "f1",
+  "orden": 1,
+  "nombre": "Piso 1 · Carnaval de las Sombras",
+  "tema": "Espectros, clones y ataques sorpresa",
+  "master": false,
+  "requisito": "entrada",
+  "nivelMinimo": 0,
+  "salasCombate": 4,
+  "salasPuzle": 1,
+  "salasSecretas": 1,
+  "enemigosPorSala": 4,
+  "nivelEnemigos": 20,
+  "enemigos": [
+    {
+      "especie": "gastly",
+      "rol": "distancia",
+      "peso": 10,
+      "nivelExtra": 0,
+      "props": "",
+      "multHp": 1
+    },
+    {
+      "especie": "haunter",
+      "rol": "emboscada",
+      "peso": 8,
+      "nivelExtra": 0,
+      "props": "",
+      "multHp": 1
+    },
+    {
+      "especie": "misdreavus",
+      "rol": "distancia",
+      "peso": 6,
+      "nivelExtra": 0,
+      "props": "",
+      "multHp": 1
+    },
+    {
+      "especie": "shuppet",
+      "rol": "melee",
+      "peso": 6,
+      "nivelExtra": 0,
+      "props": "",
+      "multHp": 1
+    },
+    {
+      "especie": "duskull",
+      "rol": "tanque",
+      "peso": 4,
+      "nivelExtra": 0,
+      "props": "",
+      "multHp": 1
+    }
+  ],
+  "miniboss": {
+    "especie": "banette",
+    "rol": "emboscada",
+    "peso": 1,
+    "nivelExtra": 0,
+    "props": "",
+    "multHp": 1
+  },
+  "guardian": "dusknoir",
+  "oleadasGuardian": 3,
+  "jefe": "gengar_ilusiones",
+  "tiempoPar": 480,
+  "bloquePared": "minecraft:purpur_block",
+  "bloqueSuelo": "minecraft:crying_obsidian",
+  "bloqueLuz": "minecraft:soul_lantern",
+  "multHp": 1,
+  "multDanio": 1,
+  "modificadores": [],
+  "xp": 140,
+  "musica": ""
+}
