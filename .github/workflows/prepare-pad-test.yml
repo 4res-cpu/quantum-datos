@@ -1,25 +1,18 @@
-name: Preparar modpack QuantumPad RC1 (sin activarlo)
+name: Registrar manifiesto candidato QuantumPad
 on:
   push:
     branches: [pad-2.0-rc1-preparacion]
 permissions:
-  contents: write
+  contents: read
 jobs:
-  pack:
+  verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 4
     steps:
-      - uses: actions/checkout@v4
-      - name: Descargar modpack vigente
+      - name: Verificar candidato
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download modpack-network-0.6.0 --pattern Quantum_Network_0.6.0.mrpack
-          echo "d243f0fc59c10ff92c48537ef4a477c5e6b867b54d8eab3f00bb26d76b52a2de  Quantum_Network_0.6.0.mrpack" | sha256sum -c -
-      - name: Reemplazar únicamente QuantumPad cliente
-        run: python3 .github/prepare-pad-test.py
-      - name: Publicar candidato, sin cambiar manifest.json
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh release create modpack-network-0.6.1-rc.1 Quantum_Network_0.6.1-rc.1.mrpack manifest-candidato.json --target "$GITHUB_SHA" --prerelease --title "Quantum Network 0.6.1 RC1 — QuantumPad 2.0" --notes "Candidato de pruebas. No activa el manifiesto del launcher. Mantiene Dungeons y el resto del modpack 0.6.0."
+          gh release download modpack-network-0.6.1-rc.1 --repo 4res-cpu/quantum-datos --pattern manifest-candidato.json
+          echo "9d6a28220a017522e8bf9a7a156718bb85ab6e29ddd96a88bc052e59b99bbda0  manifest-candidato.json" | sha256sum -c -
+          python3 -c "import json; print(json.dumps(json.load(open('manifest-candidato.json'))['modpack'],ensure_ascii=False))"
