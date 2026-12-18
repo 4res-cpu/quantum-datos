@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.5.18",
+    "version": "network-0.6.0",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.18/Quantum_Network_0.5.18.mrpack",
-    "size": 92312514,
-    "publicado": "2026-12-18T08:35:48Z",
-    "nota": "Quantum Dungeons 0.5.18: editor visual de GUIs, iconos vanilla, guardianes, reanimación, IA y mejoras de jefes, mensajes y modelos.",
-    "sha256": "c587f39a85ab6f203a659f57abccb6d7a2768c46af203f39d969ecae93b26256",
-    "sha1": "b17f81bd6fe04031327bb2fb26e4a6a4fcdb828f",
-    "sha512": "ca4f2a01ae6c1713309849b3c68f5cb281fd1efd16ea15e73dc5ac07a79337bf8abcf495f75e5bb2a35737549627e6284cb8b7cc65a24cb9677a5ad09b0a1d89"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.6.0/Quantum_Network_0.6.0.mrpack",
+    "size": 93564467,
+    "publicado": "2026-12-18T09:24:45Z",
+    "nota": "QuantumPad de Zamora integrado en el cliente; retirada de la tableta antigua, tecla B y Dungeons 0.5.18.",
+    "sha256": "d243f0fc59c10ff92c48537ef4a477c5e6b867b54d8eab3f00bb26d76b52a2de",
+    "sha1": "91902766616c99cd04b6ce060c0b344161d52c04",
+    "sha512": "b45a6808922cb239d875befadf20de453252c16d01b51ccce8ad999f2419ed327e33bba9b0cfd2fa6e496f1b59933970f6c62ca9b5a7fc2b36025afb80e5cf8d"
   },
   "launcher": {
     "version": "2.5.8",
@@ -170,13 +170,6 @@
       "key.shouldersurfing.enter_third_person_front": "key.keyboard.unknown",
       "key.shouldersurfing.enter_third_person_back": "key.keyboard.unknown",
       "key.shouldersurfing.enter_shoulder_surfing": "key.keyboard.unknown",
-      "key.stellarclient.hud_editor": "key.keyboard.k",
-      "key.stellarclient.phone": "key.keyboard.b",
-      "key.stellarclient.stellarchat_open": "key.keyboard.y",
-      "key.stellarclient.backpack": "key.keyboard.unknown",
-      "key.stellarclient.party_prev": "key.keyboard.unknown",
-      "key.stellarclient.party_next": "key.keyboard.right",
-      "key.stellarclient.emotes": "key.keyboard.g",
       "key.push_to_talk": "key.keyboard.unknown",
       "key.whisper": "key.keyboard.unknown",
       "key.mute_microphone": "key.keyboard.equal",
@@ -227,7 +220,8 @@
       "key.quantumdungeons.definitiva": "key.keyboard.x",
       "key.quantumdungeons.orden": "key.keyboard.c",
       "key.quantumdungeons.expedicion": "key.keyboard.h",
-      "key.quantumdungeons.inspeccionar": "key.keyboard.n"
+      "key.quantumdungeons.inspeccionar": "key.keyboard.n",
+      "key.quantumpad.open": "key.keyboard.b"
     }
   }
 }
