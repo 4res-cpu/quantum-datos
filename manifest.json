@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.6.0",
+    "version": "network-0.6.1",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.6.0/Quantum_Network_0.6.0.mrpack",
-    "size": 93564467,
-    "publicado": "2026-12-18T09:24:45Z",
-    "nota": "QuantumPad de Zamora integrado en el cliente; retirada de la tableta antigua, tecla B y Dungeons 0.5.18.",
-    "sha256": "d243f0fc59c10ff92c48537ef4a477c5e6b867b54d8eab3f00bb26d76b52a2de",
-    "sha1": "91902766616c99cd04b6ce060c0b344161d52c04",
-    "sha512": "b45a6808922cb239d875befadf20de453252c16d01b51ccce8ad999f2419ed327e33bba9b0cfd2fa6e496f1b59933970f6c62ca9b5a7fc2b36025afb80e5cf8d"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.6.1/Quantum_Network_0.6.1.mrpack",
+    "size": 93697208,
+    "publicado": "2026-12-18T23:23:17Z",
+    "nota": "QuantumPad 2.0: Banco, Soporte, Safari, TCG, Historia, Trayectoria, Gimnasios de la Liga, Fractura, Ranked, Viajes, Dex, Conexiones y más, todo nativo en la Pad.",
+    "sha256": "6c89d8c0cd5768e5f0d18d33364954822d027ec07b393800174a8452a8353126",
+    "sha1": "1dff433a6d50b3f374127987433ab2778b9179c7",
+    "sha512": "8516c7bd6bafb5f987ce63a05525abd1b560aba9a6e9c3754e144a3e376b2574176a18e735ea3fa6db699aca3600ded6e8ebfce2c7b69ed295a8ce15d9a7f502"
   },
   "launcher": {
     "version": "2.5.8",
