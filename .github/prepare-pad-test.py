@@ -1,4 +1,4 @@
-import hashlib, json, zipfile, datetime, pathlib
+import hashlib, json, zipfile, datetime, pathlib, copy
 old=pathlib.Path('Quantum_Network_0.6.0.mrpack')
 new=pathlib.Path('Quantum_Network_0.6.1-rc.1.mrpack')
 jar=pathlib.Path('candidatos/QuantumPad-2.0.0-rc.1.jar')
@@ -15,7 +15,7 @@ with zipfile.ZipFile(old) as src:
     with zipfile.ZipFile(new,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
         for info in src.infolist():
             if info.filename==prev: continue
-            z.writestr(info,src.read(info.filename))
+            z.writestr(copy.copy(info),src.read(info.filename))
         z.write(jar,dst)
     with zipfile.ZipFile(new) as z:
         assert z.testzip() is None
