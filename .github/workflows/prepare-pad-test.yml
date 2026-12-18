@@ -1,0 +1,25 @@
+name: Preparar modpack QuantumPad RC1 (sin activarlo)
+on:
+  push:
+    branches: [pad-2.0-rc1-preparacion]
+permissions:
+  contents: write
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar modpack vigente
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download modpack-network-0.6.0 --pattern Quantum_Network_0.6.0.mrpack
+          echo "d243f0fc59c10ff92c48537ef4a477c5e6b867b54d8eab3f00bb26d76b52a2de  Quantum_Network_0.6.0.mrpack" | sha256sum -c -
+      - name: Reemplazar únicamente QuantumPad cliente
+        run: python3 .github/prepare-pad-test.py
+      - name: Publicar candidato, sin cambiar manifest.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create modpack-network-0.6.1-rc.1 Quantum_Network_0.6.1-rc.1.mrpack manifest-candidato.json --target "$GITHUB_SHA" --prerelease --title "Quantum Network 0.6.1 RC1 — QuantumPad 2.0" --notes "Candidato de pruebas. No activa el manifiesto del launcher. Mantiene Dungeons y el resto del modpack 0.6.0."
