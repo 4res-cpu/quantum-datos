@@ -1,17 +1,16 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.5.15",
+    "version": "network-0.5.17",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.15/Quantum_Network_0.5.15.mrpack",
-    "size": 92652509,
-    "publicado": "2026-12-17T23:02:12Z",
-    "nota": "Quantum Dungeons 0.5.15: antiduplicación sin pérdidas, NPC animados con nuevas interfaces, orbes con clic derecho, armas 3D y talismanes ajustados, HUD rediseñado y los modelos de la ampliación de mazmorras (pack Dungeon Starter, CC0).",
-    "sha256": "1dd459bc8afa53378eb3e7b12e189cc99a1a3e62a5082c1681e0f8ffd43fab8d",
-    "sha1": "291fab4051759277d7e37ac4a526f04a3ee46826",
-    "sha512": "d89881908b85ba9cc0f8082d63e456d0ac390bc7d6f63d1bed14f90e5048696c18b195be86589d9e93d49fe0d781f6b05e055d6f5685971768541e146919c215"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.5.17/Quantum_Network_0.5.17.mrpack",
+    "size": 92646792,
+    "publicado": "2026-12-18T04:12:36Z",
+    "nota": "Quantum Dungeons 0.5.17: menús medievales y tipografía Cinzel, HUD, puzles, pasillos, IA Pokémon, recompensas y mejoras de armas; ampliación en pruebas solo staff.",
+    "sha256": "3a7d5ba9bc6e291c5b4ebd84dfa25d49e74d0d3a7934a204e54841cf61e05a70",
+    "sha1": "520bd14195411748b1902e3933b3982614f4d71a"
   },
   "launcher": {
     "version": "2.5.8",
