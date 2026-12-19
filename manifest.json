@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.6.2",
+    "version": "network-0.6.3",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.6.2/Quantum_Network_0.6.2.mrpack",
-    "size": 93774728,
-    "publicado": "2026-12-19T10:45:00Z",
-    "nota": "QuantumPad 2.0.1: llega el Rotom Companion (visible para todos, se oculta en Ajustes) y el ítem QuantumPad en tu barra: clic derecho para abrir la Pad.",
-    "sha256": "a36817200812ab74d7f59069bf4cc2c8427f07920c64e05b26db1df7f786edce",
-    "sha1": "fa1b661ac120f86232e8e9f4012908711ee4bac8",
-    "sha512": "5cbdcb37bf43cf0e2a3afc62388ca3acff37513ca66cac9819a551b2a3f5c40c052764d42896a4dcc8810eb3cc904da3ec61ac0bd819f5e6c699537e9c88f24a"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.6.3/Quantum_Network_0.6.3.mrpack",
+    "size": 93774935,
+    "publicado": "2026-12-19T11:00:00Z",
+    "nota": "QuantumPad 2.0.2: el Rotom Companion ahora es más grande, va más separado del hombro y mira hacia delante.",
+    "sha256": "3d06337e9c1f0f0e6a3d51bbf7294133058680f4e76b1aa60b262749038c8aeb",
+    "sha1": "52a886f943350ab26d2a4298ae5d9bcb2e717cc5",
+    "sha512": "a4c4da085aa648cb65394bbd32988bff5c0e3056185473cf1acdc12b1293001d1c5ed22ebd7f0402b8cdd6c3c9a0f22dc6e8d5cfdeda5b588dbfe2b76fca600f"
   },
   "launcher": {
     "version": "2.5.8",
