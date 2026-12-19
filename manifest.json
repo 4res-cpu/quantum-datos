@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.6.3",
+    "version": "network-0.6.4",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.6.3/Quantum_Network_0.6.3.mrpack",
-    "size": 93774935,
-    "publicado": "2026-12-19T11:00:00Z",
-    "nota": "QuantumPad 2.0.2: el Rotom Companion ahora es más grande, va más separado del hombro y mira hacia delante.",
-    "sha256": "3d06337e9c1f0f0e6a3d51bbf7294133058680f4e76b1aa60b262749038c8aeb",
-    "sha1": "52a886f943350ab26d2a4298ae5d9bcb2e717cc5",
-    "sha512": "a4c4da085aa648cb65394bbd32988bff5c0e3056185473cf1acdc12b1293001d1c5ed22ebd7f0402b8cdd6c3c9a0f22dc6e8d5cfdeda5b588dbfe2b76fca600f"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.6.4/Quantum_Network_0.6.4.mrpack",
+    "size": 93776617,
+    "publicado": "2026-12-19T22:25:00Z",
+    "nota": "QuantumPad 2.0.3: botones de enviar en Tickets, Banco y Cartera, Vídeos, Ranked nativo, Logros, Maestrías, Clanes y Guardería en la Pad.",
+    "sha256": "4c936164912e62d28a6391d0c475fd1c2e764647d3f1b64a606f444427665f0f",
+    "sha1": "b3fc6288e3e47ad974b196e0025a3206741aaf95",
+    "sha512": "dffda31f34eca545b7580e6ec081feda6eab984046b7cafde1fc511999cb87bf88c400381e78d9723242b7c91f12c3b1503ca7ed79fdadf4f33eadd77c53a529"
   },
   "launcher": {
     "version": "2.5.8",
