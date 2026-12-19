@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.6.1",
+    "version": "network-0.6.2",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.6.1/Quantum_Network_0.6.1.mrpack",
-    "size": 93697208,
-    "publicado": "2026-12-18T23:23:17Z",
-    "nota": "QuantumPad 2.0: Banco, Soporte, Safari, TCG, Historia, Trayectoria, Gimnasios de la Liga, Fractura, Ranked, Viajes, Dex, Conexiones y más, todo nativo en la Pad.",
-    "sha256": "6c89d8c0cd5768e5f0d18d33364954822d027ec07b393800174a8452a8353126",
-    "sha1": "1dff433a6d50b3f374127987433ab2778b9179c7",
-    "sha512": "8516c7bd6bafb5f987ce63a05525abd1b560aba9a6e9c3754e144a3e376b2574176a18e735ea3fa6db699aca3600ded6e8ebfce2c7b69ed295a8ce15d9a7f502"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.6.2/Quantum_Network_0.6.2.mrpack",
+    "size": 93774728,
+    "publicado": "2026-12-19T10:45:00Z",
+    "nota": "QuantumPad 2.0.1: llega el Rotom Companion (visible para todos, se oculta en Ajustes) y el ítem QuantumPad en tu barra: clic derecho para abrir la Pad.",
+    "sha256": "a36817200812ab74d7f59069bf4cc2c8427f07920c64e05b26db1df7f786edce",
+    "sha1": "fa1b661ac120f86232e8e9f4012908711ee4bac8",
+    "sha512": "5cbdcb37bf43cf0e2a3afc62388ca3acff37513ca66cac9819a551b2a3f5c40c052764d42896a4dcc8810eb3cc904da3ec61ac0bd819f5e6c699537e9c88f24a"
   },
   "launcher": {
     "version": "2.5.8",
