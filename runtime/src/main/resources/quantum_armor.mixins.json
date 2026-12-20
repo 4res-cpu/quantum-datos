@@ -1,0 +1,1 @@
+{"required":true,"minVersion":"0.8","package":"net.quantum.armor.mixin","compatibilityLevel":"JAVA_21","client":["WornArmorMixin","FirstPersonArmorMixin","ArmorItemModelMixin","ArmorItemRenderMixin"],"injectors":{"defaultRequire":1}}

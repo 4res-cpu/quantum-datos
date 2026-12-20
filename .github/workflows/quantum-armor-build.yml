@@ -1,0 +1,42 @@
+name: Build Quantum Armor Runtime
+on:
+  push:
+    branches: ['codex/quantum-armor-build']
+    paths: ['runtime/**', '.github/workflows/quantum-armor-build.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: runtime
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.8'
+      - name: Load the exact GeckoLib from the server modpack
+        run: |
+          mkdir -p libs
+          curl --fail --location --retry 2 'https://cdn.modrinth.com/data/8BmcQJ2H/versions/tmxM7U4W/geckolib-fabric-1.21.1-4.9.3.jar' --output libs/geckolib.jar
+          echo 'b3a6aff6ffff34d20ffde1faa640bcf17ff4b646  libs/geckolib.jar' | sha1sum -c -
+      - name: Test double crouch and build mapped Fabric jar
+        run: |
+          mkdir -p /tmp/quantum-armor-test
+          javac -d /tmp/quantum-armor-test src/main/java/net/quantum/armor/GestureToggle.java .ci/GestureTest.java
+          java -ea -cp /tmp/quantum-armor-test GestureTest
+          gradle --no-daemon build
+          ls -lh build/libs/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quantum-armor-runtime-0.1.1
+          path: runtime/build/libs/quantum-armor-runtime-0.1.1.jar
+          if-no-files-found: error
+          retention-days: 7

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "quantum_armor_runtime",
+  "version": "0.1.1",
+  "name": "Quantum Armor Runtime",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "net.quantum.armor.ArmorRenderer"
+    ],
+    "main": [
+      "net.quantum.armor.ArmorServer"
+    ]
+  },
+  "mixins": [
+    "quantum_armor.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "geckolib": ">=4.9.3"
+  }
+}
