@@ -1,0 +1,72 @@
+name: Build Quantum Armor Runtime
+on:
+  push:
+    branches: ['codex/quantum-armor-build']
+    paths: ['runtime/**', '.github/workflows/quantum-armor-build.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: runtime
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.5.0'
+      - name: Load the exact GeckoLib from the server modpack
+        run: |
+          mkdir -p libs
+          curl --fail --location --retry 2 'https://cdn.modrinth.com/data/8BmcQJ2H/versions/tmxM7U4W/geckolib-fabric-1.21.1-4.9.3.jar' --output libs/geckolib.jar
+          echo 'b3a6aff6ffff34d20ffde1faa640bcf17ff4b646  libs/geckolib.jar' | sha1sum -c -
+      - name: Unit tests (double crouch, cooldown, progress)
+        run: |
+          mkdir -p /tmp/quantum-armor-test
+          javac -d /tmp/quantum-armor-test src/main/java/net/quantum/armor/GestureToggle.java .ci/GestureTest.java
+          java -ea -cp /tmp/quantum-armor-test GestureTest
+      - name: Build mapped Fabric jar
+        run: |
+          gradle --no-daemon build --warning-mode all 2>&1 | tee build.log
+          test "${PIPESTATUS[0]}" -eq 0
+          if grep -E "Cannot (find|remap) target|Unable to determine descriptor|Mixin target .* not found" build.log; then echo "Mixin targets did not resolve"; exit 1; fi
+      - name: Verify jar contents
+        run: |
+          VERSION=$(grep -oP "version = '\K[^']+" build.gradle)
+          JAR=build/libs/quantum-armor-runtime-$VERSION.jar
+          echo "JAR=$JAR" >> "$GITHUB_ENV"; echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          unzip -l "$JAR"
+          for f in fabric.mod.json quantum_armor.mixins.json quantum_armor/catalog.json \
+                   net/quantum/armor/ArmorServer.class net/quantum/armor/ArmorRenderer.class \
+                   net/quantum/armor/mixin/WornArmorMixin.class assets/quantum_armor/models/item/armor_stub.json; do
+            unzip -l "$JAR" "$f" > /dev/null || { echo "missing $f"; exit 1; }
+          done
+          unzip -p "$JAR" fabric.mod.json | grep -q "\"version\": \"$VERSION\""
+          ls *.refmap.json 2>/dev/null || unzip -l "$JAR" | grep -q refmap
+          if unzip -l "$JAR" | grep -E "geo/armor|textures/armor|animations/armor"; then echo "model assets must not be in the code jar"; exit 1; fi
+          sha1sum "$JAR"; sha512sum "$JAR"; stat -c %s "$JAR"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quantum-armor-runtime-${{ env.VERSION }}
+          path: runtime/${{ env.JAR }}
+          if-no-files-found: error
+          retention-days: 7
+      - name: Publish code-only jar for the server (no model assets)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG=quantum-armor-runtime-$VERSION
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            gh release upload "$TAG" "$JAR" --clobber --repo "$GITHUB_REPOSITORY"
+          else
+            gh release create "$TAG" "$JAR" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+              --title "Quantum Armor Runtime $VERSION (servidor, solo código)" \
+              --notes "Código del runtime de armaduras Quantum. No contiene modelos ni texturas: los recursos autorizados viajan en el modpack del launcher."
+          fi
