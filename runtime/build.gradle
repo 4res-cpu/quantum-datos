@@ -1,4 +1,4 @@
-plugins { id 'fabric-loom' version '1.7.4' }
+plugins { id 'fabric-loom' version '1.17.21' }
 version = '0.1.1'
 group = 'net.quantum'
 base { archivesName = 'quantum-armor-runtime' }
