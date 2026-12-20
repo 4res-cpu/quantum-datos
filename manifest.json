@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.6.4-npc.2",
+    "version": "network-0.6.4-npc.3",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.6.4-npc.2/Quantum_Network_0.6.4-npc.2.mrpack",
-    "size": 94246807,
-    "publicado": "2026-12-20T09:51:06.666Z",
-    "nota": "QuantumPad 2.0.3: botones de enviar en Tickets, Banco y Cartera, Vídeos, Ranked nativo, Logros, Maestrías, Clanes y Guardería en la Pad. Quantum NPC Studio 0.1.0: cuatro modelos Myrlin para pruebas, sin animaciones; resto del modpack intacto. Hotfix 0.1.1: modelos Myrlin convertidos a formato EME compatible, sin cambios de perfiles de servidor.",
-    "sha256": "9a22e8b54e3fc53da78efce1c74985f4685eee3185b41951eef01d6238dd5e30",
-    "sha1": "78eeaf11e1aeb51c337018f9eadf24175820b4d3",
-    "sha512": "82dca08f06b163ef6f32c5202555c59dd11d0e69c73d3bc866145277c3be2131f54f780fcdd94ee861dc873cc6ce5e5e99397be2903af4dbe2ee02367e0d0ca6"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.6.4-npc.3/Quantum_Network_0.6.4-npc.3.mrpack",
+    "size": 94246855,
+    "publicado": "2026-12-20T10:10:43.844Z",
+    "nota": "QuantumPad 2.0.3: botones de enviar en Tickets, Banco y Cartera, Vídeos, Ranked nativo, Logros, Maestrías, Clanes y Guardería en la Pad. Quantum NPC Studio 0.1.0: cuatro modelos Myrlin para pruebas, sin animaciones; resto del modpack intacto. Hotfix 0.1.1: modelos Myrlin convertidos a formato EME compatible, sin cambios de perfiles de servidor. Hotfix 0.1.2: corrige los seis nombres de huesos bípedos identificados por el log del cliente; no cambia los perfiles del servidor.",
+    "sha256": "d9af3bdd911f547f33ed2dc48c3ee965910b193ef8d47263b08dec4684c6aee8",
+    "sha1": "f9007ad0c775ec70648c09973cddf8f18314e09d",
+    "sha512": "38b71e00d7c210a4fba451e1d9f104ba05633fad09e8a66860418b738bd49db3c4a9c2c54841bddea2525371f29d1818b37b45453bae6bb4be704bbe91ab2508"
   },
   "launcher": {
     "version": "2.5.8",
