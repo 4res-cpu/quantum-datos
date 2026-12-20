@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.6.4",
+    "version": "network-0.6.4-npc.1",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.6.4/Quantum_Network_0.6.4.mrpack",
-    "size": 93776617,
-    "publicado": "2026-12-19T22:25:00Z",
-    "nota": "QuantumPad 2.0.3: botones de enviar en Tickets, Banco y Cartera, Vídeos, Ranked nativo, Logros, Maestrías, Clanes y Guardería en la Pad.",
-    "sha256": "4c936164912e62d28a6391d0c475fd1c2e764647d3f1b64a606f444427665f0f",
-    "sha1": "b3fc6288e3e47ad974b196e0025a3206741aaf95",
-    "sha512": "dffda31f34eca545b7580e6ec081feda6eab984046b7cafde1fc511999cb87bf88c400381e78d9723242b7c91f12c3b1503ca7ed79fdadf4f33eadd77c53a529"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.6.4-npc.1/Quantum_Network_0.6.4-npc.1.mrpack",
+    "size": 94074402,
+    "publicado": "2026-12-20T09:06:02Z",
+    "nota": "QuantumPad 2.0.3: botones de enviar en Tickets, Banco y Cartera, Vídeos, Ranked nativo, Logros, Maestrías, Clanes y Guardería en la Pad. Quantum NPC Studio 0.1.0: cuatro modelos Myrlin para pruebas, sin animaciones; resto del modpack intacto.",
+    "sha256": "020e5a3ef00a0a0edf5313388a8d495f181701f5f46ad8873b56d4f3bccbd705",
+    "sha1": "dcd33b307f982921137461fb25e733124ab06e8c",
+    "sha512": "05a33b595ef81ce0299ff5a1315b016f403dbd9eac908549b579a419ecbf483c41e6380adf4f857079025e1d5918fbe448d108baee21765363a8dce5dba8b54b"
   },
   "launcher": {
     "version": "2.5.8",
