@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.7.1",
+    "version": "network-0.7.2",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.7.1/Quantum_Network_0.7.1.mrpack",
-    "size": 96389715,
-    "publicado": "2026-12-20T15:00:00.000Z",
-    "nota": "Quantum iPad 3.1.0 — ONYX Preview 2 (pruebas dentro de Minecraft; Project ONYX sigue abierto). Tipografía Nunito, interfaz responsiva, tutorial interactivo Rotom, PokéMatch amistad/aventura, mejoras en PokéRitmo e inversiones virtuales. Conserva Rotom 1.47, Genesect 0.1.3, 7 NPCs y Quantum Dungeons Cliente 1.0.2.",
-    "sha256": "b40607ef8d6f35c657d1c7b45c269f2167815877e389c21ed63f248c88c1012a",
-    "sha1": "d573fdbff291cc9d296ad021bfb0766ee924a396",
-    "sha512": "908cb82620a0396e468c87e454bcae1ca700e7f3fb820324b9d020e298a272d0bf7eb70774844b0feb946ca072a5aacf703ae092d815dd4fadbab80104edb9b6"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.7.2/Quantum_Network_0.7.2.mrpack",
+    "size": 96601943,
+    "publicado": "2026-12-20T17:08:38.000Z",
+    "nota": "Quantum iPad 3.2.0 — ONYX Preview 3: Visual Overhaul (pruebas dentro de Minecraft; Project ONYX sigue abierto). Tipografía Fredoka, cámara frontal centrada, fondos a pantalla completa, arreglo urgente de Cámara y Fotos, rediseño profundo de Quantum Bank, PokéMatch y Música, y Quantum NPC Assets 0.1.4 con Axel (8 NPCs). Conserva Rotom 1.47, Genesect 0.1.3 y Quantum Dungeons Cliente 1.0.2.",
+    "sha256": "70ba678e7a0b12c350bd780d896eef331acfb4b660b02d00e7276bd7737a28c2",
+    "sha1": "c100259c1d8e26c64576b32050cde2f2853eebd6",
+    "sha512": "aff02ae9788843deaac7e8010b2f058ddc605e5ab05ccdce7989b6b1afea0a5b3a8b974864f8d843e83e6817a8cb9f16721f6a677a5011bd84c133a65ff39cac"
   },
   "launcher": {
     "version": "2.5.8",
