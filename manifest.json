@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.7.4",
+    "version": "network-0.7.5",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.7.4/Quantum_Network_0.7.4.mrpack",
-    "size": 101225140,
-    "publicado": "2026-12-21T10:18:50.000Z",
-    "nota": "QuantumPad 3.4.0 — Finalización funcional (Hitos 1-4 + bg_contratos; pendiente pruebas in-game y 14 fondos Gemini; Project ONYX abierto)",
-    "sha256": "1f1f57655de032f0e3c13025da97d3ad16f9ca236b7938d9594cb54ed97fa1d0",
-    "sha1": "66f88806f6d728c60c60c783f425c6290fb2b552",
-    "sha512": "4aab88e07b0e2432c96fda8cb5a1c540fe0fba202e3331076d3193ab05cf832939b5331eb372fb784e4ba0850b12f53f68e8194e76deab90d5e42a5a863a866d"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.7.5/Quantum_Network_0.7.5.mrpack",
+    "size": 101284737,
+    "publicado": "2026-12-21T12:38:35.000Z",
+    "nota": "QuantumPad 3.4.1 — correcciones funcionales, rediseños de aplicaciones, Guardería independiente y mejoras de cámara. Compilado y desplegado; pruebas en Minecraft pendientes.",
+    "sha256": "32c6dcc77dd9c2c11a9d25efe209060d8f1ee17e9703a1acb5250a7637a4fb6f",
+    "sha1": "332e908ca6cc1abdddbc419ff7a831aaa023b1a0",
+    "sha512": "08201f796cfb947a80096d4ababbba4823d4934c38d5dccaa6a2af0120cbf5abed4a13bdcc62f49afcb1d560a9f5ec226da40cb8b2a837d24d375505ce13fe4e"
   },
   "launcher": {
     "version": "2.5.8",
