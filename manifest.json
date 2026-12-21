@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.7.5",
+    "version": "network-0.7.6",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.7.5/Quantum_Network_0.7.5.mrpack",
-    "size": 101284737,
-    "publicado": "2026-12-21T12:38:35.000Z",
-    "nota": "QuantumPad 3.4.1 — correcciones funcionales, rediseños de aplicaciones, Guardería independiente y mejoras de cámara. Compilado y desplegado; pruebas en Minecraft pendientes.",
-    "sha256": "32c6dcc77dd9c2c11a9d25efe209060d8f1ee17e9703a1acb5250a7637a4fb6f",
-    "sha1": "332e908ca6cc1abdddbc419ff7a831aaa023b1a0",
-    "sha512": "08201f796cfb947a80096d4ababbba4823d4934c38d5dccaa6a2af0120cbf5abed4a13bdcc62f49afcb1d560a9f5ec226da40cb8b2a837d24d375505ce13fe4e"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.7.6/Quantum_Network_0.7.6.mrpack",
+    "size": 103091541,
+    "publicado": "2026-12-21T14:27:21.000Z",
+    "nota": "QuantumPad 3.4.2 — ONYX Refinement: Pixelify Sans, encapsulado oficial PSA (certificación virtual), 10 nuevos fondos pixel art 480x270, Spotify separado de YouTube Music, PokéBuilder formas+guardas, Alquiler sin especiales, Contratos con modelos, rework Mercado/GTS/Wonder Trade y Guía Rotom sin solapes.",
+    "sha256": "c528352d470590978a359fceaaeffe7a4a922c8757a23a96206c6a8cdc5a5ecf",
+    "sha1": "6e02331cce6327a167145500f62ab721b282e8ce",
+    "sha512": "044f860d9fffb7bd3bf73c1b5fd5be18c4469feada47418aa71f90f8551a5b002853a64af5835a0956bc8d6b884fa7bf90a1a65c4f1b00629cb4e5d573e6eb34"
   },
   "launcher": {
     "version": "2.5.8",
