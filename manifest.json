@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.7.3",
+    "version": "network-0.7.4",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.7.3/Quantum_Network_0.7.3.mrpack",
-    "size": 98668995,
-    "publicado": "2026-12-20T19:07:45.000Z",
-    "nota": "iPad 3.3.0 — ONYX Preview 4 (pruebas in-game; Project ONYX sigue abierto). Incluye rediseños y correcciones de Preview 4, Calendario, y Quantum NPC Assets 0.1.5 (9 NPCs con Lyra). Conserva Rotom 1.47, Genesect 0.1.3 y Quantum Dungeons Cliente 1.0.2.",
-    "sha256": "34d7a2f2e6d774a296c363357091f46d40c9922cf86bed00f15fe7f8cf85064b",
-    "sha1": "1e284f30eab92b38fea80ac87143b89d27429fe1",
-    "sha512": "02b5f80008003845dac7b1495662c3d998209d85fa8558f1b57ed5bfa8737642620d5a421f509674bfa87302d6fd131d9790c78435dc52301d88f151f608a9e6"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.7.4/Quantum_Network_0.7.4.mrpack",
+    "size": 101225140,
+    "publicado": "2026-12-21T10:18:50.000Z",
+    "nota": "QuantumPad 3.4.0 — Finalización funcional (Hitos 1-4 + bg_contratos; pendiente pruebas in-game y 14 fondos Gemini; Project ONYX abierto)",
+    "sha256": "1f1f57655de032f0e3c13025da97d3ad16f9ca236b7938d9594cb54ed97fa1d0",
+    "sha1": "66f88806f6d728c60c60c783f425c6290fb2b552",
+    "sha512": "4aab88e07b0e2432c96fda8cb5a1c540fe0fba202e3331076d3193ab05cf832939b5331eb372fb784e4ba0850b12f53f68e8194e76deab90d5e42a5a863a866d"
   },
   "launcher": {
     "version": "2.5.8",
