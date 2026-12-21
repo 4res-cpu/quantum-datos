@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.7.6",
+    "version": "network-0.7.7",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.7.6/Quantum_Network_0.7.6.mrpack",
-    "size": 103091541,
-    "publicado": "2026-12-21T14:27:21.000Z",
-    "nota": "QuantumPad 3.4.2 — ONYX Refinement: Pixelify Sans, encapsulado oficial PSA (certificación virtual), 10 nuevos fondos pixel art 480x270, Spotify separado de YouTube Music, PokéBuilder formas+guardas, Alquiler sin especiales, Contratos con modelos, rework Mercado/GTS/Wonder Trade y Guía Rotom sin solapes.",
-    "sha256": "c528352d470590978a359fceaaeffe7a4a922c8757a23a96206c6a8cdc5a5ecf",
-    "sha1": "6e02331cce6327a167145500f62ab721b282e8ce",
-    "sha512": "044f860d9fffb7bd3bf73c1b5fd5be18c4469feada47418aa71f90f8551a5b002853a64af5835a0956bc8d6b884fa7bf90a1a65c4f1b00629cb4e5d573e6eb34"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.7.7/Quantum_Network_0.7.7.mrpack",
+    "size": 105344167,
+    "publicado": "2026-12-21T19:53:01.000Z",
+    "nota": "QuantumPad 3.4.3 — ONYX: mejoras de gimnasios, Mercado, arcade, perfiles, TCG, notificaciones y recursos artísticos. Compilado y desplegado; pruebas de juego pendientes.",
+    "sha256": "43505d6812ee0d2f42a8ece8b9d48cb5d4909e6a463e59f2cfb466e32b75de3b",
+    "sha1": "b28eb5d0bc1e5112956536c326326444a7d9daa4",
+    "sha512": "0bc3462c68351bd0f96b08e162f54354500edcaad3c9f16ea9522788e02ed381181b3dd52ed049fe990cae703ee5d67273f9eb809436394c5b7559bff6cb7532"
   },
   "launcher": {
     "version": "2.5.8",
