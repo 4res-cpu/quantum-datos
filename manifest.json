@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.7.7",
+    "version": "network-0.7.8",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.7.7/Quantum_Network_0.7.7.mrpack",
-    "size": 105344167,
-    "publicado": "2026-12-21T19:53:01.000Z",
-    "nota": "QuantumPad 3.4.3 — ONYX: mejoras de gimnasios, Mercado, arcade, perfiles, TCG, notificaciones y recursos artísticos. Compilado y desplegado; pruebas de juego pendientes.",
-    "sha256": "43505d6812ee0d2f42a8ece8b9d48cb5d4909e6a463e59f2cfb466e32b75de3b",
-    "sha1": "b28eb5d0bc1e5112956536c326326444a7d9daa4",
-    "sha512": "0bc3462c68351bd0f96b08e162f54354500edcaad3c9f16ea9522788e02ed381181b3dd52ed049fe990cae703ee5d67273f9eb809436394c5b7559bff6cb7532"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.7.8/Quantum_Network_0.7.8.mrpack",
+    "size": 105490311,
+    "publicado": "2026-12-22T01:19:38.000Z",
+    "nota": "QuantumPad 3.4.4 — corrección de gimnasios, equipos oficiales protegidos y maestrías. Servidor arrancado; pruebas de combate interactivo pendientes.",
+    "sha256": "026d53c152a71528da375683f685ec1fa82e82a7d6f2f2bde00cc305fb13b863",
+    "sha1": "3ed1d71d7f1ab6a36c009b7c46d70de8dab5d42d",
+    "sha512": "30941fd4f877c8758f707fcd82d1d6df99d42839a9cd41d878ae8ad5517f077dcf12ca33c828e1322df5ff99f6e6b0f4f8aaa0900d49eac21af876ea14940ba8"
   },
   "launcher": {
     "version": "2.5.8",
