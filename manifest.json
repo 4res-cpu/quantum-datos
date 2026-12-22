@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.8.1",
+    "version": "network-0.8.2",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.8.1/Quantum_Network_0.8.1.mrpack",
-    "size": 145824955,
-    "publicado": "2026-12-22T13:24:42.000Z",
-    "nota": "Quantum Network 0.8.1 — Tasación y mercado de cartas, vídeos flotantes, PokéRitmo, Quantum Retro, Ranked, PokéBuilder, Mercado, Gimnasios, GTS, Wonder Trade, Trabajos y Soporte renovados, con ilustraciones nuevas.",
-    "sha256": "fa465329dcf4291b526b42adb817b468a1398f962becdbaf514bf21e768fc13c",
-    "sha1": "8cd3a368bca26bfee42b90867307f27aabe7cb99",
-    "sha512": "d84d14752d20c47c05d2ef58260daa2c484f67643c872f61900c60b15e0b86b96596f1660a372659d7fe97198a26ff9e881c34d38d97b406701cb510dcbbf82b"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.8.2/Quantum_Network_0.8.2.mrpack",
+    "size": 146102789,
+    "publicado": "2026-12-22T18:09:25.000Z",
+    "nota": "Quantum Network 0.8.2 — Operation Refinement: guardería con criadora y huevos reales, multimedia, Cobblegram, cartas, calendario, misiones del staff, perfil, banco, ajustes y avisos corregidos.",
+    "sha256": "c4ecc57b9e955aaf8a33d64323c2623e78790355ef994603ce6a2daadda6f75d",
+    "sha1": "93188c322a79223688b9ba1cc8307854026a3915",
+    "sha512": "9102e4f8973d99f93f33b3ed35267df069f929ab72b6261ceb5219d450b0f7de0a58dd840ce9bcaa4e4b881ed631d565802e2bca7e9e3ed723033380057863b9"
   },
   "launcher": {
     "version": "2.5.8",
