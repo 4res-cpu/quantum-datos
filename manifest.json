@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.7.8",
+    "version": "network-0.8.0-alpha.2",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.7.8/Quantum_Network_0.7.8.mrpack",
-    "size": 105490311,
-    "publicado": "2026-12-22T01:19:38.000Z",
-    "nota": "QuantumPad 3.4.4 — corrección de gimnasios, equipos oficiales protegidos y maestrías. Servidor arrancado; pruebas de combate interactivo pendientes.",
-    "sha256": "026d53c152a71528da375683f685ec1fa82e82a7d6f2f2bde00cc305fb13b863",
-    "sha1": "3ed1d71d7f1ab6a36c009b7c46d70de8dab5d42d",
-    "sha512": "30941fd4f877c8758f707fcd82d1d6df99d42839a9cd41d878ae8ad5517f077dcf12ca33c828e1322df5ff99f6e6b0f4f8aaa0900d49eac21af876ea14940ba8"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.8.0-alpha.2/Quantum_Network_0.8.0-alpha.2.mrpack",
+    "size": 121849620,
+    "publicado": "2026-12-22T11:07:49.000Z",
+    "nota": "Quantum Network 0.8.0 Alpha 2 — QuantumPad Onyx 3.5.0-alpha.2: Pad rediseñada, Calendario, Quantum Retro, Cobblegram, gimnasios y aviso de votar. Versión de prueba.",
+    "sha256": "0fa11075af99bf46436279c38a0bf178fbdc2f4a6ab1cbfcf3c65b0cc8736e91",
+    "sha1": "6c4a30a620711903dfb021449ecbb626ae99b539",
+    "sha512": "8444502a06f56c0363d4adccad6073c30dab15d5120417067b218e67905802fde853d7042634e876c0f956457b54e1e23b38d6ad53880ac79b72031210e7c73d"
   },
   "launcher": {
     "version": "2.5.8",
