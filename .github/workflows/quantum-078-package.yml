@@ -1,0 +1,22 @@
+name: Quantum Network 0.7.8 client package
+on:
+  push:
+    branches: [codex/staging-network-078]
+    paths: [staging078/client-delta.zip, .github/workflows/quantum-078-package.yml]
+permissions:
+  contents: write
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify base and assemble client pack
+        run: |
+          curl --fail --location --retry 3 -o base.mrpack https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.7.7/Quantum_Network_0.7.7.mrpack
+          echo "43505d6812ee0d2f42a8ece8b9d48cb5d4909e6a463e59f2cfb466e32b75de3b  base.mrpack" | sha256sum -c
+          python3 staging078/package-client.py
+      - name: Publish validated client release without changing manifest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create modpack-network-0.7.8 Quantum_Network_0.7.8.mrpack --target "$GITHUB_SHA" --title "Quantum Network 0.7.8" --notes "Hotfix QuantumPad 3.4.4 — gimnasios, protección de equipos oficiales y maestrías. El manifest se actualiza después de la validación del servidor."
