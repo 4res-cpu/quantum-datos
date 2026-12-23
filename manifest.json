@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.8.4",
+    "version": "network-0.8.5",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.8.4/Quantum_Network_0.8.4.mrpack",
-    "size": 166737156,
-    "publicado": "2026-12-23T00:00:55.000Z",
-    "nota": "Quantum Network 0.8.4 — Quantum Pets: 35 mascotas 3D que te acompañan, cápsulas, expediciones, fusiones, mercado y la app Mascotas del iPad.",
-    "sha256": "0156829e93ea891c0ca2aff46799ec26c4d1c3bf5d84a91e8f4f507febc822b6",
-    "sha1": "a8c793efb751386da773c9b8e83ca7e516fb88f2",
-    "sha512": "44526c0d96073b74ca14ed828f90a76e3666e52f499e06db1a607dd5cf864a6c168e3552f932c6f4030dbfa9e901367215ddf5b5ec31ad373d9c874cba769bbc"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.8.5/Quantum_Network_0.8.5.mrpack",
+    "size": 179619971,
+    "publicado": "2026-12-23T19:56:15.000Z",
+    "nota": "Quantum Network 0.8.5 — Quantum Cosmic Skies: cielos espaciales propios en Spawn y Nexaris, siempre de noche y sin instalar nada.",
+    "sha256": "8c598f26861cdd7d25c4e9fc9a0174f5444da0a12f756fb5bd5088771756159c",
+    "sha1": "40b18bb56e39b33373dddd69460ac30970830ec4",
+    "sha512": "917dfabea1eca7c61aee8522764841096887831d8c99bbe2e547be2d7c4ddf9be9a2359013279a46d0a0c1a3c8f9172e5e21b8c7b065954d97dc39df165a6420"
   },
   "launcher": {
     "version": "2.5.8",
