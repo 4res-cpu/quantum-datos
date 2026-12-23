@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.8.5",
+    "version": "network-0.8.6",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.8.5/Quantum_Network_0.8.5.mrpack",
-    "size": 179619971,
-    "publicado": "2026-12-23T19:56:15.000Z",
-    "nota": "Quantum Network 0.8.5 — Quantum Cosmic Skies: cielos espaciales propios en Spawn y Nexaris, siempre de noche y sin instalar nada.",
-    "sha256": "8c598f26861cdd7d25c4e9fc9a0174f5444da0a12f756fb5bd5088771756159c",
-    "sha1": "40b18bb56e39b33373dddd69460ac30970830ec4",
-    "sha512": "917dfabea1eca7c61aee8522764841096887831d8c99bbe2e547be2d7c4ddf9be9a2359013279a46d0a0c1a3c8f9172e5e21b8c7b065954d97dc39df165a6420"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.8.6/Quantum_Network_0.8.6.mrpack",
+    "size": 179687253,
+    "publicado": "2026-12-23T23:04:44.000Z",
+    "nota": "Quantum Network 0.8.6 — Genesect APEX: la armadura insignia, rehecha por completo, con cañón articulado, transformación y energía viva.",
+    "sha256": "5cd5819d798b27fc176af2516cbaeb430d3810f73f4fe6cdc575c55054b45543",
+    "sha1": "6e22a75b3719babd359d7356085aec7e02807a04",
+    "sha512": "931684edf41cc651508485d3db9d68c82acd287fa3e59c2cabfafe5d3422327c226e40573389032e2f12ae9d465665c1f6000c014ecec20563ad11b39d315275"
   },
   "launcher": {
     "version": "2.5.8",
