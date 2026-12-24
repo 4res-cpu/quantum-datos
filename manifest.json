@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.0",
+    "version": "network-0.9.1",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.0/Quantum_Network_0.9.0.mrpack",
-    "size": 182593192,
-    "publicado": "2026-12-24T06:47:38.000Z",
-    "nota": "Quantum Network 0.9.0 — Cosméticos: Ho-Oh, Calyrex, Ninetales, Darkrai, Hoopa y Arceus, cada uno con su versión variocolor. Se abren con /cosmeticos.",
-    "sha256": "06a450188bc04a4211619eef06a6f6253f64022faffff9b1dfbccc5c93790ab5",
-    "sha1": "7da197c274b52658c7fbd60b7804ee1e82bce55b",
-    "sha512": "8e3b015e247d7c37227e3251b615b17ef5f1664b27cee5f6c240277470cb85309de7d1447920d7da83dfad22bca5e1c52bd8496581be0e13d17d7df5986bfcaf"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.1/Quantum_Network_0.9.1.mrpack",
+    "size": 183185659,
+    "publicado": "2026-12-24T07:28:57.000Z",
+    "nota": "Quantum Network 0.9.1 — Catorce cosméticos nuevos, ya son veinte: Lugia, Volcarona, Lunala, Gengar, Suicune, Blastoise, Venusaur, Hatterene, Ogerpon, Sylveon, Greninja, Aegislash, Unown y Alakazam. Se abren con /cosmeticos.",
+    "sha256": "11a59343128cc467b2b65a6ff62b236e36578bdce9ef114faa5edc2b9998a423",
+    "sha1": "f90b642f44f07e4e5f04160a5f1b33aba3a50f74",
+    "sha512": "56eedcaf7f5d8f6bad1227833fd1ce1bdc5297c687ac7a2f365664ecf105b81ce7398d0e8d363d408abcc4cbcdc9d3ff51185d679074d67fefd113120901a5a4"
   },
   "launcher": {
     "version": "2.5.8",
