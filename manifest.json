@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.1",
+    "version": "network-0.9.2",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.1/Quantum_Network_0.9.1.mrpack",
-    "size": 183185659,
-    "publicado": "2026-12-24T07:28:57.000Z",
-    "nota": "Quantum Network 0.9.1 — Catorce cosméticos nuevos, ya son veinte: Lugia, Volcarona, Lunala, Gengar, Suicune, Blastoise, Venusaur, Hatterene, Ogerpon, Sylveon, Greninja, Aegislash, Unown y Alakazam. Se abren con /cosmeticos.",
-    "sha256": "11a59343128cc467b2b65a6ff62b236e36578bdce9ef114faa5edc2b9998a423",
-    "sha1": "f90b642f44f07e4e5f04160a5f1b33aba3a50f74",
-    "sha512": "56eedcaf7f5d8f6bad1227833fd1ce1bdc5297c687ac7a2f365664ecf105b81ce7398d0e8d363d408abcc4cbcdc9d3ff51185d679074d67fefd113120901a5a4"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.2/Quantum_Network_0.9.2.mrpack",
+    "size": 184050742,
+    "publicado": "2026-12-24T09:36:46.000Z",
+    "nota": "Quantum Network 0.9.2 — Tres armaduras nuevas de mazmorra, diseños propios de Quantum: Bastión Tectónico, Réquiem y Prisma Soberano, cada una con su variante.",
+    "sha256": "9435491d2c5da8f8b8505baf569a6e712835134e0d26d7ab0e782831e66c1f53",
+    "sha1": "ff46efee144d37c599a39d575bbca2c004d99b35",
+    "sha512": "46dfd324ae1b0676b2f354bd921c964499af9db6d7a883fda6bfc405ebf0693c6939bd551297fdbcd49d66e06685b1b927fb772abb52b088f89db01656cf1c44"
   },
   "launcher": {
     "version": "2.5.8",
