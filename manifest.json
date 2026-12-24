@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.8.7",
+    "version": "network-0.8.8",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.8.7/Quantum_Network_0.8.7.mrpack",
-    "size": 180201133,
-    "publicado": "2026-12-24T02:42:50.000Z",
-    "nota": "Quantum Network 0.8.7 — Colección Eón: Iron Flare e Iron Flux, que vuelan con alas propias, y Porygon-Z y Mewtwo, cada una con su versión variocolor.",
-    "sha256": "39194157882c444f50efc04ac8ab19cb415ba6289e17573c484380837b140aa7",
-    "sha1": "f2ab1513bd706779615e7c61b00eae44bbb68cb7",
-    "sha512": "893551fed2de426dadc4e659ee0284e0f073cbf74e52dcae46a31085aafde4ec7a9f318d8402fca2bb9e277e3cb6cda530dcce299f1375528d3ad9d0e9bced2c"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.8.8/Quantum_Network_0.8.8.mrpack",
+    "size": 180652119,
+    "publicado": "2026-12-24T03:49:02.000Z",
+    "nota": "Quantum Network 0.8.8 — Tres armaduras nuevas: Golurk, Reshiram y Zekrom, cada una con su versión variocolor.",
+    "sha256": "c5a0b6565250be422356404098343011d930a2aa4f129eab34a55ca460f60765",
+    "sha1": "284cef9a6bf19803d249110d0f397cbc7ded8f0d",
+    "sha512": "d051b0f62ffeb4bfbd97bf65bc53929a0af2451426d6b06671b01bd45f7aa6472662ee829b75f17e89331744ca57500aadae3c0421418789c43a3161295eeaa3"
   },
   "launcher": {
     "version": "2.5.8",
