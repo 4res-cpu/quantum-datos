@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.8.6",
+    "version": "network-0.8.7",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.8.6/Quantum_Network_0.8.6.mrpack",
-    "size": 179687253,
-    "publicado": "2026-12-23T23:04:44.000Z",
-    "nota": "Quantum Network 0.8.6 — Genesect APEX: la armadura insignia, rehecha por completo, con cañón articulado, transformación y energía viva.",
-    "sha256": "5cd5819d798b27fc176af2516cbaeb430d3810f73f4fe6cdc575c55054b45543",
-    "sha1": "6e22a75b3719babd359d7356085aec7e02807a04",
-    "sha512": "931684edf41cc651508485d3db9d68c82acd287fa3e59c2cabfafe5d3422327c226e40573389032e2f12ae9d465665c1f6000c014ecec20563ad11b39d315275"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.8.7/Quantum_Network_0.8.7.mrpack",
+    "size": 180201133,
+    "publicado": "2026-12-24T02:42:50.000Z",
+    "nota": "Quantum Network 0.8.7 — Colección Eón: Iron Flare e Iron Flux, que vuelan con alas propias, y Porygon-Z y Mewtwo, cada una con su versión variocolor.",
+    "sha256": "39194157882c444f50efc04ac8ab19cb415ba6289e17573c484380837b140aa7",
+    "sha1": "f2ab1513bd706779615e7c61b00eae44bbb68cb7",
+    "sha512": "893551fed2de426dadc4e659ee0284e0f073cbf74e52dcae46a31085aafde4ec7a9f318d8402fca2bb9e277e3cb6cda530dcce299f1375528d3ad9d0e9bced2c"
   },
   "launcher": {
     "version": "2.5.8",
