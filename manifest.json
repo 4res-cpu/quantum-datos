@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.2",
+    "version": "network-0.9.3",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.2/Quantum_Network_0.9.2.mrpack",
-    "size": 184050742,
-    "publicado": "2026-12-24T09:36:46.000Z",
-    "nota": "Quantum Network 0.9.2 — Tres armaduras nuevas de mazmorra, diseños propios de Quantum: Bastión Tectónico, Réquiem y Prisma Soberano, cada una con su variante.",
-    "sha256": "9435491d2c5da8f8b8505baf569a6e712835134e0d26d7ab0e782831e66c1f53",
-    "sha1": "ff46efee144d37c599a39d575bbca2c004d99b35",
-    "sha512": "46dfd324ae1b0676b2f354bd921c964499af9db6d7a883fda6bfc405ebf0693c6939bd551297fdbcd49d66e06685b1b927fb772abb52b088f89db01656cf1c44"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.3/Quantum_Network_0.9.3.mrpack",
+    "size": 185293944,
+    "publicado": "2026-12-24T23:52:45.000Z",
+    "nota": "Quantum Network 0.9.3 — Catorce armas legendarias a juego con las armaduras, con animaciones, estelas e impactos propios. Se despiertan con la tecla Y.",
+    "sha256": "de5cce7f263bbbee2b021d02233b3733cb6a014701e32e80a735ddb8fcc615ab",
+    "sha1": "b2bab295bb13049a3e36566159fef8024a3872a6",
+    "sha512": "c93ae980d5b34898ba37a9534832a93dcf15883ce8b8448a8cd7801ff6c8568676e261751f36f41bb14bf5040af410c4a4b701fb9063ebf90f44e7a7b3d4da8e"
   },
   "launcher": {
     "version": "2.5.8",
