@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.8.9",
+    "version": "network-0.9.0",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.8.9/Quantum_Network_0.8.9.mrpack",
-    "size": 182169806,
-    "publicado": "2026-12-24T05:48:47.000Z",
-    "nota": "Quantum Network 0.8.9 — Siete armaduras nuevas: Kyurem, Rayquaza, Giratina Origen, Ultra Necrozma, Metagross, Groudon y Kyogre primigenios, cada una con su versión variocolor.",
-    "sha256": "8f8ac08ef2dc829eea9986b932aee5ae4c20b549a5990a2e0f565d446a25b95b",
-    "sha1": "68afd7a7cf830c5720c89b0d156c8dc7c2449d40",
-    "sha512": "d94d1a38d444dd4be39cc94963008aa28b321bf9489a74b65065cbfda1da5a5ac57d2d2e02481f04a3cbb7197a7e24f6b4816be713c43583763bb9f0c171c5c0"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.0/Quantum_Network_0.9.0.mrpack",
+    "size": 182593192,
+    "publicado": "2026-12-24T06:47:38.000Z",
+    "nota": "Quantum Network 0.9.0 — Cosméticos: Ho-Oh, Calyrex, Ninetales, Darkrai, Hoopa y Arceus, cada uno con su versión variocolor. Se abren con /cosmeticos.",
+    "sha256": "06a450188bc04a4211619eef06a6f6253f64022faffff9b1dfbccc5c93790ab5",
+    "sha1": "7da197c274b52658c7fbd60b7804ee1e82bce55b",
+    "sha512": "8e3b015e247d7c37227e3251b615b17ef5f1664b27cee5f6c240277470cb85309de7d1447920d7da83dfad22bca5e1c52bd8496581be0e13d17d7df5986bfcaf"
   },
   "launcher": {
     "version": "2.5.8",
