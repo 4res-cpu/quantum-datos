@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.8.8",
+    "version": "network-0.8.9",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.8.8/Quantum_Network_0.8.8.mrpack",
-    "size": 180652119,
-    "publicado": "2026-12-24T03:49:02.000Z",
-    "nota": "Quantum Network 0.8.8 — Tres armaduras nuevas: Golurk, Reshiram y Zekrom, cada una con su versión variocolor.",
-    "sha256": "c5a0b6565250be422356404098343011d930a2aa4f129eab34a55ca460f60765",
-    "sha1": "284cef9a6bf19803d249110d0f397cbc7ded8f0d",
-    "sha512": "d051b0f62ffeb4bfbd97bf65bc53929a0af2451426d6b06671b01bd45f7aa6472662ee829b75f17e89331744ca57500aadae3c0421418789c43a3161295eeaa3"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.8.9/Quantum_Network_0.8.9.mrpack",
+    "size": 182169806,
+    "publicado": "2026-12-24T05:48:47.000Z",
+    "nota": "Quantum Network 0.8.9 — Siete armaduras nuevas: Kyurem, Rayquaza, Giratina Origen, Ultra Necrozma, Metagross, Groudon y Kyogre primigenios, cada una con su versión variocolor.",
+    "sha256": "8f8ac08ef2dc829eea9986b932aee5ae4c20b549a5990a2e0f565d446a25b95b",
+    "sha1": "68afd7a7cf830c5720c89b0d156c8dc7c2449d40",
+    "sha512": "d94d1a38d444dd4be39cc94963008aa28b321bf9489a74b65065cbfda1da5a5ac57d2d2e02481f04a3cbb7197a7e24f6b4816be713c43583763bb9f0c171c5c0"
   },
   "launcher": {
     "version": "2.5.8",
