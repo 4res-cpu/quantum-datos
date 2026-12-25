@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.3",
+    "version": "network-0.9.4",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.3/Quantum_Network_0.9.3.mrpack",
-    "size": 185293944,
-    "publicado": "2026-12-24T23:52:45.000Z",
-    "nota": "Quantum Network 0.9.3 — Catorce armas legendarias a juego con las armaduras, con animaciones, estelas e impactos propios. Se despiertan con la tecla Y.",
-    "sha256": "de5cce7f263bbbee2b021d02233b3733cb6a014701e32e80a735ddb8fcc615ab",
-    "sha1": "b2bab295bb13049a3e36566159fef8024a3872a6",
-    "sha512": "c93ae980d5b34898ba37a9534832a93dcf15883ce8b8448a8cd7801ff6c8568676e261751f36f41bb14bf5040af410c4a4b701fb9063ebf90f44e7a7b3d4da8e"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.4/Quantum_Network_0.9.4.mrpack",
+    "size": 185569563,
+    "publicado": "2026-12-25T02:27:47.000Z",
+    "nota": "Quantum Network 0.9.4 — Genesect APEX renovada y su variocolor: cuatro discos que cambian color, piezas y Tecno Shock, y visor que se abre. Agáchate + G cambia de disco; Y dispara.",
+    "sha256": "37c3f98f67fbcd092c925447e78e6f3f672a66dd352cda3d2686937c882e741a",
+    "sha1": "e562ce95fb31aadd017d970f1ed0dc342eeb9b66",
+    "sha512": "7989aef32f1420c8d31798f52d95c100e0632e5337b38343e1e72f57aebeb7ab53d34b9164865119a7a9a493b8b96ac1526983c62180fb909277731f4e22a07c"
   },
   "launcher": {
     "version": "2.5.8",
