@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.8",
-    "nombre": "Quantum Network 0.9.8",
+    "version": "network-0.9.9",
+    "nombre": "Quantum Network 0.9.9",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.8/Quantum_Network_0.9.8.mrpack",
-    "size": 140072651,
-    "sha256": "10ccccdfd0d71b54ebf7d3ca46510b4d6648cd5be999d17c0ca736cfa93bfaac",
-    "sha1": "1ac5500ac2319264e0a458a9fb5856f4d722d528",
-    "sha512": "2683098068140ab19a9b4b81d379080076582cfbc4aa655b89517d726eb1b0973634d45b136333cb62500ff40f3864fc70a775df5221af7f10df8eba8dfd46b3",
-    "publicado": "2026-12-25T21:54:57.120Z",
-    "nota": "Quantum Network 0.9.8 — Menús iOS sin ilustraciones (carga, inicio, escape, servidores y transiciones entre mundos) y UI optimizada."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.9/Quantum_Network_0.9.9.mrpack",
+    "size": 139940020,
+    "sha256": "f9fd6257737dab8d5bbe22dd0dbd13b5e73a209528d2faf6ee965d4a3bd28daf",
+    "sha1": "7cadd86ac2baaf683350a59b930c005e53e7f449",
+    "sha512": "e62debb709c3e43dab08c7067d9dd7813db6209a09cde24295ef74bff66cfae1a90ea1c13d9d39708e83e908d03c99886de9064ee9073e64b189e14059a81e8b",
+    "publicado": "2026-12-25T22:19:39.521Z",
+    "nota": "Quantum Network 0.9.9 — Tipografía @2x nítida y centrada, sin recuadro/subtítulos, sin botón flotante y optimización de inicio/ingreso."
   },
   "launcher": {
     "version": "2.7.0",
