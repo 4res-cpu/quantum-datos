@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.5",
+    "version": "network-0.9.6",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.5/Quantum_Network_0.9.5.mrpack",
-    "size": 191354475,
-    "publicado": "2026-12-25T06:04:05.000Z",
-    "nota": "Quantum Network 0.9.5 — Mejoras en Quantum Armor y en los cielos espaciales.",
-    "sha256": "fe06d14a56a5dbef4c79aeebca375793df7c5a5d196aadff88a77fd532213b1b",
-    "sha1": "390bbfac776dff38885db2f4a789105773f89554",
-    "sha512": "bf8d02fbbeaf74ef7a3e438dde83049db51eb6fc0f5e3213e4607afc2328db7ed4182e831b0eee551b25acdd7d4d7afee519f73d7ad263bd9cb1eeccc0d739c9"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.6/Quantum_Network_0.9.6.mrpack",
+    "size": 191372909,
+    "publicado": "2026-12-25T07:18:52.000Z",
+    "nota": "Quantum Network 0.9.6 — Las armaduras se activan con su propia tecla (G) y las que tienen alas ya vuelan.",
+    "sha256": "89161faf8723572c3c123568fb2784b9ebc6f1d57fd6ba72bbe0c4b741dc4beb",
+    "sha1": "4ca8fe536cfccc51dc8e4cc00ac4b92093a082a1",
+    "sha512": "efa3c64824f15f8f5fe87a8ce7342e5cae0de8c6761c9915cc1dca4eb2745b299b7970ba4023059d8baa2cfbc5967a7a8f453350c24bed19fe0c076cb4e2720b"
   },
   "launcher": {
     "version": "2.5.8",
