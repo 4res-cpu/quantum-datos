@@ -14,7 +14,7 @@
     "sha512": "42edc1af383c73088959fbf349c25fcd5819ad69d0547ed3d8deadc4c93703e3a5579c75f1ba37aefdbb8226fbb0374e89fd6eedb62b88b68e3853a4349570df"
   },
   "launcher": {
-    "version": "2.6.0",
+    "version": "2.7.0",
     "descarga": "https://github.com/4res-cpu/quantum-launcher/releases/latest"
   },
   "teclas": {
