@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.7",
-    "nombre": "Quantum Network",
+    "version": "network-0.9.8",
+    "nombre": "Quantum Network 0.9.8",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.7/Quantum_Network_0.9.7.mrpack",
-    "size": 152136039,
-    "publicado": "2026-12-25T21:00:46.000Z",
-    "nota": "Quantum Network 0.9.7 — Mods al día, modelos nuevos de Zeraora y Bombirdier y créditos completos.",
-    "sha256": "17f3db7a34bc969c8179e1a0c9ab4dd1ff8c0b721ea63ecc422f63c05a71ec0c",
-    "sha1": "8dad5d403a12864cc8de1a40cb8b5de959da32b4",
-    "sha512": "42edc1af383c73088959fbf349c25fcd5819ad69d0547ed3d8deadc4c93703e3a5579c75f1ba37aefdbb8226fbb0374e89fd6eedb62b88b68e3853a4349570df"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.8/Quantum_Network_0.9.8.mrpack",
+    "size": 140072651,
+    "sha256": "10ccccdfd0d71b54ebf7d3ca46510b4d6648cd5be999d17c0ca736cfa93bfaac",
+    "sha1": "1ac5500ac2319264e0a458a9fb5856f4d722d528",
+    "sha512": "2683098068140ab19a9b4b81d379080076582cfbc4aa655b89517d726eb1b0973634d45b136333cb62500ff40f3864fc70a775df5221af7f10df8eba8dfd46b3",
+    "publicado": "2026-12-25T21:54:57.120Z",
+    "nota": "Quantum Network 0.9.8 — Menús iOS sin ilustraciones (carga, inicio, escape, servidores y transiciones entre mundos) y UI optimizada."
   },
   "launcher": {
     "version": "2.7.0",
