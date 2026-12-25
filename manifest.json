@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.4",
+    "version": "network-0.9.5",
     "nombre": "Quantum Network",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.4/Quantum_Network_0.9.4.mrpack",
-    "size": 185569563,
-    "publicado": "2026-12-25T02:27:47.000Z",
-    "nota": "Quantum Network 0.9.4 — Genesect APEX renovada y su variocolor: cuatro discos que cambian color, piezas y Tecno Shock, y visor que se abre. Agáchate + G cambia de disco; Y dispara.",
-    "sha256": "37c3f98f67fbcd092c925447e78e6f3f672a66dd352cda3d2686937c882e741a",
-    "sha1": "e562ce95fb31aadd017d970f1ed0dc342eeb9b66",
-    "sha512": "7989aef32f1420c8d31798f52d95c100e0632e5337b38343e1e72f57aebeb7ab53d34b9164865119a7a9a493b8b96ac1526983c62180fb909277731f4e22a07c"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.5/Quantum_Network_0.9.5.mrpack",
+    "size": 191354475,
+    "publicado": "2026-12-25T06:04:05.000Z",
+    "nota": "Quantum Network 0.9.5 — Mejoras en Quantum Armor y en los cielos espaciales.",
+    "sha256": "fe06d14a56a5dbef4c79aeebca375793df7c5a5d196aadff88a77fd532213b1b",
+    "sha1": "390bbfac776dff38885db2f4a789105773f89554",
+    "sha512": "bf8d02fbbeaf74ef7a3e438dde83049db51eb6fc0f5e3213e4607afc2328db7ed4182e831b0eee551b25acdd7d4d7afee519f73d7ad263bd9cb1eeccc0d739c9"
   },
   "launcher": {
     "version": "2.5.8",
