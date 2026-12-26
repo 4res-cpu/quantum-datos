@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.13",
-    "nombre": "Quantum Network 0.9.13",
+    "version": "network-0.9.14",
+    "nombre": "Quantum Network 0.9.14",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.13/Quantum_Network_0.9.13.mrpack",
-    "size": 125583041,
-    "sha256": "36cac6f085a42b1ff6532edb4d55640075a3b7c683ad987d306c363454aea3cc",
-    "sha1": "4ba2f541864910102012c5cac52860b20e6e135a",
-    "sha512": "a0b68c15468d51108d6a2bbf8cca8fb775e25baf664c3502a686515380c8005b1acc462cdbc780207c36b89daba6e50f755671911295d3c5bf106f92697c15b7",
-    "publicado": "2026-12-26T07:30:27Z",
-    "nota": "Región Cósmica: Astroral, Solaris y Nebupus disponibles como iniciales (3 etapas), más el Kyogre Cósmico."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.14/Quantum_Network_0.9.14.mrpack",
+    "size": 125584811,
+    "sha256": "b5e78fd81eb0e1fa72ab1b8222b3a20a82443e0cd874751ed2cab8e8e1c15d47",
+    "sha1": "a2985a3926e4ef01a2d65e663ea1ec21463aab33",
+    "sha512": "b0136c544df440ab7c4abffa5791f1fd9d7c02eb5df0c78c53416e03d163fb34dcdb80d0dde94516047fb4cdff6bacc0bad2321eb0bea0335c050bc376d944fa",
+    "publicado": "2026-12-26T08:39:35Z",
+    "nota": "Quantum Blabber actualizado: retrato 3D real para NPCs de Quantum (Atlas, Misty, Profesor, etc.) en el banner VS y HUD de misiones sin fondo oscuro."
   },
   "launcher": {
     "version": "2.7.0",
