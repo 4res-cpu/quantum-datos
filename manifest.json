@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.18",
-    "nombre": "Quantum Network 0.9.18",
+    "version": "network-0.9.19",
+    "nombre": "Quantum Network 0.9.19",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.18/Quantum_Network_0.9.18.mrpack",
-    "size": 134362384,
-    "sha256": "4323313f277e14bffbc5052d853b91e849d28d863d8b8f2b268532a919ee90bd",
-    "sha1": "2d3040401bc8bef29c76b5501b599008e1012319",
-    "sha512": "c0d6328be8f843d5415bc14629e4d2cee596140b3027bf978cc932c7a0044deac2e6911c4e2e90dab44b3b26492002aab55e4b76cff627b361378a409d69b3ec",
-    "publicado": "2026-12-26T19:13:13Z",
-    "nota": "Planeta Safari: una plaza central y 18 zonas, una por tipo de Pokémon. Entra con /safari."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.19/Quantum_Network_0.9.19.mrpack",
+    "size": 134372834,
+    "sha256": "604b4caee4f22d2c852c46134b5d706d7504e13f219c2b39f915d433a8f70fd9",
+    "sha1": "9ce810af9bf96187ff35ff110c081189a5d8b9c6",
+    "sha512": "13f75b2d75697411932e294fecf55d631a4989ac16f4cbcc67460fb44c4c1ab86a84dfb0069de18cc594379ee3ccca12f7a8305fa0bed69bc4c6be4c47f32030",
+    "publicado": "2026-12-26T19:40:00Z",
+    "nota": "Hologramas de nombre en NPCs, flecha guia de misiones en el HUD, misiones ocultas sin spoilers en la QuantumPad y EXP progresiva para tu equipo."
   },
   "launcher": {
     "version": "2.7.0",
