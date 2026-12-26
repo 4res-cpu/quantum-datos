@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.21",
-    "nombre": "Quantum Network 0.9.21",
+    "version": "network-0.9.23",
+    "nombre": "Quantum Network 0.9.23",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.21/Quantum_Network_0.9.21.mrpack",
-    "size": 136127813,
-    "sha256": "30ef441d967993610066ee8d14e413609cc680cc73178dc3863a2c48bd54fe91",
-    "sha1": "ed61e0a3c486328eaca79c953782127c710857bb",
-    "sha512": "9d2b72063553f479f9a95f06c06160bde1ccf22079647b08abbc7742f057ea007becab71f6670cbf8a9586fc0c29dd9efb80013d1fa9af6f6871f63e4de0f452",
-    "publicado": "2026-12-26T23:14:34Z",
-    "nota": "Nuevos Pokemon: Estrelin y Cometix, aves cosmicas de aparicion rara en La Deriva."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.23/Quantum_Network_0.9.23.mrpack",
+    "size": 139836910,
+    "sha256": "feb70dc18be0957069d402409d4c1de69c99fe18cf4396d31a0a4e684f8bbb7f",
+    "sha1": "9d5501457c9e5d944b78e4bfa3d33627eb61fbd5",
+    "sha512": "6a175c8e497c1a5e4c7e46ec61c9cd0698e872928dcffdaa06b8d1306bfe92ddfcd5548d90eda85e729dfbbb17d9f56d01c5886828cbce6e551cb530a4658290",
+    "publicado": "2026-12-26T23:42:05Z",
+    "nota": "Corrige las texturas y el cierre del juego de las dos versiones anteriores. Prepara Quantum Space, la estación espacial y sus naves."
   },
   "launcher": {
     "version": "2.7.0",
