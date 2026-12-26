@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.11",
-    "nombre": "Quantum Network 0.9.11",
+    "version": "network-0.9.12",
+    "nombre": "Quantum Network 0.9.12",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.11/Quantum_Network_0.9.11.mrpack",
-    "size": 142739721,
-    "sha256": "b96ea0c559d1d2f63c16ed9028a5989e69b12e8a6094a4411b4fc8c3024d7a4a",
-    "sha1": "696f3d5537debf114865c2f0763a32df44bec62a",
-    "sha512": "6623a8d69d0aa96acebf8bcefb1615afe142d7a18963f04a986d3f4ac845dadcb9e5652a9db0df2a5f711783c3b4756503851833c5124e71824375e862a3d280",
-    "publicado": "2026-12-26T05:30:34Z",
-    "nota": "Mundo nuevo: La Deriva, islas flotantes con el Kyogre Cósmico. Entra con /deriva ir."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.12/Quantum_Network_0.9.12.mrpack",
+    "size": 123875726,
+    "sha256": "f143da855d5fd6714a9a0c20525bfe57d2ada9aad99a43fb64bc80b0b9ec0a79",
+    "sha1": "bf70d7c0958e80f0dbe416aef67267f09f4604ea",
+    "sha512": "a3d5971a50e3e2517cd18c304c733c90153b87e6883ae4c6a12ca39b34c10eab9812efe235d88151c77d98116ef84bcda578d8c8706ace5821b0a12b1fba59a0",
+    "publicado": "2026-12-26T07:18:47Z",
+    "nota": "Quantum Blabber 1.0.0 sustituye a Dochi: diálogos con NPC y Pokémon en 3D y nuevo sistema de misiones."
   },
   "launcher": {
     "version": "2.7.0",
