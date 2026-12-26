@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.9",
-    "nombre": "Quantum Network 0.9.9",
+    "version": "network-0.9.10",
+    "nombre": "Quantum Network 0.9.10",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.9/Quantum_Network_0.9.9.mrpack",
-    "size": 139940020,
-    "sha256": "f9fd6257737dab8d5bbe22dd0dbd13b5e73a209528d2faf6ee965d4a3bd28daf",
-    "sha1": "7cadd86ac2baaf683350a59b930c005e53e7f449",
-    "sha512": "e62debb709c3e43dab08c7067d9dd7813db6209a09cde24295ef74bff66cfae1a90ea1c13d9d39708e83e908d03c99886de9064ee9073e64b189e14059a81e8b",
-    "publicado": "2026-12-25T22:19:39.521Z",
-    "nota": "Quantum Network 0.9.9 — Tipografía @2x nítida y centrada, sin recuadro/subtítulos, sin botón flotante y optimización de inicio/ingreso."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.10/Quantum_Network_0.9.10.mrpack",
+    "size": 139957205,
+    "sha256": "6a115465f8a1f421ecaeface3a0aacd4f1d4ee4f3da187e0df515415943ac94c",
+    "sha1": "2f0c4706013676ab9da2ade16b9b71200b26900f",
+    "sha512": "00f7c6a2bb2b4684e10e4a3fdfc2956365e2b39b263fa80fb57785119c83e9ed11e5631c0fe339a56420a5e16aa0c43f378905b951862774d5c67a584a352d1b",
+    "publicado": "2026-12-26T04:40:36.000Z",
+    "nota": "Quantum Network 0.9.10 — Survival y Recursos nuevos, con cielo simulado."
   },
   "launcher": {
     "version": "2.7.0",
