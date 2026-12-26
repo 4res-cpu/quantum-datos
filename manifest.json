@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.12",
-    "nombre": "Quantum Network 0.9.12",
+    "version": "network-0.9.13",
+    "nombre": "Quantum Network 0.9.13",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.12/Quantum_Network_0.9.12.mrpack",
-    "size": 123875726,
-    "sha256": "f143da855d5fd6714a9a0c20525bfe57d2ada9aad99a43fb64bc80b0b9ec0a79",
-    "sha1": "bf70d7c0958e80f0dbe416aef67267f09f4604ea",
-    "sha512": "a3d5971a50e3e2517cd18c304c733c90153b87e6883ae4c6a12ca39b34c10eab9812efe235d88151c77d98116ef84bcda578d8c8706ace5821b0a12b1fba59a0",
-    "publicado": "2026-12-26T07:18:47Z",
-    "nota": "Quantum Blabber 1.0.0 sustituye a Dochi: diálogos con NPC y Pokémon en 3D y nuevo sistema de misiones."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.13/Quantum_Network_0.9.13.mrpack",
+    "size": 125583041,
+    "sha256": "36cac6f085a42b1ff6532edb4d55640075a3b7c683ad987d306c363454aea3cc",
+    "sha1": "4ba2f541864910102012c5cac52860b20e6e135a",
+    "sha512": "a0b68c15468d51108d6a2bbf8cca8fb775e25baf664c3502a686515380c8005b1acc462cdbc780207c36b89daba6e50f755671911295d3c5bf106f92697c15b7",
+    "publicado": "2026-12-26T07:30:27Z",
+    "nota": "Región Cósmica: Astroral, Solaris y Nebupus disponibles como iniciales (3 etapas), más el Kyogre Cósmico."
   },
   "launcher": {
     "version": "2.7.0",
