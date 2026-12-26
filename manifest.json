@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.20",
-    "nombre": "Quantum Network 0.9.20",
+    "version": "network-0.9.21",
+    "nombre": "Quantum Network 0.9.21",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.20/Quantum_Network_0.9.20.mrpack",
-    "size": 135848446,
-    "sha256": "dd57f3c1182112c0dc04f838ab6fac4e3eb6e4ddf694d14c48a7e65743951f15",
-    "sha1": "bd6e1c09bc1f46aa56da2a97c7866c2d3a10103f",
-    "sha512": "537b606dc8d9d2d94965595693affacfd0df8ecca3ec694d8febd2b0906cba9a4aeff69fa34cf7cc4c85d0dbfc98ad41f164c89bc5081f44c986b5024a792e6c",
-    "publicado": "2026-12-26T22:38:00Z",
-    "nota": "Actualizacion competitiva 0.9.20: purga de fakemon dejando iniciales cosmicos, Kyogre Cosmico, 15 lineas Alpha, Extra Paradox Mons y Mawile Regional (Dragon/Veneno) + Megas; traducciones de movimientos/habilidades; mejoras de Arena, Liga y Ranked; Camara/Zoom/TCG/Dex en QuantumPad 3.5.5; Zoroark de Hisui en Dungeons."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.21/Quantum_Network_0.9.21.mrpack",
+    "size": 136127813,
+    "sha256": "30ef441d967993610066ee8d14e413609cc680cc73178dc3863a2c48bd54fe91",
+    "sha1": "ed61e0a3c486328eaca79c953782127c710857bb",
+    "sha512": "9d2b72063553f479f9a95f06c06160bde1ccf22079647b08abbc7742f057ea007becab71f6670cbf8a9586fc0c29dd9efb80013d1fa9af6f6871f63e4de0f452",
+    "publicado": "2026-12-26T23:14:34Z",
+    "nota": "Nuevos Pokemon: Estrelin y Cometix, aves cosmicas de aparicion rara en La Deriva."
   },
   "launcher": {
     "version": "2.7.0",
