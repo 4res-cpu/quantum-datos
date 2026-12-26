@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.16",
-    "nombre": "Quantum Network 0.9.16",
+    "version": "network-0.9.17",
+    "nombre": "Quantum Network 0.9.17",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.16/Quantum_Network_0.9.16.mrpack",
-    "size": 130655472,
-    "sha256": "3f9110e839f420a6b4b178a5802a29ccfc3e976ae9b815c6d119dd9ee1827005",
-    "sha1": "1337db93dd4eef3c753a790ffc933fc67f8ec6e9",
-    "sha512": "d82d0769beda65b10159560edd3681106c01c7fddcc06c6de77dbe3e86c576e0c960a9b4a472565d0f33ceae63e925c2e1dc2b1fe6cf0576d183675a0ad4ff9a",
-    "publicado": "2026-12-26T15:38:17Z",
-    "nota": "Seis entrenadores nuevos para Nexaris: Nyra, Elian, Kaia, Darío, Nivia y Leandro, con gestos propios."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.17/Quantum_Network_0.9.17.mrpack",
+    "size": 132177582,
+    "sha256": "6216b20fe941f14a06be314accc5c9539e2e87a54fe7473c817ed707a37f9f75",
+    "sha1": "fe41c8af5b93e00b8a50d1a94155705190599db7",
+    "sha512": "b0e389adcd2491b8ddfe152f2861854ce1acd8d424aff3fc7b8da72f0f06713599769a14eadd842a49aa53011fcd4720ec3984994b6edc4044058ac934849383",
+    "publicado": "2026-12-26T16:39:27Z",
+    "nota": "Cinco personajes de historia para Nexaris: Dr. Viktor Voss, Elena Valeris, Dante Kross, Kira Veyne y Lucien Arkwright."
   },
   "launcher": {
     "version": "2.7.0",
