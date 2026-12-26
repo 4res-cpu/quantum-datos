@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.10",
-    "nombre": "Quantum Network 0.9.10",
+    "version": "network-0.9.11",
+    "nombre": "Quantum Network 0.9.11",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.10/Quantum_Network_0.9.10.mrpack",
-    "size": 139957205,
-    "sha256": "6a115465f8a1f421ecaeface3a0aacd4f1d4ee4f3da187e0df515415943ac94c",
-    "sha1": "2f0c4706013676ab9da2ade16b9b71200b26900f",
-    "sha512": "00f7c6a2bb2b4684e10e4a3fdfc2956365e2b39b263fa80fb57785119c83e9ed11e5631c0fe339a56420a5e16aa0c43f378905b951862774d5c67a584a352d1b",
-    "publicado": "2026-12-26T04:40:36.000Z",
-    "nota": "Quantum Network 0.9.10 — Survival y Recursos nuevos, con cielo simulado."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.11/Quantum_Network_0.9.11.mrpack",
+    "size": 142739721,
+    "sha256": "b96ea0c559d1d2f63c16ed9028a5989e69b12e8a6094a4411b4fc8c3024d7a4a",
+    "sha1": "696f3d5537debf114865c2f0763a32df44bec62a",
+    "sha512": "6623a8d69d0aa96acebf8bcefb1615afe142d7a18963f04a986d3f4ac845dadcb9e5652a9db0df2a5f711783c3b4756503851833c5124e71824375e862a3d280",
+    "publicado": "2026-12-26T05:30:34Z",
+    "nota": "Mundo nuevo: La Deriva, islas flotantes con el Kyogre Cósmico. Entra con /deriva ir."
   },
   "launcher": {
     "version": "2.7.0",
