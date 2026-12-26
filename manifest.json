@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.15",
-    "nombre": "Quantum Network 0.9.15",
+    "version": "network-0.9.16",
+    "nombre": "Quantum Network 0.9.16",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.15/Quantum_Network_0.9.15.mrpack",
-    "size": 128594101,
-    "sha256": "f73ff9b36929183378ddb2eba561f7a9ea79e8c0e5d2221a8e0ab67e259347c1",
-    "sha1": "e6f5440e571f329fc9737e1cce3828ec088fc464",
-    "sha512": "58c94b47e829356789e7517ee287f6a333a8719e7eda1d9eea32e21a77d7d06a17f4a891fa06fea480a1139136221664bded14a37e5eb20f29a912863269b80a",
-    "publicado": "2026-12-26T15:05:20Z",
-    "nota": "Los NPC cobran vida: Misty, Atlas, El Profesor y los demás tienen ahora gestos propios. Llegan además seis personajes nuevos."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.16/Quantum_Network_0.9.16.mrpack",
+    "size": 130655472,
+    "sha256": "3f9110e839f420a6b4b178a5802a29ccfc3e976ae9b815c6d119dd9ee1827005",
+    "sha1": "1337db93dd4eef3c753a790ffc933fc67f8ec6e9",
+    "sha512": "d82d0769beda65b10159560edd3681106c01c7fddcc06c6de77dbe3e86c576e0c960a9b4a472565d0f33ceae63e925c2e1dc2b1fe6cf0576d183675a0ad4ff9a",
+    "publicado": "2026-12-26T15:38:17Z",
+    "nota": "Seis entrenadores nuevos para Nexaris: Nyra, Elian, Kaia, Darío, Nivia y Leandro, con gestos propios."
   },
   "launcher": {
     "version": "2.7.0",
