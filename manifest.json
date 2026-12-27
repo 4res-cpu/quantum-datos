@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.23",
-    "nombre": "Quantum Network 0.9.23",
+    "version": "network-0.9.24",
+    "nombre": "Quantum Network 0.9.24",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.23/Quantum_Network_0.9.23.mrpack",
-    "size": 139836910,
-    "sha256": "feb70dc18be0957069d402409d4c1de69c99fe18cf4396d31a0a4e684f8bbb7f",
-    "sha1": "9d5501457c9e5d944b78e4bfa3d33627eb61fbd5",
-    "sha512": "6a175c8e497c1a5e4c7e46ec61c9cd0698e872928dcffdaa06b8d1306bfe92ddfcd5548d90eda85e729dfbbb17d9f56d01c5886828cbce6e551cb530a4658290",
-    "publicado": "2026-12-26T23:42:05Z",
-    "nota": "Corrige las texturas y el cierre del juego de las dos versiones anteriores. Prepara Quantum Space, la estación espacial y sus naves."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.24/Quantum_Network_0.9.24.mrpack",
+    "size": 139837576,
+    "sha256": "8acdaa5e241f2314a442e23aebeb2973662788b1be63930fe7cd0c5927e3e448",
+    "sha1": "f240befd7e81e8b3627adfa0c2bd3c9897f86495",
+    "sha512": "b23d68667c61de0c6b1851c91c6fc811fe383751ef362a794a814a9df5976f9aa1cfdf1bbf6f2144ac9a546bc3dc00663c6f55f4cfc3cf7ea0b8f5b88be7f441",
+    "publicado": "2026-12-27T00:46:59Z",
+    "nota": "La carta de navegación de las naves ya responde a su tecla en vuelo libre."
   },
   "launcher": {
     "version": "2.7.0",
