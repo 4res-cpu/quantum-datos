@@ -1,0 +1,24 @@
+{
+  "noticias": [
+    {
+      "titulo": "Quantum Launcher Alpha 2.6.0",
+      "fecha": "2026-12-25",
+      "destacada": true,
+      "texto": "Estrenamos la nueva identidad oficial de Quantum Launcher, almacenamiento seguro de credenciales, descargas con reanudación y cancelación, diagnóstico integrado y soporte para rollback del modpack.",
+      "enlace": "https://quantum-web-kohl.vercel.app/descargas",
+      "textoEnlace": "Ver descargas"
+    },
+    {
+      "titulo": "Quantum Network 0.9.6 (Cobblemon 1.21.1)",
+      "fecha": "2026-12-25",
+      "texto": "El launcher instala automáticamente Java 21, Minecraft 1.21.1, Fabric 0.20.1 y todos los mods de la región de Quanta. Solo inicia sesión y pulsa Jugar."
+    },
+    {
+      "titulo": "Soporte y comunidad",
+      "fecha": "2026-12-25",
+      "texto": "Únete a nuestro Discord oficial para soporte técnico, torneos y novedades de la comunidad.",
+      "enlace": "https://discord.gg/N4nweqPS5m",
+      "textoEnlace": "Ir al Discord"
+    }
+  ]
+}
