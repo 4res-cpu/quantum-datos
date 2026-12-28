@@ -1,0 +1,27 @@
+{
+ "schemaVersion": 1,
+ "id": "quantum_peluches",
+ "version": "${version}",
+ "name": "Quantum Peluches",
+ "description": "Peluches animados de la regi\u00f3n c\u00f3smica y cojines de exhibici\u00f3n para Pok\u00e9mon de Cobblemon.",
+ "authors": [
+  "Quantum Network"
+ ],
+ "license": "CC-BY-NC-SA-4.0",
+ "environment": "*",
+ "entrypoints": {
+  "main": [
+   "net.quantum.peluches.QuantumPeluches"
+  ],
+  "client": [
+   "net.quantum.peluches.client.QuantumPeluchesClient"
+  ]
+ },
+ "depends": {
+  "fabricloader": ">=0.16",
+  "minecraft": "1.21.1",
+  "fabric-api": "*",
+  "geckolib": "*",
+  "cobblemon": ">=1.8"
+ }
+}

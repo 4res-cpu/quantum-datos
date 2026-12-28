@@ -1,0 +1,7 @@
+Peluches de la región cósmica (astroral, astrobosco, astronautil, solaris, solkage, solashin,
+nebupus, nebulamar, nebumortis): adaptación de los modelos de Quantum Region Cosmica
+(CC BY-NC-SA 4.0), que a su vez derivan de modelos de Cobblemon 1.8.4 (CC BY-NC 3.0,
+The Cobblemon Team). Cambios: cabeza agrandada, casco translúcido fusionado en la textura,
+animaciones de peluche. Uso no comercial y con esta atribución.
+Cojines: el modelo del cojín es original de Quantum Network. La figura encima la dibuja
+Cobblemon con los modelos que tenga instalados el jugador; este mod no incluye esos modelos.
