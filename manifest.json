@@ -6,12 +6,12 @@
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
     "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.32/Quantum_Network_0.9.32.mrpack",
-    "size": 141878018,
-    "sha256": "e662f879c6eb641c11315ae5c97b1a86a3ba241a201ed7c5a90d8479ba18536b",
-    "sha1": "9388cde97769b1a4be58210c47638f40bceb12dd",
-    "sha512": "91d3e6ee079c3ee46b55912589ce3fc6ae30e1142c9be8c1f9b9f6994183e7d0c7a35e439f6826402d364eb3d1c84edb45cc10aaad0a43811972a8e16910dbe9",
-    "publicado": "2026-12-28T09:55:19Z",
-    "nota": "Cinco NPC del Museo del Coleccionista (quantum-npc-assets 0.1.9)."
+    "size": 142231679,
+    "sha256": "d3dd13a3e124bbb2e3e91d8607cfcf9d0602ef9068026cc268bc3da2dd39d3f9",
+    "sha1": "4600915d14b42ed76143dc62e70d9f84de7f8af8",
+    "sha512": "80084e16acc9d7cbbe5f86027a97adc30fbaaaebbc0a03b7b1d648006ca7f5751540bf59be12df8c65dd6b78c618aaa2f036892d323fed3a900a4c21b92d9c8d",
+    "publicado": "2026-12-28T10:02:17Z",
+    "nota": "Actualizacion Museo del Coleccionista de Nexaris: quantum-npc-assets 0.1.9 (modelos del usuario), quantum-blabber 1.0.0 (Bloques, Comms, Calibracion, Entrega Lote Pokemon) y QuantumPad 3.5.8 (app Comms)."
   },
   "launcher": {
     "version": "2.7.0",
