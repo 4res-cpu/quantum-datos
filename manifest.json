@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.30",
-    "nombre": "Quantum Network 0.9.30",
+    "version": "network-0.9.31",
+    "nombre": "Quantum Network 0.9.31",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.30/Quantum_Network_0.9.30.mrpack",
-    "size": 140026193,
-    "sha256": "2db6c56b74f6dec74d726b8070c80f6f4350c04465dbe4b4b88d919d8f8deeaf",
-    "sha1": "290ea53fa945db36fec1f813b66997a701dae964",
-    "sha512": "18050f960362b48a0a7a079c2164fe96aed88e4942b753d8c1fa6aa8b12e6ff6351a4c98c88deb9723e4c790516d08f1cf15987685e1abf18a32f5e8b56207a1",
-    "publicado": "2026-12-28T07:48:18Z",
-    "nota": "QuantumPad 3.5.7 (oculta los 35 sets TCG purgados en Creativo, EMI y catálogo), quantum-region-cosmica 1.1.0 (4 sprites de Rotom + parent corregido, 4 recetas Rotom quitadas, 105 recetas TCG purgadas desactivadas) y quantum-blabber 1.0.0 (elimina doble tag de NPCs). Conserva Wardier 1.0.0 y quantum-space 1.0.2."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.31/Quantum_Network_0.9.31.mrpack",
+    "size": 140268395,
+    "sha256": "4cc4e95a57ba8bb4447385944a8c6b0e562e569160bfeed064e2b464357bd681",
+    "sha1": "09b89c6436cffa8e921424346759eed145a84f4a",
+    "sha512": "5b78abcdaa53ba9b9b1828db31669e0aecafaafd6a0a797883e66ac5abe6054855bfdb26b6a098d5fd8fc04359f3d312707bb54fcf40c138a1e8380bc4d07c06",
+    "publicado": "2026-12-28T08:10:12Z",
+    "nota": "Agrega Cobblemon Homestead 1.1.0 (CurseForge CDN, All Rights Reserved) y actualiza OS Cobblemon Library 1.5.2 a 1.7.1 (Modrinth CDN). Incluye las 7 variantes de español (es_es, es_mx, es_ar, es_cl, es_ec, es_uy, es_ve) en Quantum.zip y config/cobblemonhomestead/general.json alineada con el servidor."
   },
   "launcher": {
     "version": "2.7.0",
