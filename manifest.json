@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.31",
-    "nombre": "Quantum Network 0.9.31",
+    "version": "network-0.9.32",
+    "nombre": "Quantum Network 0.9.32",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.31/Quantum_Network_0.9.31.mrpack",
-    "size": 140268395,
-    "sha256": "4cc4e95a57ba8bb4447385944a8c6b0e562e569160bfeed064e2b464357bd681",
-    "sha1": "09b89c6436cffa8e921424346759eed145a84f4a",
-    "sha512": "5b78abcdaa53ba9b9b1828db31669e0aecafaafd6a0a797883e66ac5abe6054855bfdb26b6a098d5fd8fc04359f3d312707bb54fcf40c138a1e8380bc4d07c06",
-    "publicado": "2026-12-28T08:10:12Z",
-    "nota": "Agrega Cobblemon Homestead 1.1.0 (CurseForge CDN, All Rights Reserved) y actualiza OS Cobblemon Library 1.5.2 a 1.7.1 (Modrinth CDN). Incluye las 7 variantes de español (es_es, es_mx, es_ar, es_cl, es_ec, es_uy, es_ve) en Quantum.zip y config/cobblemonhomestead/general.json alineada con el servidor."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.32/Quantum_Network_0.9.32.mrpack",
+    "size": 141878018,
+    "sha256": "e662f879c6eb641c11315ae5c97b1a86a3ba241a201ed7c5a90d8479ba18536b",
+    "sha1": "9388cde97769b1a4be58210c47638f40bceb12dd",
+    "sha512": "91d3e6ee079c3ee46b55912589ce3fc6ae30e1142c9be8c1f9b9f6994183e7d0c7a35e439f6826402d364eb3d1c84edb45cc10aaad0a43811972a8e16910dbe9",
+    "publicado": "2026-12-28T09:55:19Z",
+    "nota": "Cinco NPC del Museo del Coleccionista (quantum-npc-assets 0.1.9)."
   },
   "launcher": {
     "version": "2.7.0",
