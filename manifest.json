@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.35",
-    "nombre": "Quantum Network 0.9.35",
+    "version": "network-0.9.36",
+    "nombre": "Quantum Network 0.9.36",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.35/Quantum_Network_0.9.35.mrpack",
-    "size": 142230856,
-    "sha256": "d4230c62e3660a2bed4ddab92dd8fdf050e788c6e36277f5f62118fe53f595c8",
-    "sha1": "576371a4e9d09abe15033429ae097b8900705d18",
-    "sha512": "59093b61d352bf0b4e51528cdf3152ebc999c92d32fdb9b02983db7239671e4ea61e3eba451c9cb84a2f5a6f4c6c27d17ea8935a7841a201b90a205571a0f920",
-    "publicado": "2026-12-28T13:44:29Z",
-    "nota": "Sobre network-0.9.34 (conserva QuantumPad 3.5.9 y chat normal): actualiza quantum-blabber-1.0.0.jar con el minijuego de calibracion del Museo corregido (sin blur en MC 1.21.1, envio inmediato, clic directo) y particulas destacadas en bloques interactivos."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.36/Quantum_Network_0.9.36.mrpack",
+    "size": 142651576,
+    "sha256": "8226805abe3f8932cd50b2ee041f5d021769dd7065dc5e442e59fc422d56794c",
+    "sha1": "11250231c9e2b9d016373e409d03fc2dad15f939",
+    "sha512": "334b76cb0228eee0a961e3054a631d2b78ac7448be1524842b375f134239ef46ef08a35a2a5bedfe4c5beb8519845ab0770060c291569f9c228d9ec8dc1bc3bb",
+    "publicado": "2026-12-28T14:12:07Z",
+    "nota": "Sobre network-0.9.35 (conserva QuantumPad 3.5.9, quantum-blabber 1.0.0 y Cobblemon Homestead 1.1.0): actualiza quantum-npc-assets a 0.1.10 con Ing. Héctor Solano, Téc. Mara Quintero y sus retratos 256x256 de QuantumPad Comms."
   },
   "launcher": {
     "version": "2.7.0",
