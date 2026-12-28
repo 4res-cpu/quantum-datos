@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.36",
-    "nombre": "Quantum Network 0.9.36",
+    "version": "network-0.9.37",
+    "nombre": "Quantum Network 0.9.37",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.36/Quantum_Network_0.9.36.mrpack",
-    "size": 142651576,
-    "sha256": "8226805abe3f8932cd50b2ee041f5d021769dd7065dc5e442e59fc422d56794c",
-    "sha1": "11250231c9e2b9d016373e409d03fc2dad15f939",
-    "sha512": "334b76cb0228eee0a961e3054a631d2b78ac7448be1524842b375f134239ef46ef08a35a2a5bedfe4c5beb8519845ab0770060c291569f9c228d9ec8dc1bc3bb",
-    "publicado": "2026-12-28T14:12:07Z",
-    "nota": "Sobre network-0.9.35 (conserva QuantumPad 3.5.9, quantum-blabber 1.0.0 y Cobblemon Homestead 1.1.0): actualiza quantum-npc-assets a 0.1.10 con Ing. Héctor Solano, Téc. Mara Quintero y sus retratos 256x256 de QuantumPad Comms."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.37/Quantum_Network_0.9.37.mrpack",
+    "size": 142765769,
+    "sha256": "058355e64116e2e56ca48d86ff01d20e008c2d5cd9d639f071641927a270aeae",
+    "sha1": "b05980508dbffa2fa4abf504997ec0a0c7effef5",
+    "sha512": "b42ad257422357f6f1ea6d87f0e2222e6ebe6c39673ae90d23dbcf48e3b23ffeb2f9bb95159329f938ab1dd95a192a470b7a664d17d6022bbc6a3e92f0f77fd6",
+    "publicado": "2026-12-28T15:14:59Z",
+    "nota": "Sobre network-0.9.36: Quantum Armor 0.13.0 (armadura y herramientas de inicio, mochila y menús nuevos)."
   },
   "launcher": {
     "version": "2.7.0",
