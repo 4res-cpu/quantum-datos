@@ -1,8 +1,15 @@
-sin modelo: shaymin | resolvers: 0 | modelos parecidos: []
 ok pichu 0.426
 ok mew 0.282
-sin modelo: manaphy | resolvers: 0 | modelos parecidos: []
-sin modelo: phione | resolvers: 0 | modelos parecidos: []
-sin modelo: cosmog | resolvers: 0 | modelos parecidos: []
-sin modelo: meloetta | resolvers: 0 | modelos parecidos: []
 ok togepi 0.571
+ok cleffa 0.645
+Traceback (most recent call last):
+  File "/home/runner/work/quantum-datos/quantum-datos/ci/render_cojin.py", line 101, in <module>
+    idle = idle_de(sp, group)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/quantum-datos/quantum-datos/ci/render_cojin.py", line 72, in idle_de
+    m = re.search(r"bedrock\(\s*'?([\w]+)'?\s*,\s*'?([\w]+)'?", a)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/re/__init__.py", line 177, in search
+    return _compile(pattern, flags).search(string)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'dict'
