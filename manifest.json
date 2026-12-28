@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.33",
-    "nombre": "Quantum Network 0.9.33",
+    "version": "network-0.9.34",
+    "nombre": "Quantum Network 0.9.34",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.33/Quantum_Network_0.9.33.mrpack",
-    "size": 142231679,
-    "sha256": "95ae8abcb454e2bc7db8031dc55d9a46c111243904883ab6f0510c01c2a3c68c",
-    "sha1": "619cf6f3d461e62a3da53a87af19453cfd75c48b",
-    "sha512": "0a100f86f148e4d53942b487c9899d67ad8f0177c082287619a97ef0da153d3fbb9306f186bffa90680f9df4bd40519af882c0c685d927d975093fad94d02130",
-    "publicado": "2026-12-28T10:08:00Z",
-    "nota": "Sobre network-0.9.32 (quantum-npc-assets 0.1.9 del usuario): quantum-blabber 1.0.0 (Museo de Nexaris, Bloques, Comms, Calibracion, Entrega Lote Pokemon) y QuantumPad 3.5.8 (app Comms)."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.34/Quantum_Network_0.9.34.mrpack",
+    "size": 142228324,
+    "sha256": "2d0b21a7708ee4eccc7022852fbdb6d660e8571ab5624857d98f778c7944eed9",
+    "sha1": "936877cfbacf456e0cbcd98cf905d6a7bdc64822",
+    "sha512": "a030b7eca2a27845dc7bf49806144ed5f7f1e4b1af776117bd2d58556f6bd6ae06359f778c69ef0cf9b0dd3f77b99d9a0acfb2188bb2c07b5660bc4dc41b5462",
+    "publicado": "2026-12-28T11:32:35Z",
+    "nota": "Sobre network-0.9.33: QuantumPad 3.5.9 con el boton Dejar mision en la app Misiones (solo secundarias en curso), chat normal de Minecraft sin pestanas ni minimizado, y sin el aviso repetido de la camara de combate."
   },
   "launcher": {
     "version": "2.7.0",
