@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.29",
-    "nombre": "Quantum Network 0.9.29",
+    "version": "network-0.9.30",
+    "nombre": "Quantum Network 0.9.30",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.29/Quantum_Network_0.9.29.mrpack",
-    "size": 140072605,
-    "sha256": "5f10ddd16ee8af630e05137a59a0477ae77d5314d0e2d4a54c99abb22495491e",
-    "sha1": "9594627112d61b47802247db58f4ae9d26eae9a4",
-    "sha512": "007f7bf15085ed6dd85e4a8aa442c87492d03983659b271f7ff3adc4d1dcbca866c7b3f066d8d2457fb6e07e7e20525b327d1554051c9ed314addd542b71697a",
-    "publicado": "2026-12-28T06:46:16Z",
-    "nota": "Naves renovadas: cabinas cerradas del todo, piezas bien unidas y pintura en su sitio."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.30/Quantum_Network_0.9.30.mrpack",
+    "size": 140026193,
+    "sha256": "2db6c56b74f6dec74d726b8070c80f6f4350c04465dbe4b4b88d919d8f8deeaf",
+    "sha1": "290ea53fa945db36fec1f813b66997a701dae964",
+    "sha512": "18050f960362b48a0a7a079c2164fe96aed88e4942b753d8c1fa6aa8b12e6ff6351a4c98c88deb9723e4c790516d08f1cf15987685e1abf18a32f5e8b56207a1",
+    "publicado": "2026-12-28T07:48:18Z",
+    "nota": "QuantumPad 3.5.7 (oculta los 35 sets TCG purgados en Creativo, EMI y catálogo), quantum-region-cosmica 1.1.0 (4 sprites de Rotom + parent corregido, 4 recetas Rotom quitadas, 105 recetas TCG purgadas desactivadas) y quantum-blabber 1.0.0 (elimina doble tag de NPCs). Conserva Wardier 1.0.0 y quantum-space 1.0.2."
   },
   "launcher": {
     "version": "2.7.0",
