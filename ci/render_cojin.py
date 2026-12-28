@@ -86,7 +86,14 @@ hoja = []
 for sp in ESPECIES:
     model, tex = base_variation(sp)
     if not model or not tex:
-        print('sin modelo:', sp); continue
+        # sin variación base: probar la primera que tenga modelo y textura (formas como Shaymin tierra)
+        for r in sorted(resolvers.get(sp, []), key=lambda r: r.get('order', 0)):
+            for v in r.get('variations', []):
+                model = model or v.get('model'); t0 = v.get('texture')
+                if isinstance(t0, dict): t0 = (t0.get('frames') or [None])[0]
+                tex = tex or t0
+    if not model or not tex:
+        print('sin modelo:', sp, '| resolvers:', len(resolvers.get(sp, [])), '| modelos parecidos:', [k for k in models if sp in k][:5]); continue
     mname = model.split(':')[-1][:-4] if model.endswith('.geo') else model.split(':')[-1]
     g = load_geo(models[mname])
     t = Image.open(f'{ROOT}/' + tex.split(':')[-1])
