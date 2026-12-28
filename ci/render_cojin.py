@@ -69,6 +69,8 @@ def idle_de(sp, group):
     usadas = []
     if elegida:
         for a in elegida.get('animations', []):
+            if not isinstance(a, str):
+                continue
             m = re.search(r"bedrock\(\s*'?([\w]+)'?\s*,\s*'?([\w]+)'?", a)
             if m and 'primary' not in a and 'stateful' not in a:
                 k = f'animation.{m.group(1)}.{m.group(2)}'
