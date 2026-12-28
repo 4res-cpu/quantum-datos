@@ -36,20 +36,28 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Fotos de los cojines con los modelos de Cobblemon
-        continue-on-error: true
-        run: |
-          pip install -q pillow numpy
-          mkdir cob && cd cob && unzip -q ../mod/libs/cobblemon.jar 'assets/cobblemon/bedrock/*' 'assets/cobblemon/textures/pokemon/*' && cd ..
-          set -o pipefail
-          python -I ci/render_cojin.py cob/assets/cobblemon cojin salida/fotos pichu mew togepi cleffa swablu dedenne snom fidough azurill happiny munchlax 2>&1 | tee fotos.log
       - name: Buscar modelos de Shaymin en el modpack
         continue-on-error: true
         run: |
           curl -sSfL -o pack.mrpack 'https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.38/Quantum_Network_0.9.38.mrpack'
           unzip -q -o pack.mrpack modrinth.index.json 'overrides/*' -d pack
+          echo omitido > buscar.log; exit 0
           python -I ci/buscar.py pack/modrinth.index.json shaymin manaphy phione cosmog meloetta 2>&1 | tee buscar.log
           for z in $(find pack/overrides -name '*.jar' -o -name '*.zip'); do unzip -l "$z" 2>/dev/null | grep -iE 'shaymin|manaphy|phione|cosmog|meloetta' | head -3 | sed "s|^|$z: |"; done | tee -a buscar.log
+      - name: Fotos de los cojines (Cobblemon + Mega Showdown, como en el servidor)
+        continue-on-error: true
+        run: |
+          pip install -q pillow numpy
+          curl -sSfL -o pack.mrpack 'https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.38/Quantum_Network_0.9.38.mrpack'
+          unzip -q -o pack.mrpack modrinth.index.json -d pack
+          MS=$(python -c "import json;print(next(f['downloads'][0] for f in json.load(open('pack/modrinth.index.json'))['files'] if 'mega_showdown' in f['path']))")
+          curl -sSfL -o megashowdown.jar "$MS"
+          mkdir -p cob && cd cob
+          unzip -q -o ../mod/libs/cobblemon.jar 'assets/cobblemon/bedrock/*' 'assets/cobblemon/textures/pokemon/*'
+          unzip -q -o ../megashowdown.jar 'assets/cobblemon/bedrock/*' 'assets/cobblemon/textures/pokemon/*' || true
+          cd ..
+          set -o pipefail
+          python -I ci/render_cojin.py cob/assets/cobblemon cojin salida/fotos shaymin pichu mew meloetta cosmog togepi swablu snom cleffa dedenne fidough 2>&1 | tee fotos.log
       - name: Guardar resultados en la rama
         run: |
           mkdir -p salida
