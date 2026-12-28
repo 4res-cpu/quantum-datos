@@ -22,7 +22,7 @@ public final class Peluches {
         COSMICOS.put("nebumortis", new float[]{0.229f, 2.28f});
 
         for (String s : new String[]{"shaymin", "pichu", "mew", "celebi", "jirachi", "victini",
-                "manaphy", "phione", "cosmog", "meloetta", "togepi"}) {
+                "swablu", "snom", "cosmog", "meloetta", "togepi"}) {
             COJINES.put("cojin_" + s, s);
         }
     }

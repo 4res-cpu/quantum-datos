@@ -1,7 +1,7 @@
 # Quantum Peluches (sin compilar aún)
 
 20 bloques: 9 peluches de la región cósmica (GeckoLib, animados) y 11 cojines de exhibición
-(Shaymin, Pichu, Mew, Celebi, Jirachi, Victini, Manaphy, Phione, Cosmog, Meloetta, Togepi).
+(Shaymin, Pichu, Mew, Celebi, Jirachi, Victini, Swablu, Snom, Cosmog, Meloetta, Togepi).
 
 - Peluches: reposo en bucle (animación original de cada especie), apretón con clic derecho
   (aplastón + grito), especial cada 45–90 s si hay un jugador a 12 bloques.
