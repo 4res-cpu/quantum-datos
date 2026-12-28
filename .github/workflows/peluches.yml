@@ -42,7 +42,7 @@ jobs:
           pip install -q pillow numpy
           mkdir cob && cd cob && unzip -q ../mod/libs/cobblemon.jar 'assets/cobblemon/bedrock/*' 'assets/cobblemon/textures/pokemon/*' && cd ..
           set -o pipefail
-          python -I ci/render_cojin.py cob/assets/cobblemon cojin salida/fotos shaymin pichu mew manaphy phione cosmog meloetta togepi 2>&1 | tee fotos.log
+          python -I ci/render_cojin.py cob/assets/cobblemon cojin salida/fotos pichu mew togepi cleffa swablu dedenne snom fidough azurill happiny munchlax 2>&1 | tee fotos.log
       - name: Guardar resultados en la rama
         run: |
           mkdir -p salida
