@@ -9,7 +9,7 @@ for f in idx['files']:
         z = zipfile.ZipFile(io.BytesIO(data))
         hits = [n for n in z.namelist() if any(k in n.lower() for k in claves) and ('bedrock' in n or 'textures' in n or 'species' in n)]
         if hits:
-            print(f['path'], len(hits), hits[:6], flush=True)
+            print(f['path'], len(hits), [h for h in hits if 'particle' not in h][:40], flush=True)
     except Exception as e:
         print('error', f['path'], e, flush=True)
 for p in sys.argv[3:0]:
