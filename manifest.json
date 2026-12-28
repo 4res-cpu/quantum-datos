@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.27",
-    "nombre": "Quantum Network 0.9.27",
+    "version": "network-0.9.28",
+    "nombre": "Quantum Network 0.9.28",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.27/Quantum_Network_0.9.27.mrpack",
-    "size": 149794928,
-    "sha256": "4b60849029908ec8b820e54f07302b118c176877673666ce2c1a0aab3e18c538",
-    "sha1": "9a237672e4e7414b44f7b9991b88ad3a33754d0a",
-    "sha512": "7e8459611b80f5e9fbd453c9965610d341375bab34fbae791fe7972328a82fbe2747d0b97ca3dd2d9f61e1df172174250facbb070618e5fedd93870d7b007f92",
-    "publicado": "2026-12-28T05:36:05Z",
-    "nota": "QuantumPad 3.5.6: nuevas insignias circulares 64x64 de candado cerrado y desbloqueado verde según el estado real del gimnasio (Gimnasios, Medallas, Alto Mando y Ficha). Acompaña srv-alpha-4 (bloqueo de drops en batallas de gimnasio/entrenadores/PvP/práctica)."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.28/Quantum_Network_0.9.28.mrpack",
+    "size": 150050449,
+    "sha256": "c2f6f4892ab636741fd9359aceb93a1d749c4feaf9fdb1405e2adf8029974d4b",
+    "sha1": "600e34fad5157b4e06e77ca650aff748b5f0ec4a",
+    "sha512": "d78a9bf40db9fac31f3d153efa4dc292c13ddd2eebce4e9db77ac85ec5713494a81b49747bbbb21bb316b46ef7f80defb0748f4852dc89c53cea40f1f6a706c8",
+    "publicado": "2026-12-28T05:42:55Z",
+    "nota": "Nuevos Pokémon: Poldier y Wardier, pseudolegendario Lucha/Acero de la Región Cósmica."
   },
   "launcher": {
     "version": "2.7.0",
