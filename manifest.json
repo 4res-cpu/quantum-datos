@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.24",
-    "nombre": "Quantum Network 0.9.24",
+    "version": "network-0.9.25",
+    "nombre": "Quantum Network 0.9.25",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.24/Quantum_Network_0.9.24.mrpack",
-    "size": 139837576,
-    "sha256": "8acdaa5e241f2314a442e23aebeb2973662788b1be63930fe7cd0c5927e3e448",
-    "sha1": "f240befd7e81e8b3627adfa0c2bd3c9897f86495",
-    "sha512": "b23d68667c61de0c6b1851c91c6fc811fe383751ef362a794a814a9df5976f9aa1cfdf1bbf6f2144ac9a546bc3dc00663c6f55f4cfc3cf7ea0b8f5b88be7f441",
-    "publicado": "2026-12-27T00:46:59Z",
-    "nota": "La carta de navegación de las naves ya responde a su tecla en vuelo libre."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.25/Quantum_Network_0.9.25.mrpack",
+    "size": 149779836,
+    "sha256": "3d86d1a3c0273babb5cbb0fd8ba9e9365d3985b45e22fdfb516cdf8a6dbef6c2",
+    "sha1": "268999c9d12d09742b0d624372708ef98997d0f1",
+    "sha512": "1f222b555b527bfb16642afb004902614567ad52903676b69bf26f787c74c2242dbd3d0e57ffe4cf04b91191b690cf26c82cc8fe8580e81c5f46dad7cf8edbe2",
+    "publicado": "2026-12-28T00:38:28Z",
+    "nota": "Pokédex de Región Cósmica (sin pestaña Quantum, con Rotom custom y Kecleon→Scameleon) y traducciones ES/EN completas; TCG optimizado (38 sets, -2.22 GB); posers corregidos y nuevo Discord oficial."
   },
   "launcher": {
     "version": "2.7.0",
