@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.28",
-    "nombre": "Quantum Network 0.9.28",
+    "version": "network-0.9.29",
+    "nombre": "Quantum Network 0.9.29",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.28/Quantum_Network_0.9.28.mrpack",
-    "size": 150050449,
-    "sha256": "c2f6f4892ab636741fd9359aceb93a1d749c4feaf9fdb1405e2adf8029974d4b",
-    "sha1": "600e34fad5157b4e06e77ca650aff748b5f0ec4a",
-    "sha512": "d78a9bf40db9fac31f3d153efa4dc292c13ddd2eebce4e9db77ac85ec5713494a81b49747bbbb21bb316b46ef7f80defb0748f4852dc89c53cea40f1f6a706c8",
-    "publicado": "2026-12-28T05:42:55Z",
-    "nota": "Nuevos Pokémon: Poldier y Wardier, pseudolegendario Lucha/Acero de la Región Cósmica."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.29/Quantum_Network_0.9.29.mrpack",
+    "size": 140072605,
+    "sha256": "5f10ddd16ee8af630e05137a59a0477ae77d5314d0e2d4a54c99abb22495491e",
+    "sha1": "9594627112d61b47802247db58f4ae9d26eae9a4",
+    "sha512": "007f7bf15085ed6dd85e4a8aa442c87492d03983659b271f7ff3adc4d1dcbca866c7b3f066d8d2457fb6e07e7e20525b327d1554051c9ed314addd542b71697a",
+    "publicado": "2026-12-28T06:46:16Z",
+    "nota": "Naves renovadas: cabinas cerradas del todo, piezas bien unidas y pintura en su sitio."
   },
   "launcher": {
     "version": "2.7.0",
