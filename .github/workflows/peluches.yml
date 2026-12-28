@@ -43,10 +43,17 @@ jobs:
           mkdir cob && cd cob && unzip -q ../mod/libs/cobblemon.jar 'assets/cobblemon/bedrock/*' 'assets/cobblemon/textures/pokemon/*' && cd ..
           set -o pipefail
           python -I ci/render_cojin.py cob/assets/cobblemon cojin salida/fotos pichu mew togepi cleffa swablu dedenne snom fidough azurill happiny munchlax 2>&1 | tee fotos.log
+      - name: Buscar modelos de Shaymin en el modpack
+        continue-on-error: true
+        run: |
+          curl -sSfL -o pack.mrpack 'https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.38/Quantum_Network_0.9.38.mrpack'
+          unzip -q -o pack.mrpack modrinth.index.json 'overrides/*' -d pack
+          python -I ci/buscar.py pack/modrinth.index.json shaymin manaphy phione cosmog meloetta 2>&1 | tee buscar.log
+          for z in $(find pack/overrides -name '*.jar' -o -name '*.zip'); do unzip -l "$z" 2>/dev/null | grep -iE 'shaymin|manaphy|phione|cosmog|meloetta' | head -3 | sed "s|^|$z: |"; done | tee -a buscar.log
       - name: Guardar resultados en la rama
         run: |
           mkdir -p salida
-          cp build.log fotos.log salida/ 2>/dev/null || true
+          cp build.log fotos.log buscar.log salida/ 2>/dev/null || true
           cp mod/build/libs/*.jar salida/ 2>/dev/null || true
           echo "compilacion=${{ steps.build.outcome }}" > salida/estado.txt
           git config user.name "Quantum Network"
