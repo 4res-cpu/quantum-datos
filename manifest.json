@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.26",
-    "nombre": "Quantum Network 0.9.26",
+    "version": "network-0.9.27",
+    "nombre": "Quantum Network 0.9.27",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.26/Quantum_Network_0.9.26.mrpack",
-    "size": 149780146,
-    "sha256": "ead319be8a706d9116a4ffb9bdbbad3086b256ba72249d653d00c258b1e254b4",
-    "sha1": "433d3ed8a3f77479ee4a37d2c81fc57d21701f29",
-    "sha512": "d1edd4b408779a58e72d9193e206a642921f70582f92b2ee6c430c9f104c6364d3949f5056d322e54d6b23280e5e8f7d735a30f2e3c06f16fd9d426bda8c7562",
-    "publicado": "2026-12-28T04:15:34Z",
-    "nota": "Cobblemon League Screen 1.0.0 (MIT, matheo1712) + CobblemonCQSAnimation 10.0.0 (CC BY-NC-SA 4.0 / Mega Showdown License v2.1, CQS y Yajat Kaul) vía Modrinth CDN; conflicto de Mega Gardevoir resuelto en Quantum.zip."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.27/Quantum_Network_0.9.27.mrpack",
+    "size": 149794928,
+    "sha256": "4b60849029908ec8b820e54f07302b118c176877673666ce2c1a0aab3e18c538",
+    "sha1": "9a237672e4e7414b44f7b9991b88ad3a33754d0a",
+    "sha512": "7e8459611b80f5e9fbd453c9965610d341375bab34fbae791fe7972328a82fbe2747d0b97ca3dd2d9f61e1df172174250facbb070618e5fedd93870d7b007f92",
+    "publicado": "2026-12-28T05:36:05Z",
+    "nota": "QuantumPad 3.5.6: nuevas insignias circulares 64x64 de candado cerrado y desbloqueado verde según el estado real del gimnasio (Gimnasios, Medallas, Alto Mando y Ficha). Acompaña srv-alpha-4 (bloqueo de drops en batallas de gimnasio/entrenadores/PvP/práctica)."
   },
   "launcher": {
     "version": "2.7.0",
