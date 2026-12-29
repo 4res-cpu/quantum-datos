@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.41",
-    "nombre": "Quantum Network 0.9.41",
+    "version": "network-0.9.42",
+    "nombre": "Quantum Network 0.9.42",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.41/Quantum_Network_0.9.41.mrpack",
-    "size": 165991455,
-    "sha256": "5ad8f48920d1815e5c5b5ba03fca6167d98854b14e3aaffdc6378863798a7e18",
-    "sha1": "41e4c46a5095fc99817a3945f58884b3dfa47409",
-    "sha512": "910689385030de9895f348e64b37a7ed1a0206ee7b7f775798f543cc6276436a9bb4dd854997fe691baf677cc74aa854388ce039f52177b628f74bc496d022f7",
-    "publicado": "2026-12-29T08:43:42Z",
-    "nota": "Sobre network-0.9.40: mundos Bifrost y Kharsis, seis Pokémon nuevos (Pirovolt, Brasarco, Solenox, Chispacie, Cerauno y Glaciotrón), Pirovolt como inicial de fuego de la Región Cósmica, y Kyogre salvaje en La Deriva."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.42/Quantum_Network_0.9.42.mrpack",
+    "size": 155086523,
+    "sha256": "7efb6393e153b02dd29fe371bfc484b159b671c4615b751e9a55822a9be563b6",
+    "sha1": "943c4be9a9fe71268f4525dc1cede70a3b74e27f",
+    "sha512": "d4a4e6163dba51ff28db3771f0bbac5716fd082af7562109c1770d9fe0b7348bde6fb9c696c7dfbe8c61bb1ad244d63fa37016948b2444461d29077227183c4a",
+    "publicado": "2026-12-29T10:23:19Z",
+    "nota": "Sobre network-0.9.41: nueva app Protecciones en el QuantumPad (parcelas propias, permisos, puertas, bordes y TP) y app Mascotas deshabilitada temporalmente."
   },
   "launcher": {
     "version": "2.7.0",
