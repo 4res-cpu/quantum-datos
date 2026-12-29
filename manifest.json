@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.43",
-    "nombre": "Quantum Network 0.9.43",
+    "version": "network-0.9.44",
+    "nombre": "Quantum Network 0.9.44",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.43/Quantum_Network_0.9.43.mrpack",
-    "size": 162341987,
-    "sha256": "a85adbc071652c84bf7be475579ddfa565eeb118ae0a48d12720a9c02037c410",
-    "sha1": "c1e94670ed17a8bde3492b5b4775598f44e86256",
-    "sha512": "c510537a58355eb03c2b23c7f06ad956e5ffc3a1e58b79cdcf6d401efdf211d8ce6496b5d146ba96d526588f26c87ddea0c8bad9f17b622817fd068ca5b7acb0",
-    "publicado": "2026-12-29T11:27:30Z",
-    "nota": "Sobre network-0.9.42: La Prisión Orbital (mundo nuevo, expediciones, duelos y Capítulo 5). El combate en tiempo real solo funciona dentro de la prisión."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.44/Quantum_Network_0.9.44.mrpack",
+    "size": 162342985,
+    "sha256": "99f0c88bf7baadd242d3c07afbdc1f1d0003ca706e4427662daffa3bb9be6100",
+    "sha1": "c801cb0c6bf6593b8a27895fca7bbb5a791fb29c",
+    "sha512": "6d2919701bce9cc55cbde84fd732c0d4d7d1c91281b74a4288ef33e0201a637372cbfd9cc0be09c3cba13b709d6db7cd5b4dabeb376e69589e62e8226f61559f",
+    "publicado": "2026-12-29T12:21:28Z",
+    "nota": "Sobre network-0.9.43: en Comunicaciones del QuantumPad ya se puede bajar por la lista de contactos."
   },
   "launcher": {
     "version": "2.7.0",
