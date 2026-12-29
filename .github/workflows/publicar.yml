@@ -1,0 +1,60 @@
+name: Publicar peluches
+on:
+  push:
+    branches: ['claude/project-thread-irp40z']
+    paths: ['ci/publicar.txt']
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comprobar que cada enlace de GRANDES responde
+        run: |
+          ok=0; mal=0
+          while read -r url destino; do
+            [ "$url" = "${url#https://github.com/4res-cpu/quantum-datos/releases/download/peluches-1.0.0/}" ] || continue
+            code=$(curl -s -o /dev/null -w '%{http_code}' -L -r 0-0 "$url")
+            if [ "$code" = "200" ] || [ "$code" = "206" ]; then ok=$((ok+1)); else mal=$((mal+1)); echo "FALLA $code $url"; fi
+          done < ci/GRANDES-actual.txt
+          echo "ok=$ok mal=$mal" | tee grandes-check.txt
+          [ "$mal" = "0" ]
+      - name: Release del mod
+        run: |
+          sha256sum salida/quantum-peluches-1.0.0.jar
+          gh release view peluches-1.0.0 >/dev/null 2>&1 || gh release create peluches-1.0.0 salida/quantum-peluches-1.0.0.jar \
+            --target "$GITHUB_SHA" --title "Quantum Peluches 1.0.0" \
+            --notes "20 peluches: 9 iniciales de la región cósmica y 11 Pokémon en cojín. Solo para el servidor y el modpack de Quantum Network."
+      - name: Modpack 0.9.39
+        run: |
+          curl -sSfL -o base.mrpack 'https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.38/Quantum_Network_0.9.38.mrpack'
+          mkdir mp && cd mp && unzip -q ../base.mrpack
+          mkdir -p overrides/mods && cp ../salida/quantum-peluches-1.0.0.jar overrides/mods/
+          python3 - <<'PY'
+          import json
+          d = json.load(open('modrinth.index.json'))
+          d['versionId'] = 'network-0.9.39'
+          d['name'] = 'Quantum Network 0.9.39'
+          json.dump(d, open('modrinth.index.json', 'w'), indent=1)
+          PY
+          zip -q -r -X ../Quantum_Network_0.9.39.mrpack modrinth.index.json overrides
+          cd ..
+          ls -l Quantum_Network_0.9.39.mrpack
+          sha1sum Quantum_Network_0.9.39.mrpack; sha256sum Quantum_Network_0.9.39.mrpack; sha512sum Quantum_Network_0.9.39.mrpack
+          gh release view modpack-network-0.9.39 >/dev/null 2>&1 || gh release create modpack-network-0.9.39 Quantum_Network_0.9.39.mrpack \
+            --target "$GITHUB_SHA" --title "Quantum Network 0.9.39" \
+            --notes "Sobre network-0.9.38: Quantum Peluches 1.0.0 (20 peluches animados)."
+          { echo "size=$(stat -c%s Quantum_Network_0.9.39.mrpack)"; echo "sha1=$(sha1sum Quantum_Network_0.9.39.mrpack | cut -d' ' -f1)"; echo "sha256=$(sha256sum Quantum_Network_0.9.39.mrpack | cut -d' ' -f1)"; echo "sha512=$(sha512sum Quantum_Network_0.9.39.mrpack | cut -d' ' -f1)"; } > modpack-0.9.39.txt
+          cat modpack-0.9.39.txt
+      - name: Guardar resultado
+        run: |
+          mkdir -p salida/publicar && cp grandes-check.txt modpack-0.9.39.txt salida/publicar/
+          git config user.name "Quantum Network"
+          git config user.email "4res-cpu@users.noreply.github.com"
+          git add -f salida/publicar
+          git commit -m "Resultado de publicar peluches" || exit 0
+          git push
