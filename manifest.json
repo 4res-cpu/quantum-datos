@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.40",
-    "nombre": "Quantum Network 0.9.40",
+    "version": "network-0.9.41",
+    "nombre": "Quantum Network 0.9.41",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.40/Quantum_Network_0.9.40.mrpack",
-    "size": 153955021,
-    "sha256": "29177d880becaeaea55b7db40ccc07140324b7244594fc7e1e965a75480819e2",
-    "sha1": "c336d4e0881c6cb724eb1b42f697da6b4b596c46",
-    "sha512": "652c4397d5532f16fd6bde8e31330f13a518b7d5e43a84cc8e67a58a08bc16adc3648b419e226260d8d7180470b3c5644bf1eedaeda9eb0c93cb2927fd9e494f",
-    "publicado": "2026-12-29T03:26:26Z",
-    "nota": "Sobre network-0.9.39: flecha HUD de Blabber sobre la hotbar, selector de misiones (incl. disponibles), ajuste visual de descripcion en QuantumPad 3.5.10, guias por objetivo para Homestead Lab, consola de abordaje del Hangar, libro Registros de La Deriva, /nexaris con animacion de llegada, encuentros nativos de Cometix/Wardier, nerf Porygon y proteccion PvP en combate."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.41/Quantum_Network_0.9.41.mrpack",
+    "size": 165991455,
+    "sha256": "5ad8f48920d1815e5c5b5ba03fca6167d98854b14e3aaffdc6378863798a7e18",
+    "sha1": "41e4c46a5095fc99817a3945f58884b3dfa47409",
+    "sha512": "910689385030de9895f348e64b37a7ed1a0206ee7b7f775798f543cc6276436a9bb4dd854997fe691baf677cc74aa854388ce039f52177b628f74bc496d022f7",
+    "publicado": "2026-12-29T08:43:42Z",
+    "nota": "Sobre network-0.9.40: mundos Bifrost y Kharsis, seis Pokémon nuevos (Pirovolt, Brasarco, Solenox, Chispacie, Cerauno y Glaciotrón), Pirovolt como inicial de fuego de la Región Cósmica, y Kyogre salvaje en La Deriva."
   },
   "launcher": {
     "version": "2.7.0",
