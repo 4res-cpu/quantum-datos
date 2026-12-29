@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.38",
-    "nombre": "Quantum Network 0.9.38",
+    "version": "network-0.9.39",
+    "nombre": "Quantum Network 0.9.39",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.38/Quantum_Network_0.9.38.mrpack",
-    "size": 142767177,
-    "sha256": "b0ddab9b78f1b30b69e455cc07c847e5f5d181d3ed48e45b6a7789568a719c04",
-    "sha1": "a9a0382143e5435d880353381c1c2b9d81069fb0",
-    "sha512": "d5ce90657e9dc606b13bc6208ea8747fd9e8345705272e8c076f5419fe743e0861bd45df32ca874501dd917e93c968bbf6fd23b3c40db579b160bc9e9764f80e",
-    "publicado": "2026-12-28T18:13:00Z",
-    "nota": "Sobre network-0.9.37: Cobblemon Homestead 1.1.1 (protege a los Pokémon que trabajan y añade /homestead recover)."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.39/Quantum_Network_0.9.39.mrpack",
+    "size": 153917211,
+    "sha256": "b5325f0a9b2601ebfe5d4675c6ca9ea0542e5a768ad11524f31bdce6b6d98435",
+    "sha1": "968509138fbd2a7cedb211e1c8e0a355d0b2c1cd",
+    "sha512": "f1beced97acc5323a2428fc86f706fab0e2c73ed69ce7d8ee0cb919a8b5a3b58c11f70dcd39ff61bab2b14ec825684cc766b248bbf55b87cea3ce88b395d3a82",
+    "publicado": "2026-12-29T02:51:00Z",
+    "nota": "Sobre network-0.9.38: Quantum Peluches 1.0.0 (20 peluches animados)."
   },
   "launcher": {
     "version": "2.7.0",
