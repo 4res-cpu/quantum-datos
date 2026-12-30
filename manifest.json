@@ -1,24 +1,24 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.47",
-    "nombre": "Quantum Network 0.9.47",
+    "version": "network-0.9.48",
+    "nombre": "Quantum Network 0.9.48",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.47/Quantum_Network_0.9.47.mrpack",
-    "size": 169600793,
-    "sha256": "6d4f07c42d70db940c5581d78c09f98f882b6a50c69504f5de939f92ce75ecd2",
-    "sha1": "5de6df2593e7da434762ac16db4030b6bd97d515",
-    "sha512": "687cad36a8c1bd956a746b54a8c91050d0f24bffaebf92c36ce4b32651f6df60324e9141127a64a994043b643542f7daa7b2fa95d0ecb3dc88b9d752abfb0914",
-    "publicado": "2026-12-30T08:38:29Z",
-    "nota": "Sobre network-0.9.46: Survival nuevo con Terralith, guardianes de terreno en lugar de piedras y banco de la Pad ampliado."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.48/Quantum_Network_0.9.48.mrpack",
+    "size": 213932977,
+    "sha256": "fac90da5e90eec1abe8f4dd879b3c87af1e266def2e38729533e91775369fb17",
+    "sha1": "4c3b168e99b2791dfe37fbf3187c89fad0ae983a",
+    "sha512": "f368db8296402cbcac71963a2b6a783d01f874574e118dce49518d56460ff2effd960ccedc168504f5a4b463610c9a01204b3949d9575bf13fd41fe3c46b7409",
+    "publicado": "2026-12-30T15:41:48Z",
+    "nota": "Sobre network-0.9.47: letra y botones de bloque, pantallas de carga y menú con los mundos, módulos de la Pad renovados y teclas ordenadas"
   },
   "launcher": {
     "version": "2.7.0",
     "descarga": "https://github.com/4res-cpu/quantum-launcher/releases/latest"
   },
   "teclas": {
-    "version": 4,
+    "version": 5,
     "mapa": {
       "key.attack": "key.mouse.left",
       "key.use": "key.mouse.right",
@@ -58,7 +58,7 @@
       "axiom.keybind.builder_tool_slot": "key.keyboard.0",
       "axiom.keybind.orbit_camera": "key.keyboard.unknown",
       "axiom.keybind.jump_to_block": "key.keyboard.unknown",
-      "axiom.keybind.toggle_editor_ui": "key.keyboard.insert",
+      "axiom.keybind.toggle_editor_ui": "key.keyboard.right.shift",
       "axiom.keybind.toggle_invisible_blocks": "key.keyboard.unknown",
       "axiom.keybind.toggle_flight_speed_adjustment": "key.keyboard.unknown",
       "axiom.keybind.toggle_no_clip_cap": "key.keyboard.unknown",
@@ -85,7 +85,7 @@
       "key.catchindicator.open_config": "key.keyboard.unknown",
       "key.cinematiczoom.zoom": "key.keyboard.c",
       "key.cobblemon.hideparty": "key.keyboard.o",
-      "key.cobblemon.summary": "key.mouse.5",
+      "key.cobblemon.summary": "key.keyboard.i",
       "key.cobblemon.downshiftparty": "key.keyboard.down",
       "key.cobblemon.upshiftparty": "key.keyboard.up",
       "key.cobblemon.throwpartypokemon": "key.keyboard.r",
@@ -107,8 +107,8 @@
       "key.dochi_cobblemon_editor.open_admin": "key.keyboard.f6",
       "key.dochi_cobblemon_editor.open_quests": "key.keyboard.unknown",
       "key.dochi_rpg_maker.open_admin": "key.keyboard.f7",
-      "key.dochi_rpg_maker.open_quests": "key.keyboard.u",
-      "key.dochi_rpg_maker.open_factions": "key.keyboard.j",
+      "key.dochi_rpg_maker.open_quests": "key.keyboard.unknown",
+      "key.dochi_rpg_maker.open_factions": "key.keyboard.unknown",
       "key.emotecraft.fastchoose": "key.keyboard.unknown",
       "key.emotecraft.stop": "key.keyboard.unknown",
       "emotecraft_borrow_their_emote.keybinding.borrow": "key.keyboard.unknown",
@@ -186,7 +186,7 @@
       "gui.xaero_zoom_out": "key.keyboard.unknown",
       "gui.xaero_new_waypoint": "key.keyboard.semicolon",
       "gui.xaero_waypoints_key": "key.keyboard.unknown",
-      "gui.xaero_enlarge_map": "key.keyboard.z",
+      "gui.xaero_enlarge_map": "key.keyboard.keypad.4",
       "gui.xaero_toggle_map": "key.keyboard.unknown",
       "gui.xaero_toggle_waypoints": "key.keyboard.unknown",
       "gui.xaero_toggle_map_waypoints": "key.keyboard.unknown",
@@ -218,10 +218,11 @@
       "key.punchy.triggerable.punchy_sword_inspect_old": "key.keyboard.unknown",
       "key.quantumdungeons.habilidad": "key.keyboard.z",
       "key.quantumdungeons.definitiva": "key.keyboard.x",
-      "key.quantumdungeons.orden": "key.keyboard.c",
+      "key.quantumdungeons.orden": "key.keyboard.right.alt",
       "key.quantumdungeons.expedicion": "key.keyboard.h",
-      "key.quantumdungeons.inspeccionar": "key.keyboard.n",
-      "key.quantumpad.open": "key.keyboard.b"
+      "key.quantumdungeons.inspeccionar": "key.keyboard.j",
+      "key.quantumpad.open": "key.keyboard.b",
+      "key.quantumpets.open": "key.keyboard.u"
     }
   }
 }
