@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.45",
-    "nombre": "Quantum Network 0.9.45",
+    "version": "network-0.9.46",
+    "nombre": "Quantum Network 0.9.46",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.45/Quantum_Network_0.9.45.mrpack",
-    "size": 165059983,
-    "sha256": "c03c1d31db72dc18d8923f81a30cd2729980cb307e29fdd4de0f1465a8272d53",
-    "sha1": "2ab9c6158464f66fb09bf2f11b3d54e760fe32c3",
-    "sha512": "f8a923af9f2a6f1ef1697d9c89d4bed29ab57f7b1deb084e8aa942b941d20a0d8fce1181f38b37ee4975e90f511e48ab1c88f0ca6ccdaae33684c206fbf820dd",
-    "publicado": "2026-12-29T20:57:50Z",
-    "nota": "Sobre network-0.9.44: capítulo 6, Circuito Cero, y conversaciones y llamadas en Comunicaciones."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.46/Quantum_Network_0.9.46.mrpack",
+    "size": 169416778,
+    "sha256": "34d275dff6aac2236ef4c6ae88654e87a2160f893d24690ef1319a5b7834a9c2",
+    "sha1": "63989f3163249251e2ab204e87e7de21681a0832",
+    "sha512": "453c1f30075f3f0545352c9406f1811d2c046d178e0e59f31c9f847ac610803e53fc0c507d6bdf25d45995686a22077c4b7e9255100e2faa748b8f92eb760b76",
+    "publicado": "2026-12-30T05:12:24Z",
+    "nota": "Sobre network-0.9.45: Nácar con su casino y su banco, carta de planetas para las naves y peluches corregidos."
   },
   "launcher": {
     "version": "2.7.0",
