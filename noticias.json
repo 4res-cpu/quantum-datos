@@ -1,24 +1,48 @@
 {
   "noticias": [
     {
-      "titulo": "Quantum Launcher Alpha 2.6.0",
-      "fecha": "2026-12-25",
+      "titulo": "El Alpha empieza el 1 de enero",
+      "titulo_en": "The Alpha begins on January 1",
+      "titulo_pt": "O Alpha começa em 1º de janeiro",
+      "fecha": "2026-12-30",
       "destacada": true,
-      "texto": "Estrenamos la nueva identidad oficial de Quantum Launcher, almacenamiento seguro de credenciales, descargas con reanudación y cancelación, diagnóstico integrado y soporte para rollback del modpack.",
-      "enlace": "https://quantum-web-kohl.vercel.app/descargas",
-      "textoEnlace": "Ver descargas"
+      "imagen": "https://raw.githubusercontent.com/4res-cpu/quantum-launcher/main/assets/mundos/spawn.jpg",
+      "texto": "Todos empezamos de cero: mundos nuevos por explorar, historia, casino, Survival con paisajes nuevos y mucho por descubrir. Entran quienes están en la lista de acceso.",
+      "texto_en": "Everyone starts from scratch: new worlds to explore, story, casino, a Survival with new landscapes and plenty to discover. Open to everyone on the access list.",
+      "texto_pt": "Todos começam do zero: novos mundos para explorar, história, cassino, um Survival com novas paisagens e muito para descobrir. Para quem está na lista de acesso."
     },
     {
-      "titulo": "Quantum Network 0.9.6 (Cobblemon 1.21.1)",
-      "fecha": "2026-12-25",
-      "texto": "El launcher instala automáticamente Java 21, Minecraft 1.21.1, Fabric 0.20.1 y todos los mods de la región de Quanta. Solo inicia sesión y pulsa Jugar."
+      "titulo": "Un launcher con los mundos de fondo",
+      "titulo_en": "A launcher with the worlds behind it",
+      "titulo_pt": "Um launcher com os mundos de fundo",
+      "fecha": "2026-12-30",
+      "imagen": "https://raw.githubusercontent.com/4res-cpu/quantum-launcher/main/assets/mundos/bifrost.jpg",
+      "texto": "La portada pasea por los doce mundos del servidor, cada página tiene su propia escena y en Ajustes puedes restablecer los controles recomendados con un clic. Tu equipo Pokémon ahora se abre con la tecla I.",
+      "texto_en": "The home screen travels through the twelve worlds of the server, every page has its own scene, and you can reset the recommended controls with one click in Settings. Your Pokémon team now opens with the I key.",
+      "texto_pt": "A tela inicial passeia pelos doze mundos do servidor, cada página tem sua própria cena e em Ajustes você restaura os controles recomendados com um clique. Seu time Pokémon agora abre com a tecla I."
+    },
+    {
+      "titulo": "Vota y gana fichas del casino",
+      "titulo_en": "Vote and earn casino chips",
+      "titulo_pt": "Vote e ganhe fichas do cassino",
+      "fecha": "2026-12-30",
+      "imagen": "https://raw.githubusercontent.com/4res-cpu/quantum-launcher/main/assets/mundos/nacar.jpg",
+      "texto": "Usa /vote en el juego: el premio llega solo en cuanto la página confirma tu voto, y las rachas de varios días dan un poco más.",
+      "texto_en": "Use /vote in the game: the reward arrives on its own as soon as the site confirms your vote, and streaks of several days give a little more.",
+      "texto_pt": "Use /vote no jogo: o prêmio chega sozinho assim que o site confirma seu voto, e sequências de vários dias dão um pouco mais."
     },
     {
       "titulo": "Soporte y comunidad",
+      "titulo_en": "Support and community",
+      "titulo_pt": "Suporte e comunidade",
       "fecha": "2026-12-25",
-      "texto": "Únete a nuestro Discord oficial para soporte técnico, torneos y novedades de la comunidad.",
+      "texto": "Entra a nuestro Discord para pedir ayuda, enterarte de los torneos y contar lo que encuentres.",
+      "texto_en": "Join our Discord to get help, hear about tournaments and share what you find.",
+      "texto_pt": "Entre no nosso Discord para pedir ajuda, saber dos torneios e contar o que encontrar.",
       "enlace": "https://discord.gg/N4nweqPS5m",
-      "textoEnlace": "Ir al Discord"
+      "textoEnlace": "Ir al Discord",
+      "textoEnlace_en": "Go to Discord",
+      "textoEnlace_pt": "Ir ao Discord"
     }
   ]
 }
