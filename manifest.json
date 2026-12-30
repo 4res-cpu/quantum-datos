@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.46",
-    "nombre": "Quantum Network 0.9.46",
+    "version": "network-0.9.47",
+    "nombre": "Quantum Network 0.9.47",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.46/Quantum_Network_0.9.46.mrpack",
-    "size": 169416778,
-    "sha256": "34d275dff6aac2236ef4c6ae88654e87a2160f893d24690ef1319a5b7834a9c2",
-    "sha1": "63989f3163249251e2ab204e87e7de21681a0832",
-    "sha512": "453c1f30075f3f0545352c9406f1811d2c046d178e0e59f31c9f847ac610803e53fc0c507d6bdf25d45995686a22077c4b7e9255100e2faa748b8f92eb760b76",
-    "publicado": "2026-12-30T05:12:24Z",
-    "nota": "Sobre network-0.9.45: Nácar con su casino y su banco, carta de planetas para las naves y peluches corregidos."
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.47/Quantum_Network_0.9.47.mrpack",
+    "size": 169600793,
+    "sha256": "6d4f07c42d70db940c5581d78c09f98f882b6a50c69504f5de939f92ce75ecd2",
+    "sha1": "5de6df2593e7da434762ac16db4030b6bd97d515",
+    "sha512": "687cad36a8c1bd956a746b54a8c91050d0f24bffaebf92c36ce4b32651f6df60324e9141127a64a994043b643542f7daa7b2fa95d0ecb3dc88b9d752abfb0914",
+    "publicado": "2026-12-30T08:38:29Z",
+    "nota": "Sobre network-0.9.46: Survival nuevo con Terralith, guardianes de terreno en lugar de piedras y banco de la Pad ampliado."
   },
   "launcher": {
     "version": "2.7.0",
