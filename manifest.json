@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.50",
-    "nombre": "Quantum Network 0.9.50",
+    "version": "network-0.9.51",
+    "nombre": "Quantum Network 0.9.51",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.50/Quantum_Network_0.9.50.mrpack",
-    "size": 180876246,
-    "sha256": "d458003812ad3eb972e6c4fde2197c868d29c27bcbf864d18ed9fff0a63f37a2",
-    "sha1": "6dbd811f43ace2e41962757a043f793d4b1a4a40",
-    "sha512": "49a62979889456c8e845f07af1b92afc4aa2a029cf25da9d4067342500f8deb400d1e7bc4892b0736d334a9f751a9a8899489b454cfe61e222547a1fe3277841",
-    "publicado": "2026-12-31T11:19:52Z",
-    "nota": "Sobre network-0.9.49: La Égida, cielo 2.9.0 y ajustes de cuatro Pokémon"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.51/Quantum_Network_0.9.51.mrpack",
+    "size": 180769608,
+    "sha256": "e718ec69b4952fbb66f7c77249cf52fb2fc56a530cbaff4e41f8a6d8ce9e107f",
+    "sha1": "e2b72005a0ea5b008b694f1039bf0815db2a6b3a",
+    "sha512": "d75b94f66a54baa3aac6ee53cc83067a4c668ad34b451184fcede9ecc5551db11ee8c11ecd28c7d7e6210937623f16a9fdf1f74d14215449a619fa76eba9c6d4",
+    "publicado": "2027-01-01T01:00:46Z",
+    "nota": "Sobre network-0.9.50: QuantumPad 3.5.17 con pestaña Normas en Ranked"
   },
   "launcher": {
     "version": "2.8.0",
