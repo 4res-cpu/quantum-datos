@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.55",
-    "nombre": "Quantum Network 0.9.55",
+    "version": "network-0.9.56",
+    "nombre": "Quantum Network 0.9.56",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.55/Quantum_Network_0.9.55.mrpack",
-    "size": 189084543,
-    "sha256": "31d2b57e55b02c6854ca0b8f8b94bb7040cfd9ee3e93c7c613ee2685027bdf70",
-    "sha1": "8def60c2f899c89a52550225e80441efca746faa",
-    "sha512": "27c46e83ca031f50f0c629f6bf7e12ff037467411372e6f915b73dfe107883cafb2dddd7f3534a8a4e6bace4b8d42b21d82ec71a3df72dc9cc6be825fc6458b6",
-    "publicado": "2027-01-02T03:10:36Z",
-    "nota": "Nueva misión principal: La Hora Cero, en Kharsis"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.56/Quantum_Network_0.9.56.mrpack",
+    "size": 190203297,
+    "sha256": "459251f42635d001cf326d312c5a4813e4906e375bc3db14a4985ff990e44409",
+    "sha1": "832bfda1bfddb6af1c45370122ac78af8eb19084",
+    "sha512": "16815ae23dfcd8ec330a4b1cea3182cdcdbaad11b6bf8da6a451032c965d8c3c42a49e083943066668f2a020f54c60308ace848824bebaa0778b59958bec5915",
+    "publicado": "2027-01-02T06:32:51Z",
+    "nota": "Medallas de la Liga, videollamadas renovadas, Black Friday en la Pad, cuadros y monturas"
   },
   "launcher": {
     "version": "2.8.0",
