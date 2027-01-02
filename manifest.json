@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.54",
-    "nombre": "Quantum Network 0.9.54",
+    "version": "network-0.9.55",
+    "nombre": "Quantum Network 0.9.55",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.54/Quantum_Network_0.9.54.mrpack",
-    "size": 187972557,
-    "sha256": "f22c6706386d6cc4e6cbca963c4c426e243e7e2613c17e93e9090f15d2933920",
-    "sha1": "b0e5d216ea8c1e6a291d7c0a560a53d5e5cb02c6",
-    "sha512": "cda6cb7cdc96c147ea214ff9bcb44cce82c6d666973f1d573d125f4e7d400094ca6b0a1d0ce777b18941558056da22be77013873d8a2c2340e00e0a1793d5a58",
-    "publicado": "2027-01-02T02:45:54Z",
-    "nota": "Sobres holográficos nuevos, raids en español y arreglo de huir con un clic"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.55/Quantum_Network_0.9.55.mrpack",
+    "size": 189084543,
+    "sha256": "31d2b57e55b02c6854ca0b8f8b94bb7040cfd9ee3e93c7c613ee2685027bdf70",
+    "sha1": "8def60c2f899c89a52550225e80441efca746faa",
+    "sha512": "27c46e83ca031f50f0c629f6bf7e12ff037467411372e6f915b73dfe107883cafb2dddd7f3534a8a4e6bace4b8d42b21d82ec71a3df72dc9cc6be825fc6458b6",
+    "publicado": "2027-01-02T03:10:36Z",
+    "nota": "Nueva misión principal: La Hora Cero, en Kharsis"
   },
   "launcher": {
     "version": "2.8.0",
