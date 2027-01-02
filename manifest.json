@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.53",
-    "nombre": "Quantum Network 0.9.53",
+    "version": "network-0.9.54",
+    "nombre": "Quantum Network 0.9.54",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.53/Quantum_Network_0.9.53.mrpack",
-    "size": 184657636,
-    "sha256": "e9dbc7959d46441a5084c12dbf8117c7662f243273f0cf4584b1adec819ce72a",
-    "sha1": "4a57fbfced4832b5feff05596353799805aa6f52",
-    "sha512": "9b44ccaf388c7f730b1f72965e64429dff48f27ae5692af92f5c06e235b5eb10ae2066ade1b3665f330ff960496ae9cbad6777712d98ad7e29c7a40b5d71c218",
-    "publicado": "2027-01-01T17:00:35Z",
-    "nota": "Apertura de la Alpha: torneos, PokéNews, amigos y videollamadas, Cofradía del Farol y premios de ranked"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.54/Quantum_Network_0.9.54.mrpack",
+    "size": 187972557,
+    "sha256": "f22c6706386d6cc4e6cbca963c4c426e243e7e2613c17e93e9090f15d2933920",
+    "sha1": "b0e5d216ea8c1e6a291d7c0a560a53d5e5cb02c6",
+    "sha512": "cda6cb7cdc96c147ea214ff9bcb44cce82c6d666973f1d573d125f4e7d400094ca6b0a1d0ce777b18941558056da22be77013873d8a2c2340e00e0a1793d5a58",
+    "publicado": "2027-01-02T02:45:54Z",
+    "nota": "Sobres holográficos nuevos, raids en español y arreglo de huir con un clic"
   },
   "launcher": {
     "version": "2.8.0",
