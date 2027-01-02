@@ -1,17 +1,17 @@
 {
   "_comentario": "Lo lee el launcher al abrirse.",
   "modpack": {
-    "version": "network-0.9.57",
-    "nombre": "Quantum Network 0.9.57",
+    "version": "network-0.9.58",
+    "nombre": "Quantum Network 0.9.58",
     "minecraft": "1.21.1",
     "fabricLoader": "0.20.1",
-    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.57/Quantum_Network_0.9.57.mrpack",
-    "size": 190203428,
-    "sha256": "7f9a94c3e000ebc6afd5b137424fc16b6cef78a1b584cdae124e4472b5763932",
-    "sha1": "3c5f83ad51b45b2e9899428b6d3e2a4febc194f5",
-    "sha512": "fb572a6d7580b87243cf4d79fdbed2314ab0a6429360bb33f72dfd016d50429828dc3bef21660569f157d4ab3fa3ad7a2e00932b63a953c89f9329cbad38244a",
-    "publicado": "2027-01-02T11:09:04Z",
-    "nota": "Arreglos en la ventana de las videollamadas"
+    "url": "https://github.com/4res-cpu/quantum-datos/releases/download/modpack-network-0.9.58/Quantum_Network_0.9.58.mrpack",
+    "size": 195258155,
+    "sha256": "f864bb178cc82d2a06ee064ce29db7c75cc6098f8854de8808faf1fc62473d65",
+    "sha1": "f261b45849e9620b6fb6a97a99bf0d24dd3677c1",
+    "sha512": "ad2b8a4a0fc9827824464af50fbbefc220d27e5e1b3a71709690f47fd084cdfd12f310614390533f137988a598d81ed9962bac961322aae9a638b53a857d9b65",
+    "publicado": "2027-01-02T13:50:04Z",
+    "nota": "Battle Factory, zonas de entrenamiento, vestuario nuevo y arreglos de música y Prisión"
   },
   "launcher": {
     "version": "2.8.0",
